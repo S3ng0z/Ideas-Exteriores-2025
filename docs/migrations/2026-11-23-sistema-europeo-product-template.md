@@ -243,3 +243,11 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 
 - Producto `PAMPLONA 4×6` (`/products/pamplona-4x6`, `gid://shopify/Product/16284139946328`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; ficha IE-SE-01 (`GenericFile/75611706655064`). Datos en `docs/product-migrations/2026-11-30-pamplona-4x6-sistema-europeo.json`. Sin cambios de plantilla.
 - Cabina de dos recintos (sala 12,02 m² y recinto posterior 7,84 m²; 15,03 m² con altura ≥ 1,6 m, desglosados por recinto). Cabecera «Cabina con alero 5,94 × 4,13 m» (sin terraza). Los renders son los de PAMPLONA 4×4 (lo indica la ficha): los alt avisan de que no muestran la longitud del modelo. El recinto posterior no tiene uso asignado y no se presenta como baño ni cocina.
+
+## OSLO 4×6 · aplicado el 2026-11-30
+
+- Producto `OSLO 4×6` (`/products/oslo-4x6`, `gid://shopify/Product/16284139913560`): `sistema-europeo`, `ACTIVE`, publicado en Tienda online; 4 imágenes con alt; plano y planta amueblada enlazados; ficha IE-SE-01 (`GenericFile/75611706065240`). Datos en `docs/product-migrations/2026-11-30-oslo-4x6-sistema-europeo.json`; fuentes en `docs/catalogo/sistema-europeo/oslo-4x6/`.
+- Patrón OSLO 4×4 (cabina, pared única 42 mm, `eu_height_label` «Altura» 2.830 mm del fabricante). Cabecera con `eu_dimensions_label` «Cabina con alero» 5,94 × 4,06 m sin terraza, como la ficha (no se calcula cota total con terraza). Recintos 1–3 + T rotulados (19,48 + 10,09 m²); terraza de 2.500 mm de fondo.
+- **Renders exteriores reutilizados de OSLO 4×4** (lo declara la ficha): avisado en alt, descripción y `eu_plan_note`. Planta amueblada real, misma orientación que el plano.
+- IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración». Sin cambios de theme.
+- QA en la tienda real (WebFetch): rótulos de cabecera propios, tabla con Nº y suma, opciones con «—» en pared, aviso de renders y ficha enlazada.
