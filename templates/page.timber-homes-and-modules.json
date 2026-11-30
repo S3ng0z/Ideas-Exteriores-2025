@@ -8,10 +8,10 @@
           "type": "family",
           "settings": {
             "family": "european-timber-houses",
-            "kicker": "01 · Madera maciza",
+            "kicker": "01 · Vivienda",
             "title": "Casas de madera · Sistema Europeo",
             "description": "Casas en kit con muros de perfiles de madera maciza machihembrados. Revisa en cada ficha el espesor de pared y si incluye aislamiento.",
-            "system": "Madera maciza",
+            "system": "Sistema Europeo",
             "system_url": "/pages/european-timber-construction-system",
             "use_focus": "Segunda residencia; uso anual con aislamiento"
           }
@@ -20,10 +20,10 @@
           "type": "family",
           "settings": {
             "family": "light-frame-houses",
-            "kicker": "02 · Entramado ligero",
-            "title": "Casas de entramado ligero",
+            "kicker": "02 · Vivienda",
+            "title": "Casas de madera · Entramado Ligero",
             "description": "Viviendas de una y dos alturas con estructura de entramado ligero y distintos niveles de terminación por modelo.",
-            "system": "Entramado ligero",
+            "system": "Entramado Ligero",
             "system_url": "/pages/light-frame-construction-system",
             "use_focus": "Vivienda habitual"
           }
@@ -32,10 +32,10 @@
           "type": "family",
           "settings": {
             "family": "sip-panel-houses",
-            "kicker": "03 · Panel SIP",
-            "title": "Casas con panel SIP",
-            "description": "Viviendas con paneles prefabricados de caras resistentes y núcleo aislante. Compara distribución, superficie y alcance.",
-            "system": "Panel SIP",
+            "kicker": "03 · Vivienda",
+            "title": "Casas de madera · Sistema SIP",
+            "description": "Viviendas con paneles SIP prefabricados de caras resistentes y núcleo aislante. Compara distribución, superficie y alcance.",
+            "system": "Sistema SIP",
             "system_url": "/pages/sip-panels-system",
             "use_focus": "Vivienda habitual o segunda residencia"
           }
@@ -45,9 +45,9 @@
           "settings": {
             "family": "sip-offices-and-studios",
             "kicker": "04 · Trabajo y estudio",
-            "title": "Estudios y oficinas SIP",
+            "title": "Estudios y oficinas · Sistema SIP",
             "description": "Módulos SIP MaxSpace de 6 × 4 m para teletrabajo, estudio o despacho en el jardín. Tres distribuciones sobre una misma huella.",
-            "system": "Panel SIP",
+            "system": "Sistema SIP",
             "system_url": "/pages/sip-panels-system",
             "use_focus": "Oficina o estudio de jardín",
             "surface_override": "6 × 4 m"
@@ -60,9 +60,9 @@
             "title": "Vivienda habitual",
             "text": "Prioriza modelos con envolvente aislada y un nivel de terminación definido. La parcela, la normativa municipal y el proyecto condicionan la viabilidad.",
             "family_1": "light-frame-houses",
-            "label_1": "Casas de entramado ligero",
+            "label_1": "Casas de madera · Entramado Ligero",
             "family_2": "sip-panel-houses",
-            "label_2": "Casas con panel SIP"
+            "label_2": "Casas de madera · Sistema SIP"
           }
         },
         "use_02": {
@@ -70,11 +70,11 @@
           "settings": {
             "index": "02 · Descanso y temporada",
             "title": "Segunda residencia",
-            "text": "Las casas compactas de madera maciza son un punto de partida ajustado. Comprueba si el modelo incluye aislamiento antes de compararlo con una vivienda de uso permanente.",
+            "text": "Las casas compactas en Sistema Europeo son un punto de partida ajustado. Comprueba si el modelo incluye aislamiento antes de compararlo con una vivienda de uso permanente.",
             "family_1": "european-timber-houses",
             "label_1": "Casas de madera · Sistema Europeo",
             "family_2": "sip-panel-houses",
-            "label_2": "Casas con panel SIP"
+            "label_2": "Casas de madera · Sistema SIP"
           }
         },
         "use_03": {
@@ -84,7 +84,7 @@
             "title": "Oficina o estudio en el jardín",
             "text": "Un módulo independiente para teletrabajo, estudio o consulta. Revisa la base de apoyo, las instalaciones necesarias y el trámite municipal aplicable.",
             "family_1": "sip-offices-and-studios",
-            "label_1": "Estudios y oficinas SIP"
+            "label_1": "Estudios y oficinas · Sistema SIP"
           }
         },
         "resource_01": {
@@ -140,8 +140,8 @@
         "faq_03": {
           "type": "faq",
           "settings": {
-            "question": "¿Qué diferencia hay entre madera maciza, entramado ligero y panel SIP?",
-            "answer": "Son tres formas de construir: muros de perfiles macizos, estructura de montantes con el aislamiento entre ellos o paneles prefabricados con núcleo aislante. Ninguno es mejor en abstracto: las prestaciones dependen de la composición concreta de cada modelo."
+            "question": "¿Qué diferencia hay entre Sistema Europeo, Entramado Ligero y Sistema SIP?",
+            "answer": "Son tres formas de construir: el Sistema Europeo levanta muros con perfiles de madera maciza; el Entramado Ligero usa una estructura de montantes con el aislamiento entre ellos, y el Sistema SIP emplea paneles prefabricados con núcleo aislante. Ninguno es mejor en abstracto: las prestaciones dependen de la composición concreta de cada modelo."
           }
         },
         "faq_04": {
@@ -212,7 +212,7 @@
       "settings": {
         "eyebrow": "Habitables · Viviendas y módulos en madera",
         "heading": "Viviendas de madera para vivir, descansar o trabajar",
-        "lead": "<p>Casas de madera maciza, de entramado ligero y con panel SIP, además de módulos para trabajar o estudiar en el jardín. Elige por uso y superficie, compara modelos con datos homogéneos y revisa el alcance antes de pedir presupuesto.</p>",
+        "lead": "<p>Casas de madera en Sistema Europeo, Entramado Ligero y Sistema SIP, además de estudios y oficinas en Sistema SIP para trabajar en el jardín. Elige por uso y superficie, compara modelos con datos homogéneos y revisa el alcance antes de pedir presupuesto.</p>",
         "primary_label": "Ver familias de modelos",
         "secondary_label": "Elegir según el uso",
         "steps_title": "Una elección ordenada",
@@ -231,7 +231,7 @@
         "compare_eyebrow": "Comparativa rápida",
         "compare_heading": "Las familias, lado a lado",
         "compare_intro": "El sistema constructivo explica cómo se construye; el uso, la superficie y el alcance determinan qué modelo encaja contigo.",
-        "compare_note": "¿Dudas entre entramado ligero y panel SIP?",
+        "compare_note": "¿Dudas entre Entramado Ligero y Sistema SIP?",
         "systems_link": "/pages/light-frame-vs-sip-comparison",
         "systems_link_label": "Ver la comparativa de sistemas",
         "guide_eyebrow": "Antes de elegir modelo",
