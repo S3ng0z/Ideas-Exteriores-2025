@@ -1,0 +1,158 @@
+{
+  "product": {
+    "match_title": "OSLO 4×4",
+    "title": "OSLO 4×4",
+    "handle": "oslo-4x4",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE",
+    "vendor": "Ideas Exteriores",
+    "product_type": "Cabina de madera · Sistema Europeo",
+    "tags": ["cabina de madera", "envolvente curva", "sistema-europeo", "terraza", "un espacio", "uso estacional"],
+    "description_html": "<p>OSLO 4×4 es una cabina compacta de madera con una envolvente curva continua que forma los laterales y la cubierta, y que por delante se prolonga en un alero de 800 mm sobre la entrada.</p><p>El interior es un único espacio, sin baño ni cocina, al que se accede por una puerta acristalada de dos hojas desde una terraza de tarima; en el testero posterior hay una segunda puerta. Dimensiones máximas de 6,36 × 4,06 m con terraza; espacio interior 14,6 m² y terraza 10,1 m², según plano.</p><p>Configuración de referencia en suministro de kit. Transporte, descarga, montaje, base, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo_title": "OSLO 4×4 · Cabina de madera con envolvente curva y terraza | Sistema Europeo",
+    "seo_description": "Cabina compacta de madera de un espacio, con envolvente curva, alero frontal de 800 mm y terraza de tarima. 14,6 m² interiores y 10,1 m² de terraza. Uso estacional. Suministro en kit."
+  },
+  "media_alt_by_position": [
+    "OSLO 4×4, cabina de madera con envolvente curva, alero frontal y terraza de tarima delante de la entrada. Render ilustrativo; el mobiliario, el camino y el entorno no forman parte del modelo",
+    "OSLO 4×4, testero frontal con la puerta acristalada de dos hojas y la terraza. Render ilustrativo",
+    "OSLO 4×4, interior con la envolvente curva de madera vista. Render ilustrativo; mobiliario y equipamiento no incluidos",
+    "OSLO 4×4, plano de planta acotado con el espacio interior y la terraza"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una cabina compacta de un espacio, con envolvente curva de madera, alero frontal y terraza de tarima."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "Una envolvente curva continua forma los laterales y la cubierta, y se prolonga en un alero de 800 mm sobre la entrada. Desde la terraza, una puerta acristalada de dos hojas da paso a un único espacio interior; en el testero posterior hay una segunda puerta."
+    },
+    "eu_dimensions": { "type": "single_line_text_field", "value": "6,36 × 4,06 m" },
+    "eu_interior_area": { "type": "single_line_text_field", "value": "14,6 m²" },
+    "eu_terrace_area": { "type": "single_line_text_field", "value": "10,1 m²" },
+    "eu_terrace_label": { "type": "single_line_text_field", "value": "Terraza" },
+    "eu_layout": { "type": "single_line_text_field", "value": "1 espacio · sin baño ni cocina" },
+    "eu_height_label": { "type": "single_line_text_field", "value": "Altura" },
+    "eu_wall_height": { "type": "single_line_text_field", "value": "2.830 mm" },
+    "eu_wall": { "type": "single_line_text_field", "value": "42 mm de madera maciza" },
+    "eu_roof": { "type": "single_line_text_field", "value": "Curva, integrada en la envolvente" },
+    "eu_insulation": { "type": "single_line_text_field", "value": "Bajo estudio" },
+    "eu_plan_views": {
+      "type": "json",
+      "value": {
+        "layout_label": "Interior",
+        "layout_caption": "Interior con la envolvente curva vista. Render ilustrativo: mobiliario y equipamiento no incluidos."
+      }
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Un único espacio abierto a la terraza, bajo una envolvente curva"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "OSLO 4×4 tiene un espacio interior de 14,62 m², de 3.674 × 3.980 mm a ejes, sin baño ni cocina. Delante, una terraza de tarima de 10,09 m², en parte bajo el alero, recibe la puerta de dos hojas. El uso del espacio (dormitorio, estar o estudio) lo decide el comprador."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en milímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies rotuladas en el plano: no equivalen a la superficie útil ni a la construida. El espacio interior coincide con sus cotas a ejes (3.674 × 3.980 mm); la terraza incluye la parte situada bajo el alero. El modelo no incluye baño ni cocina. El mobiliario y el equipamiento no forman parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 42 mm sin aislamiento, está indicada para un uso estacional: alojamiento de temporada, estudio o espacio de descanso. Las soluciones de aislamiento se estudian en el presupuesto. El uso autorizado en cada parcela depende del planeamiento y del proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          { "n": "1", "name": "Espacio interior único", "area": "14,62" }
+        ],
+        "total": "14,62",
+        "exterior": [
+          { "n": "T", "name": "Terraza (exterior)", "area": "10,09" }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "Madera maciza de 42 mm en testeros y envolvente. La envolvente curva continua forma laterales y cubierta, y se prolonga en un alero frontal de 800 mm.",
+          "detail": "El detalle constructivo de la envolvente se facilita con la documentación técnica del pedido."
+        },
+        {
+          "label": "Tipología",
+          "value": "Cabina de un espacio, de planta rectangular, con alero frontal y terraza de tarima delante de la entrada."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "6,36 × 4,06 m de cotas totales, con la terraza. Altura indicada por el fabricante: 2.830 mm.",
+          "detail": "Cotas del plano: 6.358 × 4.064 mm. Cabina con alero: 4.658 mm de longitud. Espacio interior a ejes: 3.674 × 3.980 mm."
+        },
+        {
+          "label": "Superficies",
+          "value": "14,62 m² de espacio interior y 10,09 m² de terraza.",
+          "detail": "Cifras rotuladas en el plano. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared",
+          "value": "Madera maciza de 42 mm, vista por ambas caras y sin aislamiento."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "Curva, integrada en la envolvente. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Terraza",
+          "value": "Tarima de tablas de madera sobre estructura de apoyo, delante de la entrada."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puerta acristalada de dos hojas en el testero frontal y puerta en el testero posterior, de madera, con acristalamiento con cámara.",
+          "detail": "Medidas según el plano del pedido."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Las soluciones de aislamiento para este modelo se estudian en el presupuesto."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        { "element": "Versión", "reference": "Con alero y terraza", "option": "Versiones sin alero o sin terraza, bajo consulta" },
+        { "element": "Pared", "reference": "42 mm", "option": "" },
+        { "element": "Aislamiento", "reference": "Sin aislamiento", "option": "Bajo estudio" },
+        { "element": "Acabado de cubierta", "reference": "Tégola asfáltica", "option": "Otros acabados bajo estudio" },
+        { "element": "Distribución", "reference": "Un espacio", "option": "Cambios menores sin afectar a la estructura, bajo estudio" }
+      ]
+    }
+  },
+  "notes": [
+    "Primer modelo tipo cabina (envolvente curva, pared única de 42 mm). Sin cambios de theme: se usan campos opcionales existentes.",
+    "eu_height_label 'Altura' + eu_wall_height '2.830 mm': altura indicada por el fabricante, no altura de muro (la ficha no da altura de muro).",
+    "eu_plan_views.layout_label 'Interior': la tercera imagen es un render interior, no una planta amueblada; se enlaza como eu_layout_image con su pie propio.",
+    "Opciones: sin opción de grosor de pared (opción vacía → '—'); sin carpinterías Superior/Premium ni canalones (la ficha no los ofrece).",
+    "Dimensiones máximas 6,36 × 4,06 m = cotas totales con terraza (sin discrepancia con la ficha). Superficies rotuladas: interior 14,62 m², terraza 10,09 m² (incluye la parte bajo el alero).",
+    "Galería en el orden de la ficha: portada en perspectiva, testero frontal, interior, plano."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_OSLO_4x4.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios; mismo MD5 que en docs/catalogo/sistema-europeo/)"
+  }
+}
