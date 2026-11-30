@@ -208,3 +208,7 @@ Retrocompatible. En `custom.eu_rooms.rooms` se admiten filas `{"group":"Planta b
 - Dos plantas con plano acotado cada una: el bloque de planta conmuta «Planta baja / Planta alta» entre los dos planos acotados; las plantas amuebladas quedan en la galería (posiciones 3 y 4, que muestran las 4 primeras imágenes).
 - Tabla agrupada por plantas con subtotales (36,71 + 36,55 = 73,26 m²); terraza en L 25,38 m² (rotulada). 9,07 × 7,51 m con terraza; pared 68 mm sin alternativa de espesor; altura de muro 3.120 mm.
 - Sincronización del tema verificada por `checksumMd5` (plan y CSS).
+
+## Plantilla: medida en lugar de superficie (2026-11-30)
+
+Retrocompatible. Una fila de `custom.eu_rooms` (recintos o exterior) con `"dim":"596 × 198 cm"` muestra esa medida en lugar de «… m²». Para porches o balcones sin superficie publicada.

@@ -1,0 +1,249 @@
+{
+  "product": {
+    "match_title": "OKA",
+    "handle": "oka",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE"
+  },
+  "media_alt_by_position": [
+    "OKA, casa de madera de dos plantas con cubierta a dos aguas, porche con barandilla y balcón cubierto en la fachada principal. Render ilustrativo; mobiliario y pavimento exterior no incluidos",
+    "OKA, vista en perspectiva del porche, el balcón y la fachada lateral. Render ilustrativo",
+    "OKA, distribución amueblada de la planta baja, girada respecto al plano, con el porche a la izquierda. Representación ilustrativa",
+    "OKA, distribución amueblada de la planta alta bajo cubierta, con el balcón a la izquierda. Representación ilustrativa",
+    "OKA, plano acotado de planta baja y planta alta con superficies"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una casa compacta de dos plantas con porche y balcón cubiertos en la fachada principal."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "En la planta baja, cocina y comedor abiertos al salón con la escalera, un dormitorio, un baño y un vestíbulo de entrada desde el porche. Arriba, bajo la cubierta, un espacio abierto que puede usarse como dormitorio y sale al balcón."
+    },
+    "eu_dimensions": {
+      "type": "single_line_text_field",
+      "value": "5,96 × 5,96 m"
+    },
+    "eu_dimensions_label": {
+      "type": "single_line_text_field",
+      "value": "Cuerpo de la casa"
+    },
+    "eu_interior_area": {
+      "type": "single_line_text_field",
+      "value": "45,3 m²"
+    },
+    "eu_terrace_area": {
+      "type": "single_line_text_field",
+      "value": "1,98 m de fondo"
+    },
+    "eu_terrace_label": {
+      "type": "single_line_text_field",
+      "value": "Porche y balcón"
+    },
+    "eu_layout": {
+      "type": "single_line_text_field",
+      "value": "2 dormitorios · 1 baño"
+    },
+    "eu_wall_height": {
+      "type": "single_line_text_field",
+      "value": "2.730 mm"
+    },
+    "eu_wall": {
+      "type": "single_line_text_field",
+      "value": "68 mm de madera maciza"
+    },
+    "eu_roof": {
+      "type": "single_line_text_field",
+      "value": "A dos aguas"
+    },
+    "eu_insulation": {
+      "type": "single_line_text_field",
+      "value": "Opcional"
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Una zona de día abierta abajo y un espacio libre bajo la cubierta"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "La planta baja reúne cocina, comedor y salón en una zona de día abierta, con la escalera, un dormitorio, un baño y un vestíbulo de entrada desde el porche. La planta alta es un único espacio bajo cubierta, comunicado por el hueco de la escalera, que sale al balcón y puede usarse como dormitorio, sala o zona de trabajo."
+    },
+    "eu_plan_views": {
+      "type": "json",
+      "value": {
+        "figure_label": "Plano de referencia",
+        "plan_label": "Plano acotado",
+        "layout_label": "Planta baja amueblada",
+        "layout_caption": "Planta baja amueblada, girada respecto al plano (porche a la izquierda). Representación ilustrativa: mobiliario no incluido."
+      }
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Planta baja (izquierda) y planta alta (derecha). Cotas en centímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies rotuladas en el plano: no equivalen a la útil ni a la construida; dos de ellas figuran en número entero (7 m²). Cocina, comedor y salón forman una zona de día abierta, separada solo por un tabique corto. En la planta alta, las franjas rayadas junto a los faldones son de altura reducida. Las superficies del porche y el balcón se están verificando. El equipamiento de cocina y baño no forma parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 68 mm sin aislamiento, admite incorporar aislamiento. Para un uso prolongado conviene añadirlo en paredes, cubierta y suelo. Disponer de dormitorios y baño no implica aptitud como vivienda: el uso autorizado depende del planeamiento, la parcela y el proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          {
+            "group": "Planta baja"
+          },
+          {
+            "name": "Salón con escalera",
+            "area": "13,42"
+          },
+          {
+            "name": "Cocina y comedor",
+            "area": "7,00"
+          },
+          {
+            "name": "Dormitorio",
+            "area": "7,00"
+          },
+          {
+            "name": "Baño",
+            "area": "3,27"
+          },
+          {
+            "name": "Vestíbulo de entrada",
+            "area": "3,27"
+          },
+          {
+            "name": "Suma planta baja",
+            "area": "33,96",
+            "subtotal": true
+          },
+          {
+            "group": "Planta alta, bajo cubierta"
+          },
+          {
+            "name": "Espacio abierto (dormitorio)",
+            "area": "11,30"
+          }
+        ],
+        "total": "45,26",
+        "exterior": [
+          {
+            "name": "Porche (exterior)",
+            "dim": "596 × 198 cm"
+          },
+          {
+            "name": "Balcón cubierto (exterior)",
+            "dim": "596 × 198 cm"
+          }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "OKA pertenece a la familia Sistema Europeo de Ideas Exteriores. Los muros se forman mediante perfiles horizontales de madera maciza mecanizados en taller y ensamblados durante el montaje.",
+          "detail": "Los perfiles, de abeto, se apilan mediante uniones machihembradas y se traban en las esquinas. La pared es a la vez cerramiento y elemento portante."
+        },
+        {
+          "label": "Tipología",
+          "value": "Casa de dos plantas, con la alta bajo cubierta. Porche delantero con barandilla y balcón cubierto encima, ambos bajo la prolongación de la cubierta."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "Cuerpo de la casa de 5,96 × 5,96 m. Porche y balcón de 1,98 m de fondo en todo el frente. Altura de muro: 2.730 mm.",
+          "detail": "Cotas del plano: 596 × 596 cm (cotas totales) y 198 cm de fondo de porche y balcón."
+        },
+        {
+          "label": "Superficies",
+          "value": "33,96 m² de recintos en planta baja y 11,30 m² en planta alta.",
+          "detail": "Superficies rotuladas en el plano. Superficie útil, construida y de porche y balcón pendientes de verificación."
+        },
+        {
+          "label": "Pared exterior",
+          "value": "Madera maciza de 68 mm, vista por ambas caras y sin aislamiento. Admite aislamiento."
+        },
+        {
+          "label": "Suelo y forjado",
+          "value": "Estructura de madera tratada con tarima interior, forjado de madera entre plantas y escalera interior.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "A dos aguas, con la madera vista desde el interior. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Vigas de madera y tablero machihembrado de 17 mm. Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Porche y balcón",
+          "value": "Tarima de madera tratada bajo la cubierta, con barandilla de madera.",
+          "detail": "Tablas impregnadas de 25 mm sobre rastreles biselados."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puertas y ventanas de madera con acristalamiento con cámara: seis ventanas y cinco puertas.",
+          "detail": "Gama Superior. Ventanas: dos de 1.590 × 1.300 mm, tres de 890 × 1.300 mm y una de 790 × 800 mm. Puertas: una de 990 × 2.100 mm y cuatro de 890 × 2.000 mm."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Puede incorporarse en paredes, cubierta y suelo, por separado."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        {
+          "element": "Pared exterior",
+          "reference": "68 mm",
+          "option": "—"
+        },
+        {
+          "element": "Aislamiento",
+          "reference": "Sin aislamiento",
+          "option": "Paredes, cubierta y suelo, por separado"
+        },
+        {
+          "element": "Acabado de cubierta",
+          "reference": "Tégola asfáltica",
+          "option": "Chapa de acero (dos perfiles) · Fibrocemento"
+        },
+        {
+          "element": "Ventanas",
+          "reference": "Superior",
+          "option": "Premium"
+        },
+        {
+          "element": "Puertas",
+          "reference": "Superior",
+          "option": "Premium"
+        },
+        {
+          "element": "Canalones y bajantes",
+          "reference": "No incluidos",
+          "option": "Acero o PVC"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Cifra de cabecera = cuerpo de la casa 5,96 × 5,96 m sin porche (eu_dimensions_label «Cuerpo de la casa»), como rotula la ficha; con porche serían 5,96 × 7,94 m.",
+    "Porche y balcón sin superficie publicada: en cabecera '1,98 m de fondo' y en la tabla filas con 'dim' (596 × 198 cm).",
+    "Un único plano con las dos plantas: bloque de planta 'Plano acotado / Planta baja amueblada'; planta alta amueblada en la galería.",
+    "Recintos sin numerar en el plano; dos superficies rotuladas en número entero (7 m²)."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_OKA.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios)"
+  }
+}

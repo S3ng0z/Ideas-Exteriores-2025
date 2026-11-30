@@ -2,7 +2,7 @@
   IE · Sistema Europeo · planta y distribución de referencia.
   custom.eu_rooms (json): {"rooms":[{"n":"1","name":"Salón-comedor","area":"15,8"}],"total":"46,3","exterior":[{"n":"1","name":"Terraza cubierta (exterior)","area":"9,5"}]}
   custom.eu_plan_image / custom.eu_layout_image (file_reference, imagen). custom.eu_plan_heading / custom.eu_plan_intro / custom.eu_plan_caption / custom.eu_plan_note sustituyen al pie y la nota comunes; si los recintos no llevan "n", se oculta la columna Nº. Si faltan, se buscan en las imágenes del producto por texto alternativo («plano» / «amueblad»).
-  Opcionales: custom.eu_plan_views (json) {"figure_label","plan_label","layout_label","layout_caption"} para modelos sin plano acotado (p. ej. planta baja / planta alta). Filas opcionales en rooms: {"group":"Planta baja"} (encabezado) y {"name":"Suma planta baja","area":"36,71","subtotal":true}. Recintos sin "area": tabla de dos columnas con "detail" y cabeceras en rooms.head (["Planta","Espacios"]).
+  Opcionales: custom.eu_plan_views (json) {"figure_label","plan_label","layout_label","layout_caption"} para modelos sin plano acotado (p. ej. planta baja / planta alta). Filas opcionales en rooms: {"group":"Planta baja"} (encabezado) y {"name":"Suma planta baja","area":"36,71","subtotal":true}. Fila con "dim" (p. ej. "596 × 198 cm") muestra la medida en lugar de la superficie. Recintos sin "area": tabla de dos columnas con "detail" y cabeceras en rooms.head (["Planta","Espacios"]).
 {% endcomment %}
 {% liquid
   assign rooms = product.metafields.custom.eu_rooms.value
@@ -93,9 +93,9 @@
                 {% if room.group != blank %}
                   <tr class="is-group"><th scope="colgroup" colspan="{{ col_count }}">{{ room.group }}</th></tr>
                 {% elsif room.subtotal %}
-                  <tr class="is-subtotal">{% if show_idx %}<td></td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                  <tr class="is-subtotal">{% if show_idx %}<td></td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{% if room.dim != blank %}{{ room.dim }}{% else %}{{ room.area }} m²{% endif %}</td></tr>
                 {% else %}
-                  <tr>{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                  <tr>{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{% if room.dim != blank %}{{ room.dim }}{% else %}{{ room.area }} m²{% endif %}</td></tr>
                 {% endif %}
               {% endfor %}
             </tbody>
@@ -109,7 +109,7 @@
             <table class="ie-eu-table ie-eu-table--follow">
               <tbody>
                 {% for room in rooms.exterior %}
-                  <tr class="is-exterior">{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                  <tr class="is-exterior">{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{% if room.dim != blank %}{{ room.dim }}{% else %}{{ room.area }} m²{% endif %}</td></tr>
                 {% endfor %}
               </tbody>
             </table>
