@@ -251,3 +251,8 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 - **Renders exteriores reutilizados de OSLO 4×4** (lo declara la ficha): avisado en alt, descripción y `eu_plan_note`. Planta amueblada real, misma orientación que el plano.
 - IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración». Sin cambios de theme.
 - QA en la tienda real (WebFetch): rótulos de cabecera propios, tabla con Nº y suma, opciones con «—» en pared, aviso de renders y ficha enlazada.
+
+## TEIDE · aplicado el 2026-11-30
+
+- Producto `TEIDE` (`/products/teide`, `gid://shopify/Product/16284142797144`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; plano y distribución enlazados; ficha IE-SE-01 (`GenericFile/75611778122072`). Datos en `docs/product-migrations/2026-11-30-teide-sistema-europeo.json`. Sin cambios de plantilla.
+- Sin terraza ni porche (regla MILK). 8,00 × 6,25 m = cotas totales (entre ejes 7.705 × 5.985 mm); recintos 1–4, suma 46,32 m². Pared 34 mm sin aislar (uso estacional), opción 44 mm; carpinterías Silver line; altura de muro 2.430 mm.
