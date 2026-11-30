@@ -2,7 +2,7 @@
   IE · Sistema Europeo · galería, datos clave, precio y navegación interna del modelo.
   El encabezado (migas, H1, introducción) lo pinta ie-european-product-header.
   Datos del modelo: Product (título, imágenes, precio) + metafields custom.eu_*.
-  Rótulos opcionales: custom.eu_dimensions_label (por defecto «Dimensiones máximas») y custom.eu_height_label («Altura de pared»).
+  Rótulos opcionales: custom.eu_dimensions_label (por defecto «Dimensiones máximas») y custom.eu_height_label («Altura de pared») y custom.eu_interior_label («Recintos interiores»).
   Contenido común del sistema: ajustes de la sección. Sin datos de modelo hard-coded.
 {% endcomment %}
 {% liquid
@@ -15,6 +15,7 @@
   assign eu_wall_height = product.metafields.custom.eu_wall_height.value
   assign eu_dimensions_label = product.metafields.custom.eu_dimensions_label.value | default: 'Dimensiones máximas'
   assign eu_height_label = product.metafields.custom.eu_height_label.value | default: 'Altura de pared'
+  assign eu_interior_label = product.metafields.custom.eu_interior_label.value | default: 'Recintos interiores'
   assign eu_cover = product.featured_media.preview_image | default: product.featured_image
   assign eu_model_param = eu_name | url_encode
   assign eu_quote = section.settings.quote_link | append: '?modelo=' | append: eu_model_param
@@ -75,7 +76,7 @@
           {% if eu_interior != blank %}
             <div class="ie-eu-hero__metric">
               <svg class="ie-eu__icon" viewBox="0 0 28 28" aria-hidden="true"><path d="M3.5 13 14 4l10.5 9M6 11v13h16V11M11.5 24v-7h5v7"/></svg>
-              <div><dt>Recintos interiores</dt><dd>{{ eu_interior | escape }}</dd></div>
+              <div><dt>{{ eu_interior_label | escape }}</dt><dd>{{ eu_interior | escape }}</dd></div>
             </div>
           {% endif %}
           {% if eu_terrace != blank %}
