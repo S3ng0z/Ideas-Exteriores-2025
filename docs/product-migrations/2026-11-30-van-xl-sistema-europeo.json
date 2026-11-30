@@ -1,0 +1,215 @@
+{
+  "product": {
+    "match_title": "VAN XL",
+    "handle": "van-xl",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE"
+  },
+  "media_alt_by_position": [
+    "VAN XL, casa de madera de una planta con cubierta a dos aguas y porche integrado en el hastial de acceso. Render ilustrativo; camino y vegetación no incluidos",
+    "VAN XL, vista en perspectiva del hastial con el porche y la fachada lateral. Render ilustrativo",
+    "VAN XL, distribución amueblada en vista cenital, con la misma orientación que el plano. Representación ilustrativa",
+    "VAN XL, plano de planta acotado con superficies"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una casa de una planta con dos dormitorios, baño y un porche integrado bajo la cubierta."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "Desde el porche del hastial, una puerta acristalada de dos hojas da paso a la zona de día, con salón y cocina abierta. La zona de día comunica con dos dormitorios y con un baño."
+    },
+    "eu_dimensions": {
+      "type": "single_line_text_field",
+      "value": "6,75 × 5,76 m"
+    },
+    "eu_interior_area": {
+      "type": "single_line_text_field",
+      "value": "32,8 m²"
+    },
+    "eu_terrace_area": {
+      "type": "single_line_text_field",
+      "value": "5,2 m²"
+    },
+    "eu_terrace_label": {
+      "type": "single_line_text_field",
+      "value": "Porche cubierto"
+    },
+    "eu_layout": {
+      "type": "single_line_text_field",
+      "value": "2 dormitorios · 1 baño"
+    },
+    "eu_wall_height": {
+      "type": "single_line_text_field",
+      "value": "2.295 mm"
+    },
+    "eu_wall": {
+      "type": "single_line_text_field",
+      "value": "34 mm de madera maciza; opción 44 mm"
+    },
+    "eu_roof": {
+      "type": "single_line_text_field",
+      "value": "A dos aguas"
+    },
+    "eu_insulation": {
+      "type": "single_line_text_field",
+      "value": "Opcional"
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Una zona de día central entre el porche, los dormitorios y el baño"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "VAN XL entra desde el porche a una zona de día con salón y cocina abierta de unos 15,7 m². A un lado quedan los dos dormitorios, de 6,84 m² cada uno; al fondo, el baño. El porche, bajo la propia cubierta, ocupa el resto del hastial de acceso."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en centímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Recintos rotulados en el plano; porche calculado con sus cotas (430,8 × 120 cm). No equivalen a la superficie útil ni a la construida. Las cotas parciales no suman exactamente las totales; la cota parcial de 405,2 cm está en revisión. Los usos son los de la planta amueblada; el mobiliario y el equipamiento de cocina y baño no forman parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 34 mm sin aislamiento, está indicada para un uso estacional. Para un uso prolongado conviene la pared de 44 mm con aislamiento en paredes, cubierta y suelo. Disponer de dormitorios y baño no implica aptitud como vivienda: el uso autorizado depende del planeamiento, la parcela y el proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          {
+            "name": "Salón",
+            "area": "12,55"
+          },
+          {
+            "name": "Cocina (abierta al salón)",
+            "area": "3,10"
+          },
+          {
+            "name": "Baño",
+            "area": "3,50"
+          },
+          {
+            "name": "Dormitorio",
+            "area": "6,84"
+          },
+          {
+            "name": "Dormitorio",
+            "area": "6,84"
+          }
+        ],
+        "total": "32,83",
+        "exterior": [
+          {
+            "name": "Porche cubierto (exterior)",
+            "area": "5,17"
+          }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "VAN XL pertenece a la familia Sistema Europeo de Ideas Exteriores. Los muros se forman mediante perfiles horizontales de madera maciza mecanizados en taller y ensamblados durante el montaje.",
+          "detail": "Los perfiles, de abeto, se apilan mediante uniones machihembradas y se traban en las esquinas. La pared es a la vez cerramiento y elemento portante."
+        },
+        {
+          "label": "Tipología",
+          "value": "Casa de una planta con porche frontal integrado bajo la cubierta principal, en el hastial de acceso, junto a uno de los dormitorios."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "6,75 × 5,76 m de cotas totales, con porche. Altura de muro: 2.295 mm.",
+          "detail": "Cotas del plano: 675,2 × 576,2 cm. Porche: 430,8 × 120 cm."
+        },
+        {
+          "label": "Superficies",
+          "value": "32,83 m² de recintos interiores y 5,17 m² de porche cubierto.",
+          "detail": "Recintos: suma de las superficies rotuladas. Porche: según cotas. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared exterior",
+          "value": "Madera maciza de 34 mm, vista por ambas caras y sin aislamiento. Disponible en 44 mm, necesaria para aislar las paredes."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "A dos aguas, con la madera vista desde el interior. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Vigas de madera y tablero machihembrado de 17 mm. Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Porche",
+          "value": "Tarima de madera tratada bajo la cubierta.",
+          "detail": "Tablas impregnadas de 25 mm sobre rastreles biselados."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puertas y ventanas de madera con acristalamiento con cámara: seis ventanas, una puerta de dos hojas al porche y tres puertas interiores.",
+          "detail": "Gama Silver line. Ventanas: cuatro de 1.200 × 1.200 mm, una de 800 × 1.200 mm y una de 600 × 600 mm. Puerta de dos hojas de 1.410 × 1.930 mm; puertas interiores de 900 × 1.930 mm (dos) y de 800 × 1.930 mm (una)."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Puede incorporarse en paredes (con pared de 44 mm), cubierta y suelo, por separado."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        {
+          "element": "Pared exterior",
+          "reference": "34 mm",
+          "option": "44 mm"
+        },
+        {
+          "element": "Aislamiento",
+          "reference": "Sin aislamiento",
+          "option": "Paredes (con 44 mm), cubierta y suelo, por separado"
+        },
+        {
+          "element": "Acabado de cubierta",
+          "reference": "Tégola asfáltica",
+          "option": "Chapa de acero (dos perfiles)"
+        },
+        {
+          "element": "Ventanas",
+          "reference": "Silver line",
+          "option": "Superior · Premium"
+        },
+        {
+          "element": "Puertas",
+          "reference": "Silver line",
+          "option": "Superior · Premium"
+        },
+        {
+          "element": "Canalones y bajantes",
+          "reference": "No incluidos",
+          "option": "Acero o PVC"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "6,75 × 5,76 m = cotas totales del plano con porche.",
+    "El plano no numera los recintos (la ficha sí): se publican sin columna Nº para que coincidan con el plano.",
+    "Porche 5,17 m² por cotas (430,8 × 120 cm). Cotas parciales que no suman las totales; 405,2 cm en revisión (indicado en eu_plan_note)."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_VAN_XL.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios)"
+  }
+}
