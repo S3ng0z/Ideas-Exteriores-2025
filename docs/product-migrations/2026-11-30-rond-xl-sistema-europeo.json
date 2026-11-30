@@ -42,7 +42,7 @@
     },
     "eu_plan_intro": {
       "type": "multi_line_text_field",
-      "value": "ROND XL se entra desde un porche cubierto de 6,02 m² metido en una esquina de la planta. La zona de día, con cocina y comedor, ocupa 9,20 m² y comunica con un dormitorio de 11,75 m² y con un baño de 4,96 m²."
+      "value": "En ROND XL se entra desde un porche cubierto de 6,02 m² metido en una esquina de la planta. La zona de día, con cocina y comedor, ocupa 9,20 m² y comunica con un dormitorio de 11,75 m² y con un baño de 4,96 m²."
     },
     "eu_plan_caption": {
       "type": "single_line_text_field",

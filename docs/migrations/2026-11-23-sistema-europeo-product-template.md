@@ -256,3 +256,11 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 
 - Producto `TEIDE` (`/products/teide`, `gid://shopify/Product/16284142797144`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; plano y distribución enlazados; ficha IE-SE-01 (`GenericFile/75611778122072`). Datos en `docs/product-migrations/2026-11-30-teide-sistema-europeo.json`. Sin cambios de plantilla.
 - Sin terraza ni porche (regla MILK). 8,00 × 6,25 m = cotas totales (entre ejes 7.705 × 5.985 mm); recintos 1–4, suma 46,32 m². Pared 34 mm sin aislar (uso estacional), opción 44 mm; carpinterías Silver line; altura de muro 2.430 mm.
+
+## ROND XL · aplicado el 2026-11-30
+
+- Producto `ROND XL` (`/products/rond-xl`, `gid://shopify/Product/16284142928216`): `sistema-europeo`, `ACTIVE`, publicado en Tienda online; 4 imágenes con alt; plano y planta amueblada enlazados; ficha IE-SE-01 (`GenericFile/75611782480216`). Datos en `docs/product-migrations/2026-11-30-rond-xl-sistema-europeo.json`; fuentes en `docs/catalogo/sistema-europeo/rond-xl/`.
+- Patrón MANITOBA: casa compacta con porche esquinero bajo la cubierta. 6,00 × 5,80 m = cotas totales con porche (entre ejes 5.740 × 5.540 mm). Recintos 1–3 + T a ejes: 25,91 m²; porche rotulado 6,02 m². Pared 34 mm (uso estacional), opción 44 mm; tégola; Silver line.
+- Galería en el orden de la ficha: portada = render frontal (plataforma y escalones ajenos al modelo, indicado en alt). Planta amueblada con la misma orientación que el plano.
+- IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración». Sin cambios de theme.
+- QA en la tienda real (WebFetch): cifras y rótulos de cabecera, encabezado propio de la planta, tabla con Nº y suma 25,91 m², ficha enlazada.
