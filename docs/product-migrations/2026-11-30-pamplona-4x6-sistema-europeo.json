@@ -1,0 +1,225 @@
+{
+  "product": {
+    "match_title": "PAMPLONA 4×6",
+    "handle": "pamplona-4x6",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE"
+  },
+  "media_alt_by_position": [
+    "PAMPLONA 4×6, testero frontal con puerta acristalada de dos hojas y terraza de tarima. Render ilustrativo compartido con PAMPLONA 4×4: no muestra la longitud de este modelo",
+    "PAMPLONA 4×6, vista en perspectiva de la envolvente en arco y la terraza. Render ilustrativo compartido con PAMPLONA 4×4: no muestra la longitud de este modelo",
+    "PAMPLONA 4×6, interior con la envolvente en arco vista. Render ilustrativo; mobiliario no incluido",
+    "PAMPLONA 4×6, plano de planta acotado con sala, recinto posterior y terraza"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una cabina de dos recintos con envolvente en arco, alero frontal y terraza de tarima."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "La envolvente en arco forma a la vez paredes y cubierta y se prolonga en un alero sobre la entrada. Desde la terraza, una puerta acristalada de dos hojas da paso a una sala; al fondo, tras un tabique con puerta, hay un segundo recinto con ventana en el testero posterior."
+    },
+    "eu_dimensions": {
+      "type": "single_line_text_field",
+      "value": "5,94 × 4,13 m"
+    },
+    "eu_dimensions_label": {
+      "type": "single_line_text_field",
+      "value": "Cabina con alero"
+    },
+    "eu_interior_area": {
+      "type": "single_line_text_field",
+      "value": "19,86 m²"
+    },
+    "eu_interior_label": {
+      "type": "single_line_text_field",
+      "value": "Superficie en planta"
+    },
+    "eu_terrace_area": {
+      "type": "single_line_text_field",
+      "value": "10,25 m²"
+    },
+    "eu_terrace_label": {
+      "type": "single_line_text_field",
+      "value": "Terraza"
+    },
+    "eu_layout": {
+      "type": "single_line_text_field",
+      "value": "2 recintos · sala y recinto posterior"
+    },
+    "eu_wall_height": {
+      "type": "single_line_text_field",
+      "value": "2.530 mm"
+    },
+    "eu_height_label": {
+      "type": "single_line_text_field",
+      "value": "Altura total"
+    },
+    "eu_wall": {
+      "type": "single_line_text_field",
+      "value": "42 mm de madera maciza"
+    },
+    "eu_roof": {
+      "type": "single_line_text_field",
+      "value": "En arco, integrada en la envolvente"
+    },
+    "eu_insulation": {
+      "type": "single_line_text_field",
+      "value": "Bajo estudio"
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Una sala abierta a la terraza y un recinto independiente al fondo"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "PAMPLONA 4×6 divide el interior en dos: una sala de 12,02 m² en planta, abierta a la terraza por la puerta de dos hojas, y un recinto posterior de 7,84 m² tras un tabique con puerta. Por la forma en arco, la altura baja hacia los laterales: 15,03 m² del total tienen altura libre igual o superior a 1,6 m."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en milímetros, sin escala gráfica. La línea discontinua marca la franja con altura libre ≥ 1,6 m."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Cifras rotuladas en el plano. La superficie en planta de cada recinto coincide con sus cotas a ejes (2.974 y 1.940 × 4.043 mm). Ninguna de estas cifras equivale a superficie útil ni construida. El plano no asigna un uso al recinto posterior ni dibuja aparatos sanitarios ni cocina; su equipamiento no forma parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 42 mm sin aislar, está indicada para un uso estacional: alojamiento de temporada, estudio o espacio de descanso. Las soluciones de aislamiento para este modelo se estudian en el presupuesto. El uso autorizado en cada parcela depende del planeamiento y del proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          {
+            "n": "1",
+            "name": "Sala",
+            "area": "12,02"
+          },
+          {
+            "n": "",
+            "name": "De ellos, con altura libre ≥ 1,6 m",
+            "area": "9,10",
+            "subtotal": true
+          },
+          {
+            "n": "2",
+            "name": "Recinto posterior",
+            "area": "7,84"
+          },
+          {
+            "n": "",
+            "name": "De ellos, con altura libre ≥ 1,6 m",
+            "area": "5,93",
+            "subtotal": true
+          }
+        ],
+        "total": "19,86",
+        "exterior": [
+          {
+            "n": "T",
+            "name": "Terraza (exterior)",
+            "area": "10,25"
+          }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "Madera maciza de 42 mm en testeros y envolvente. La envolvente en arco forma paredes y cubierta, y se prolonga en un alero frontal de 800 mm.",
+          "detail": "El detalle constructivo de la envolvente se facilita con la documentación técnica del pedido."
+        },
+        {
+          "label": "Tipología",
+          "value": "Cabina de dos recintos con envolvente en arco, alero frontal y terraza de tarima delante de la entrada."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "Cabina con alero de 5,94 × 4,13 m. Terraza de 2,50 m de fondo desde el testero. Altura total indicada por el fabricante: 2.530 mm.",
+          "detail": "Cotas del plano: 5.940 × 4.127 mm. Interior a ejes: 2.974 + 1.940 × 4.043 mm."
+        },
+        {
+          "label": "Superficies",
+          "value": "19,86 m² de superficie en planta (12,02 + 7,84), de los que 15,03 m² con altura libre ≥ 1,6 m; terraza de 10,25 m².",
+          "detail": "Cifras rotuladas en el plano. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared",
+          "value": "Madera maciza de 42 mm, vista por ambas caras y sin aislamiento."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "En arco, integrada en la envolvente. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Terraza",
+          "value": "Tarima de tablas de madera sobre estructura de apoyo, delante de la entrada."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puerta acristalada de dos hojas en el testero frontal, puerta interior entre recintos y ventana en el testero posterior, de madera, con acristalamiento con cámara.",
+          "detail": "Medidas según el plano del pedido."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido. Las soluciones de aislamiento para este modelo se estudian en el presupuesto."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        {
+          "element": "Versión",
+          "reference": "Con alero y terraza",
+          "option": "Otras versiones, bajo consulta"
+        },
+        {
+          "element": "Pared",
+          "reference": "42 mm",
+          "option": "—"
+        },
+        {
+          "element": "Aislamiento",
+          "reference": "Sin aislamiento",
+          "option": "Bajo estudio"
+        },
+        {
+          "element": "Acabado de cubierta",
+          "reference": "Tégola asfáltica",
+          "option": "Otros acabados bajo estudio"
+        },
+        {
+          "element": "Distribución",
+          "reference": "Sala y recinto posterior",
+          "option": "Cambios menores sin afectar a la estructura, bajo estudio"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Renders compartidos con PAMPLONA 4×4 (indicado en la ficha): los alt avisan de que no muestran la longitud de este modelo.",
+    "Cabecera «Cabina con alero 5,94 × 4,13 m» (sin terraza), como rotula la ficha.",
+    "Desglose de altura ≥ 1,6 m por recinto (filas subtotal); total 19,86 m².",
+    "Recinto posterior sin uso asignado: no se presenta como baño ni cocina."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_PAMPLONA_4x6.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios)"
+  }
+}
