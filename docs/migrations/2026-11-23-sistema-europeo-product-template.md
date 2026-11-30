@@ -224,3 +224,17 @@ Retrocompatible. Una fila de `custom.eu_rooms` (recintos o exterior) con `"dim":
 ### QA: limitación de `theme_screenshot` (2026-11-30)
 
 La captura de `theme_screenshot` muestra los **valores por defecto** de los campos leídos con `| default:` (`eu_terrace_label`, `eu_height_label`, `eu_plan_heading`, `eu_plan_intro`, `eu_use_note`, `eu_plan_views`), también en modelos ya verificados como MANITOBA. La tienda real los pinta bien (verificado con WebFetch en MANITOBA y OSLO 4×4). No usar la captura para validar esos rótulos: comprobar en la tienda real o leer los metafields por Admin API.
+
+## OKA · aplicado el 2026-11-30
+
+- Producto `OKA` (`/products/oka`, `gid://shopify/Product/16284137849176`): `sistema-europeo`, `ACTIVE`, publicado; 5 imágenes; ficha IE-SE-01 (`GenericFile/75611637580120`). Datos en `docs/product-migrations/2026-11-30-oka-sistema-europeo.json`.
+- Dos plantas en un único plano acotado: conmutador «Plano acotado / Planta baja amueblada»; planta alta amueblada en la galería. Cabecera «Cuerpo de la casa 5,96 × 5,96 m» (sin porche) y «Porche y balcón 1,98 m de fondo» (sin superficie publicada; filas `dim` 596 × 198 cm). Recintos 33,96 + 11,30 = 45,26 m².
+
+## PAMPLONA 4×4 · aplicado el 2026-11-30
+
+- Producto `PAMPLONA 4×4` (`/products/pamplona-4x4`, `gid://shopify/Product/16284138832216`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes (incluye render interior); ficha IE-SE-01 (`GenericFile/75611666940248`). Datos en `docs/product-migrations/2026-11-30-pamplona-4x4-sistema-europeo.json`.
+- Cabina de un espacio en arco, sin baño ni cocina. Cabecera con `eu_interior_label` «Superficie en planta» 14,85 m² (11,24 m² con altura ≥ 1,6 m, como desglose en la tabla) y `eu_height_label` «Altura total» 2.530 mm (dato del fabricante). Pared 42 mm sin aislar, uso estacional.
+
+### Sincronización (2026-11-30)
+
+Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european-product-plan.liquid` aunque el código era válido. Se reenvió tocando el fichero; comprobado por `checksumMd5`.
