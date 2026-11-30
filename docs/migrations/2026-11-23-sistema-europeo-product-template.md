@@ -264,3 +264,8 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 - Galería en el orden de la ficha: portada = render frontal (plataforma y escalones ajenos al modelo, indicado en alt). Planta amueblada con la misma orientación que el plano.
 - IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración». Sin cambios de theme.
 - QA en la tienda real (WebFetch): cifras y rótulos de cabecera, encabezado propio de la planta, tabla con Nº y suma 25,91 m², ficha enlazada.
+
+## VAN XL · aplicado el 2026-11-30
+
+- Producto `VAN XL` (`/products/van-xl`, `gid://shopify/Product/16284144304472`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; plano y distribución enlazados; ficha IE-SE-01 (`GenericFile/75611808727384`). Datos en `docs/product-migrations/2026-11-30-van-xl-sistema-europeo.json`. Sin cambios de plantilla.
+- 6,75 × 5,76 m con porche; recintos 32,83 m² (sin columna Nº: el plano no numera, aunque la ficha sí); porche 5,17 m² por cotas (430,8 × 120 cm). Cotas parciales que no suman las totales y cota de 405,2 cm en revisión: indicado en `eu_plan_note`. Pared 34 mm (uso estacional), opción 44 mm; Silver line.
