@@ -44,6 +44,9 @@
       {%- assign ie_count = block.settings.family.products_count -%}
     {%- elsif block.type == 'product_family' and block.settings.product != blank -%}
       {%- assign ie_count = 1 -%}
+    {%- elsif block.type == 'page_family' and block.settings.collections != blank -%}
+      {%- for col in block.settings.collections -%}{%- assign ie_count = ie_count | plus: col.products_count -%}{%- endfor -%}
+      {%- assign ie_count = ie_count | plus: block.settings.models_add -%}
     {%- endif -%}
     {%- if ie_count > 0 -%}
       {%- assign min_price = 0 -%}
@@ -61,6 +64,15 @@
           {%- endif -%}
         {%- endif -%}
       {%- endfor -%}
+      {%- if block.type == 'page_family' -%}
+        {%- for col in block.settings.collections -%}
+          {%- for p in col.products -%}
+            {%- if p.price_min > 0 -%}
+              {%- if min_price == 0 or p.price_min < min_price -%}{%- assign min_price = p.price_min -%}{%- endif -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endfor -%}
+      {%- endif -%}
       {%- if block.type == 'product_family' -%}
         {%- assign ie_p = block.settings.product -%}
         {%- assign min_price = ie_p.price_min -%}
@@ -557,10 +569,13 @@
         {"type": "text", "id": "system", "label": "Sistema / material"},
         {"type": "url", "id": "system_url", "label": "Página del sistema"},
         {"type": "text", "id": "use_focus", "label": "Enfoque de uso"},
-        {"type": "text", "id": "models_label", "label": "Dato «Modelos»", "default": "Por proyecto"},
+        {"type": "collection_list", "id": "collections", "label": "Colecciones que agrupa (opcional)", "info": "Suma sus modelos y calcula el precio «desde» en vivo.", "limit": 12},
+        {"type": "number", "id": "models_add", "label": "Modelos adicionales (productos sueltos)"},
+        {"type": "text", "id": "models_suffix", "label": "Texto tras el nº de modelos", "info": "Ej.: + a medida"},
+        {"type": "text", "id": "models_label", "label": "Dato «Modelos» (sustituye el cálculo)"},
         {"type": "text", "id": "fact_label", "label": "Etiqueta del dato de medidas"},
         {"type": "text", "id": "surface_override", "label": "Dato de medidas"},
-        {"type": "text", "id": "price_label", "label": "Dato «Desde»", "default": "Presupuesto"},
+        {"type": "text", "id": "price_label", "label": "Dato «Desde» (sustituye el cálculo)"},
         {"type": "text", "id": "cta_label", "label": "Texto del enlace", "default": "Ver solución"}
       ]
     },

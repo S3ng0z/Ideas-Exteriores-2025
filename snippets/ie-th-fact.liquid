@@ -9,6 +9,10 @@
         echo b.settings.models_label | escape
       else
         echo count
+        if b.settings.models_suffix != blank
+          echo ' '
+          echo b.settings.models_suffix | strip | escape
+        endif
       endif
     when 'surface'
       if b.settings.surface_override != blank

@@ -1,225 +1,306 @@
+/* Hub raíz /pages/timber-products (Productos). Sección ie-timber-homes-hub, compartida con Viviendas, Casetas y Estructuras de jardín. */
 {
   "sections": {
-    "hero": {
-      "type": "ie-services-hero",
+    "main": {
+      "type": "ie-timber-homes-hub",
       "blocks": {
-        "summary_1": {
-          "type": "summary",
+        "family_01": {
+          "type": "page_family",
           "settings": {
-            "number": "01",
-            "label": "Viviendas y espacios habitables"
+            "link": "/pages/timber-homes-and-modules",
+            "image": "shopify://shop_images/BURGAS_1.png",
+            "kicker": "01 · Habitar",
+            "title": "Viviendas de madera",
+            "description": "Casas de madera · Sistema Europeo, Entramado Ligero y Sistema SIP, y estudios y oficinas · Sistema SIP.",
+            "system": "Europeo · Entramado · SIP",
+            "use_focus": "Vivienda habitual, segunda residencia o estudio",
+            "collections": [
+              "european-timber-houses",
+              "light-frame-houses",
+              "sip-panel-houses",
+              "sip-offices-and-studios"
+            ],
+            "fact_label": "Familias",
+            "surface_override": "4",
+            "cta_label": "Ver viviendas"
           }
         },
-        "summary_2": {
-          "type": "summary",
+        "family_02": {
+          "type": "page_family",
           "settings": {
-            "number": "02",
-            "label": "Casetas, estudios y espacios auxiliares"
+            "link": "/pages/wooden-sheds-and-outbuildings",
+            "image": "shopify://shop_images/00004.webp",
+            "kicker": "02 · Ampliar",
+            "title": "Casetas de madera",
+            "description": "Minicasas y cabañas · Sistema Europeo, casetas · Sistema SIP SmartFit y CompactKit, y Poolhouse Oasis+.",
+            "system": "Europeo · SIP · Madera y aluminio",
+            "use_focus": "Almacenaje, taller, ocio o piscina",
+            "collections": [
+              "european-timber-mini-houses-and-cabins",
+              "sip-smartfit-sheds",
+              "sip-compactkit-sheds"
+            ],
+            "models_add": 1,
+            "fact_label": "Familias",
+            "surface_override": "4",
+            "cta_label": "Ver casetas"
           }
         },
-        "summary_3": {
-          "type": "summary",
+        "family_03": {
+          "type": "page_family",
           "settings": {
-            "number": "03",
-            "label": "Pérgolas, porches, cenadores y tarimas"
-          }
-        }
-      },
-      "block_order": [
-        "summary_1",
-        "summary_2",
-        "summary_3"
-      ],
-      "settings": {
-        "eyebrow": "Productos de madera",
-        "heading": "Casas, casetas y estructuras de madera para vivir y disfrutar el exterior",
-        "lead": "<p>Explora nuestras familias de producto según el uso que necesitas resolver. Reunimos viviendas, espacios auxiliares y soluciones de jardín en madera con información clara sobre sistema constructivo, alcance, montaje y siguientes pasos.</p>",
-        "primary_label": "Ver todas las soluciones",
-        "primary_link": "/collections/all",
-        "secondary_label": "Solicitar asesoramiento",
-        "secondary_link": "/pages/contact-ideas-exteriores",
-        "summary_title": "Empieza por tu necesidad"
-      }
-    },
-    "families": {
-      "type": "ie-services-cards",
-      "blocks": {
-        "family_homes": {
-          "type": "service",
-          "settings": {
-            "index": "01 · Habitar",
-            "heading": "Viviendas en madera",
-            "text": "<p>Casas industrializadas para uso residencial, con modelos en entramado ligero y panel SIP. Compara superficies, distribución y precio de partida antes de entrar en el detalle técnico del sistema.</p>",
-            "link_1_label": "Casas de entramado ligero",
-            "link_1": "/collections/light-frame-houses",
-            "link_2_label": "Casas con panel SIP",
-            "link_2": "/collections/sip-panel-houses",
-            "link_3_label": "Estudios y oficinas SIP",
-            "link_3": "/collections/sip-offices-and-studios"
+            "link": "/pages/garden-structures-in-wood",
+            "image": "shopify://shop_images/00026.webp",
+            "kicker": "03 · Exterior",
+            "title": "Estructuras de jardín",
+            "description": "Pérgolas y porches · Madera a medida, cenadores · Madera y tarimas de madera natural o composite WPC ProTech.",
+            "system": "Madera · Composite WPC",
+            "use_focus": "Sombra, reunión y suelo exterior",
+            "collections": [
+              "wooden-gazebos",
+              "natural-wood-decking",
+              "wpc-decking"
+            ],
+            "models_suffix": "+ a medida",
+            "price_label": "Según solución",
+            "fact_label": "Familias",
+            "surface_override": "5",
+            "cta_label": "Ver estructuras"
           }
         },
-        "family_sheds": {
-          "type": "service",
+        "use_01": {
+          "type": "use",
+          "settings": {
+            "index": "01 · Vivir",
+            "title": "Una casa para vivir o descansar",
+            "text": "Vivienda habitual o segunda residencia en Sistema Europeo, Entramado Ligero o Sistema SIP.",
+            "link_1": "/pages/timber-homes-and-modules",
+            "label_1": "Viviendas de madera"
+          }
+        },
+        "use_02": {
+          "type": "use",
           "settings": {
             "index": "02 · Ampliar",
-            "heading": "Casetas, estudios y espacios auxiliares",
-            "text": "<p>Soluciones para jardín, almacenaje, trabajo, ocio o apoyo a piscina. Elige entre formatos compactos, módulos aislados y proyectos a medida según uso, tamaño, acabado y nivel de instalación.</p>",
-            "link_1_label": "SIP Smart Fit",
-            "link_1": "/collections/sip-smartfit-sheds",
-            "link_2_label": "SIP Compact Kit",
-            "link_2": "/collections/sip-compactkit-sheds",
-            "link_3_label": "Casetas a medida",
-            "link_3": "/pages/bespoke-wooden-sheds"
+            "title": "Más espacio en el jardín",
+            "text": "Almacenaje, taller, estudio, una cabaña de temporada o un espacio para la zona de piscina.",
+            "link_1": "/pages/wooden-sheds-and-outbuildings",
+            "label_1": "Casetas de madera",
+            "link_2": "/pages/timber-homes-and-modules",
+            "label_2": "Viviendas de madera (estudios y oficinas)"
           }
         },
-        "family_garden": {
-          "type": "service",
+        "use_03": {
+          "type": "use",
           "settings": {
             "index": "03 · Exterior",
-            "heading": "Pérgolas, porches y cenadores",
-            "text": "<p>Estructuras de madera para crear sombra, protección y nuevas zonas de estancia exterior. Compara solución, cubierta, dimensiones, apoyo, anclaje y nivel de personalización.</p>",
-            "link_1_label": "Pérgolas de madera",
-            "link_1": "/pages/bespoke-wooden-pergolas",
-            "link_2_label": "Porches de madera",
-            "link_2": "/pages/bespoke-wooden-porches",
-            "link_3_label": "Cenadores y gazebos",
-            "link_3": "/collections/wooden-gazebos"
+            "title": "Sombra, reunión y suelo exterior",
+            "text": "Pérgolas, porches y cenadores para estar fuera, y tarimas de madera natural o composite WPC.",
+            "link_1": "/pages/garden-structures-in-wood",
+            "label_1": "Estructuras de jardín"
           }
         },
-        "family_decking": {
-          "type": "service",
+        "alternative_01": {
+          "type": "alternative",
           "settings": {
-            "index": "04 · Pavimentar",
-            "heading": "Tarimas exteriores",
-            "text": "<p>Pavimentos para terrazas, porches, piscinas y jardines. Elige entre madera natural, por su tacto y carácter, o tarima tecnológica WPC, orientada a reducir mantenimiento y aportar estabilidad en exterior.</p>",
-            "link_1_label": "Tarima de madera natural",
-            "link_1": "/collections/natural-wood-decking",
-            "link_2_label": "Tarima tecnológica WPC Protech",
-            "link_2": "/collections/wpc-protech-decking",
-            "link_3_label": "",
-            "link_3": ""
+            "index": "01 · Técnica",
+            "title": "Sistemas constructivos",
+            "text": "Sistema Europeo, Entramado Ligero y Sistema SIP: cómo funcionan y cuándo encaja cada uno.",
+            "link": "/pages/timber-building-systems",
+            "label": "Ver sistemas"
+          }
+        },
+        "alternative_02": {
+          "type": "alternative",
+          "settings": {
+            "index": "02 · Servicios",
+            "title": "Servicios para tu proyecto",
+            "text": "Diseño, licencias, bases, montaje y mantenimiento para completar el producto elegido.",
+            "link": "/pages/services",
+            "label": "Ver servicios"
+          }
+        },
+        "alternative_03": {
+          "type": "alternative",
+          "settings": {
+            "index": "03 · Evidencia",
+            "title": "Trabajos realizados",
+            "text": "Proyectos en madera ya ejecutados, como referencia de soluciones y acabados.",
+            "link": "/pages/wood-project-gallery",
+            "label": "Ver proyectos"
+          }
+        },
+        "criterion_01": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso previsto",
+            "text": "Vivir, trabajar, guardar o disfrutar del exterior. El uso condiciona aislamiento, instalaciones y documentación."
+          }
+        },
+        "criterion_02": {
+          "type": "criterion",
+          "settings": {
+            "title": "Parcela y normativa",
+            "text": "Clasificación del suelo, distancias, accesos y ordenanza municipal. Conviene verificarlos antes de elegir modelo."
+          }
+        },
+        "criterion_03": {
+          "type": "criterion",
+          "settings": {
+            "title": "Alcance del precio",
+            "text": "Kit, suministro con montaje o terminación completa no son precios equivalentes. Compara siempre las mismas partidas."
+          }
+        },
+        "criterion_04": {
+          "type": "criterion",
+          "settings": {
+            "title": "Base, transporte y montaje",
+            "text": "La base de apoyo, el acceso para el transporte y la descarga forman parte del coste real."
+          }
+        },
+        "resource_01": {
+          "type": "resource",
+          "settings": {
+            "index": "01 · Proyecto",
+            "title": "Proyectos y licencias",
+            "text": "Documentación técnica y tramitación municipal cuando el producto lo requiere.",
+            "link": "/pages/project-management-permits"
+          }
+        },
+        "resource_02": {
+          "type": "resource",
+          "settings": {
+            "index": "02 · Entrega",
+            "title": "Transporte y entrega",
+            "text": "Accesos, descarga y planificación logística hasta la parcela.",
+            "link": "/pages/wooden-houses-and-sheds-delivery"
+          }
+        },
+        "resource_03": {
+          "type": "resource",
+          "settings": {
+            "index": "03 · Garantía",
+            "title": "Garantías",
+            "text": "Condiciones de garantía de nuestras casas y casetas de madera.",
+            "link": "/pages/prefabricated-wooden-house-warranties"
+          }
+        },
+        "resource_04": {
+          "type": "resource",
+          "settings": {
+            "index": "04 · Pago",
+            "title": "Formas de pago y financiación",
+            "text": "Modalidades de pago y opciones de financiación disponibles.",
+            "link": "/pages/payment-and-financing-options"
+          }
+        },
+        "faq_01": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Por dónde empiezo si no sé qué producto necesito?",
+            "answer": "Empieza por el uso: vivir, ampliar el espacio del jardín o equipar el exterior. Cada tipo de producto te lleva a sus familias y, desde ahí, a los modelos."
+          }
+        },
+        "faq_02": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué incluye el precio «desde»?",
+            "answer": "Es el precio de partida del modelo más económico en su configuración de referencia. Base, transporte, montaje, proyecto, licencias e instalaciones solo están incluidos cuando la ficha o la propuesta lo indican."
+          }
+        },
+        "faq_03": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia?",
+            "answer": "Depende del producto, del municipio, de las dimensiones y del uso. Una vivienda requiere, con carácter general, proyecto y licencia; casetas y estructuras de jardín dependen de la ordenanza municipal."
+          }
+        },
+        "faq_04": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Hacéis proyectos a medida?",
+            "answer": "Partimos de modelos y soluciones definidos. Pérgolas, porches y casetas a medida se estudian por proyecto; en el resto, los cambios que afectan a estructura o envolvente requieren revisión técnica."
+          }
+        },
+        "faq_05": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Os encargáis del montaje?",
+            "answer": "Podemos coordinar base, transporte y montaje según el producto y la ubicación. El alcance concreto se define en cada propuesta."
           }
         }
       },
       "block_order": [
-        "family_homes",
-        "family_sheds",
-        "family_garden",
-        "family_decking"
+        "family_01",
+        "family_02",
+        "family_03",
+        "use_01",
+        "use_02",
+        "use_03",
+        "alternative_01",
+        "alternative_02",
+        "alternative_03",
+        "criterion_01",
+        "criterion_02",
+        "criterion_03",
+        "criterion_04",
+        "resource_01",
+        "resource_02",
+        "resource_03",
+        "resource_04",
+        "faq_01",
+        "faq_02",
+        "faq_03",
+        "faq_04",
+        "faq_05"
       ],
       "settings": {
-        "eyebrow": "Familias de producto",
-        "heading": "Elige primero qué espacio quieres crear",
-        "intro": "<p>La tecnología constructiva es importante, pero llega después de definir la necesidad. Por eso organizamos el catálogo por uso y familia, y conectamos cada opción con el sistema, el montaje y los servicios que necesita.</p>"
-      }
-    },
-    "decision": {
-      "type": "ie-services-process",
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "number": "01",
-            "heading": "Define el uso",
-            "text": "Vivienda, trabajo, almacenaje, piscina, sombra, estancia exterior o pavimento."
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "number": "02",
-            "heading": "Compara la familia",
-            "text": "Revisa tamaño, distribución, nivel de aislamiento, precio de partida y alcance de suministro o montaje."
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "number": "03",
-            "heading": "Valida el sistema",
-            "text": "Entramado ligero, panel SIP o carpintería estructural se eligen según prestaciones, proyecto y solución concreta."
-          }
-        },
-        "step_4": {
-          "type": "step",
-          "settings": {
-            "number": "04",
-            "heading": "Cierra el alcance",
-            "text": "Base, transporte, montaje, protección, licencias y acabados deben quedar definidos antes de contratar."
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4"
-      ],
-      "settings": {
-        "eyebrow": "Cómo elegir",
-        "heading": "Del uso al producto, y del producto al proyecto",
-        "intro": "<p>Una buena elección no empieza comparando tecnologías aisladas. Empieza por el uso, continúa con la familia de producto y termina concretando sistema, configuración y alcance real.</p>"
-      }
-    },
-    "criteria": {
-      "type": "ie-services-confidence",
-      "blocks": {
-        "principle_1": {
-          "type": "principle",
-          "settings": {
-            "heading": "Alcance visible",
-            "text": "Diferenciamos producto, suministro, montaje y trabajos auxiliares para que sepas qué estás comparando."
-          }
-        },
-        "principle_2": {
-          "type": "principle",
-          "settings": {
-            "heading": "Precio contextualizado",
-            "text": "El precio de partida sirve para comparar modelos; base, transporte, instalación, acabados y proyecto pueden modificar el total."
-          }
-        },
-        "principle_3": {
-          "type": "principle",
-          "settings": {
-            "heading": "Sistema adecuado",
-            "text": "Entramado ligero, SIP y soluciones estructurales se relacionan con el uso y las prestaciones, no como categorías desconectadas."
-          }
-        },
-        "principle_4": {
-          "type": "principle",
-          "settings": {
-            "heading": "Proyecto coordinado",
-            "text": "Diseño, licencias, base, montaje, protección y mantenimiento se integran cuando el producto o la parcela lo requieren."
-          }
-        }
-      },
-      "block_order": [
-        "principle_1",
-        "principle_2",
-        "principle_3",
-        "principle_4"
-      ],
-      "settings": {
-        "eyebrow": "Criterios de compra",
-        "heading": "Compara productos con el alcance completo en mente"
-      }
-    },
-    "cta": {
-      "type": "ie-services-cta",
-      "settings": {
-        "eyebrow": "Siguiente paso",
-        "heading": "Cuéntanos qué espacio necesitas y dónde quieres instalarlo",
-        "text": "<p>Con el uso previsto, ubicación, medidas aproximadas y algunas fotografías podemos orientarte hacia la familia de producto, el sistema y el nivel de servicio más adecuados.</p>",
-        "label": "Hablar con el equipo",
-        "link": "/pages/contact-ideas-exteriores"
+        "eyebrow": "Catálogo · Productos en madera",
+        "heading": "Productos de madera para vivir, ampliar y disfrutar del exterior",
+        "lead": "<p>Viviendas, casetas y estructuras de jardín organizadas por uso. Elige el tipo de espacio que necesitas, compara sus familias con datos homogéneos y entra en el modelo que encaja contigo.</p>",
+        "primary_label": "Ver tipos de producto",
+        "secondary_label": "Elegir según el uso",
+        "steps_title": "Empieza por tu necesidad",
+        "step_1": "Elige el tipo de espacio",
+        "step_2": "Compara familias y modelos",
+        "step_3": "Revisa el alcance y pide presupuesto",
+        "uses_eyebrow": "Empieza por el uso",
+        "uses_heading": "¿Qué espacio quieres crear?",
+        "uses_intro": "El sistema constructivo llega después. Primero elige qué necesitas y te indicamos dónde encontrarlo.",
+        "uses_note": "Una caseta o un estudio de jardín no equivale por defecto a una vivienda: el uso residencial depende de la normativa urbanística, del proyecto y de las prestaciones justificadas.",
+        "families_eyebrow": "Tipos de producto",
+        "families_heading": "Tres tipos de producto, un mismo criterio de elección",
+        "families_intro": "Cada tipo agrupa familias comparables. El número de modelos y el precio de partida se actualizan directamente desde el catálogo.",
+        "price_note": "«Desde» es el precio del modelo más económico de cada tipo en su configuración de referencia. En estructuras de jardín depende de la solución: las tarimas se venden por m² y pérgolas y porches se presupuestan por proyecto.",
+        "show_compare": true,
+        "compare_eyebrow": "Comparativa rápida",
+        "compare_heading": "Los tipos de producto, lado a lado",
+        "compare_intro": "Una vista rápida para orientarte. Dentro de cada tipo encontrarás la comparativa detallada de sus familias.",
+        "system_heading": "Materiales y sistemas",
+        "fact_heading": "Familias",
+        "compare_note": "¿Quieres entender cómo se construye cada producto?",
+        "systems_link": "/pages/timber-building-systems",
+        "systems_link_label": "Ver sistemas constructivos",
+        "alternatives_eyebrow": "Más información",
+        "alternatives_heading": "Antes de elegir, conoce cómo trabajamos",
+        "alternatives_intro": "La técnica, los servicios y los proyectos realizados ayudan a decidir con criterio.",
+        "guide_eyebrow": "Antes de elegir",
+        "guide_heading": "Lo que conviene revisar primero",
+        "guide_intro": "Antes de comparar precios, asegúrate de que comparas productos con el mismo uso y el mismo alcance.",
+        "resources_eyebrow": "Del producto a la entrega",
+        "resources_heading": "Información útil para decidir",
+        "resources_intro": "Elegir el producto es el primer paso. Esta información completa el recorrido hasta la entrega.",
+        "faq_eyebrow": "Preguntas frecuentes",
+        "faq_heading": "Dudas habituales antes de elegir",
+        "cta_eyebrow": "Siguiente paso",
+        "cta_heading": "Elige el tipo de espacio. Después, el modelo.",
+        "cta_text": "Con el uso previsto, la ubicación, unas medidas aproximadas y algunas fotografías podemos orientarte hacia el producto y el modelo más adecuados.",
+        "cta_label": "Hablar con el equipo",
+        "contact_link": "/pages/contact-ideas-exteriores"
       }
     }
   },
   "order": [
-    "hero",
-    "families",
-    "decision",
-    "criteria",
-    "cta"
+    "main"
   ]
 }
