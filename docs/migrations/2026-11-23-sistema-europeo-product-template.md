@@ -316,3 +316,10 @@ Precios tomados de la web del proveedor el 30/11/2026 (configuración base; el p
 - Patrón de la página de referencia `/collections/wpc-decking` (`collection.wpc-protech-decking`): sección editorial encima del listado + `main-collection` con la misma configuración (imagen apaisada en lugar de cuadrada, por los renders 3:2).
 - Nueva sección reutilizable `sections/ie-european-collection-hub.liquid` (textos en ajustes y bloques `criterion` / `guide` / `faq`; sin URLs por defecto en el esquema). CSS `assets/ie-european-collection-hub.css`, derivado de `ie-wpc-protech-hub.css` y acotado a `.ie-euc-scope`; los ajustes del listado usan `body:has(.ie-euc-scope)` en lugar de la clase `collection-<handle>`, para no depender del handle.
 - Migas: metafields `custom.n1`/`n2` de cada colección (Productos › Viviendas en madera), como `light-frame-houses`.
+
+## Títulos y URL con superficie interior · 2026-11-30
+
+- Los 24 productos del Sistema Europeo pasan a «MODELO 00,0 m²» (título, H1, miga de pan y SEO title) y a handle `modelo-00-0-m2` (p. ej. `volta-48-3-m2`, `pamplona-4x4-14-85-m2`, `ebro-79-m2`). Superficie = `custom.eu_interior_area`.
+- GIZA no tiene `eu_interior_area` (sin plano acotado): se usa 52,3 m² (total de las dos plantas, 52,33 m², según prensa sectorial). Pendiente de confirmar con la ficha del proveedor.
+- Redirecciones 301: `/products/<modelo>-timber-*` y `/products/<modelo>` apuntan directamente al nuevo handle (sin cadenas).
+- Símbolo € a la derecha: depende del formato de moneda de la tienda (`shop.money_format`, hoy `€{{amount_with_comma_separator}}`), que no se puede cambiar por API. Cambio manual en Configuración › General › Moneda › Formato: `{{amount_with_comma_separator}} €` y `{{amount_with_comma_separator}} € EUR` (tienda y correos). El tema y `facets.js` ya leen ese formato.
