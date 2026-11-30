@@ -1,0 +1,153 @@
+{
+  "product": {
+    "match_title": "OSLO 4×6",
+    "title": "OSLO 4×6",
+    "handle": "oslo-4x6",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE",
+    "vendor": "Ideas Exteriores",
+    "product_type": "Cabina de madera · Sistema Europeo",
+    "tags": ["aseo", "cabina de madera", "cocina", "envolvente curva", "sistema-europeo", "terraza", "uso estacional"],
+    "description_html": "<p>OSLO 4×6 es una cabina de madera con una envolvente curva continua que forma los laterales y la cubierta, y que por delante se prolonga en un alero de 800 mm sobre la entrada.</p><p>Desde la terraza, una puerta acristalada de dos hojas da paso a una sala. Al fondo hay dos recintos pequeños, que la planta amueblada representa como cocina y aseo; el de la cocina tiene una segunda puerta al exterior. Cabina con alero de 5,94 × 4,06 m; recintos interiores 19,5 m² y terraza 10,1 m², según plano. Los renders exteriores son los de OSLO 4×4 y no muestran la longitud de este modelo.</p><p>Configuración de referencia en suministro de kit. Transporte, descarga, montaje, base, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo_title": "OSLO 4×6 · Cabina de madera con sala, cocina, aseo y terraza | Sistema Europeo",
+    "seo_description": "Cabina de madera con envolvente curva, alero frontal de 800 mm y terraza de tarima: sala, cocina y aseo. 19,5 m² interiores y 10,1 m² de terraza. Uso estacional. Suministro en kit."
+  },
+  "media_alt_by_position": [
+    "OSLO 4×6, fachada de entrada de la cabina con envolvente curva, alero y terraza de tarima. Render ilustrativo: es la misma imagen que la de OSLO 4×4 y no muestra la longitud de este modelo; mobiliario y entorno no incluidos",
+    "OSLO 4×6, vista en perspectiva de la entrada y el lateral curvo. Render ilustrativo: es la misma imagen que la de OSLO 4×4 y no muestra la longitud de este modelo; mobiliario y entorno no incluidos",
+    "OSLO 4×6, distribución amueblada vista desde arriba sin cubierta, con la terraza a la izquierda como en el plano. Representación ilustrativa",
+    "OSLO 4×6, plano de planta acotado con recintos, superficies y terraza"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una cabina de madera con sala, cocina y aseo, envolvente curva, alero frontal y terraza de tarima."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "Una envolvente curva continua forma los laterales y la cubierta, y se prolonga en un alero de 800 mm sobre la entrada. Desde la terraza, una puerta acristalada de dos hojas da paso a una sala; al fondo, dos recintos pequeños para cocina y aseo, con una segunda puerta al exterior en la cocina."
+    },
+    "eu_dimensions_label": { "type": "single_line_text_field", "value": "Cabina con alero" },
+    "eu_dimensions": { "type": "single_line_text_field", "value": "5,94 × 4,06 m" },
+    "eu_interior_area": { "type": "single_line_text_field", "value": "19,5 m²" },
+    "eu_terrace_area": { "type": "single_line_text_field", "value": "10,1 m²" },
+    "eu_terrace_label": { "type": "single_line_text_field", "value": "Terraza" },
+    "eu_layout": { "type": "single_line_text_field", "value": "Sala · cocina · aseo" },
+    "eu_height_label": { "type": "single_line_text_field", "value": "Altura" },
+    "eu_wall_height": { "type": "single_line_text_field", "value": "2.830 mm" },
+    "eu_wall": { "type": "single_line_text_field", "value": "42 mm de madera maciza" },
+    "eu_roof": { "type": "single_line_text_field", "value": "Curva, integrada en la envolvente" },
+    "eu_insulation": { "type": "single_line_text_field", "value": "Bajo estudio" },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Una sala abierta a la terraza y dos recintos al fondo"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "OSLO 4×6 tiene una sala de 11,72 m² que se abre a la terraza por una puerta de dos hojas y puede servir de dormitorio o de estudio. Al fondo, dos recintos de 3,88 m² se representan como cocina, con puerta al exterior, y aseo. Delante, una terraza de tarima de 10,09 m² y 2,50 m de fondo, en parte bajo el alero."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en milímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies rotuladas en el plano: no equivalen a la superficie útil ni a la construida. La terraza incluye la parte situada bajo el alero. Los usos son los de la planta amueblada; el equipamiento de cocina y aseo no forma parte del modelo. Los renders exteriores son los de OSLO 4×4 y no muestran la longitud de este modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 42 mm sin aislamiento, está indicada para un uso estacional: alojamiento de temporada, estudio o espacio de descanso. Disponer de cocina y aseo no implica aptitud como vivienda; el uso autorizado depende del planeamiento y del proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          { "n": "1", "name": "Sala", "area": "11,72" },
+          { "n": "2", "name": "Cocina", "area": "3,88" },
+          { "n": "3", "name": "Aseo", "area": "3,88" }
+        ],
+        "total": "19,48",
+        "exterior": [
+          { "n": "T", "name": "Terraza (exterior)", "area": "10,09" }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "Madera maciza de 42 mm en testeros, envolvente y tabiques. La envolvente curva continua forma laterales y cubierta, y se prolonga en un alero frontal de 800 mm.",
+          "detail": "El detalle constructivo de la envolvente se facilita con la documentación técnica del pedido."
+        },
+        {
+          "label": "Tipología",
+          "value": "Cabina de planta rectangular con sala delantera y dos recintos al fondo, alero frontal y terraza de tarima delante de la entrada."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "5,94 × 4,06 m de cabina con alero, sin la terraza. Altura indicada por el fabricante: 2.830 mm.",
+          "detail": "Cotas del plano: 5.940 × 4.064 mm. Interior a ejes: 4.956 × 3.980 mm. Terraza: 2.500 mm de fondo desde el testero frontal."
+        },
+        {
+          "label": "Superficies",
+          "value": "19,48 m² de recintos interiores y 10,09 m² de terraza.",
+          "detail": "Suma rotulada en el plano; terraza rotulada. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared",
+          "value": "Madera maciza de 42 mm, vista por ambas caras y sin aislamiento."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "Curva, integrada en la envolvente. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Terraza",
+          "value": "Tarima de tablas de madera sobre estructura de apoyo, delante de la entrada."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puerta acristalada de dos hojas en el testero frontal, puerta exterior en el testero posterior (en la cocina), dos puertas interiores y ventanas en la cocina y el aseo.",
+          "detail": "De madera, con acristalamiento con cámara. Medidas según el plano del pedido."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Las soluciones de aislamiento para este modelo se estudian en el presupuesto."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        { "element": "Versión", "reference": "Con alero y terraza", "option": "Versiones sin terraza o sin alero, bajo consulta" },
+        { "element": "Pared", "reference": "42 mm", "option": "" },
+        { "element": "Aislamiento", "reference": "Sin aislamiento", "option": "Bajo estudio" },
+        { "element": "Acabado de cubierta", "reference": "Tégola asfáltica", "option": "Otros acabados bajo estudio" },
+        { "element": "Distribución", "reference": "Sala, cocina y aseo", "option": "Cambios menores sin afectar a la estructura, bajo estudio" }
+      ]
+    }
+  },
+  "notes": [
+    "Mismo patrón que OSLO 4×4 (cabina, pared única 42 mm, altura del fabricante con eu_height_label 'Altura').",
+    "Cifra de cabecera con eu_dimensions_label 'Cabina con alero': 5,94 × 4,06 m sin terraza, como en la ficha (la ficha no publica cota total con terraza; no se calcula).",
+    "Los dos renders exteriores son los de OSLO 4×4 (lo dice la ficha): indicado en alt, descripción y eu_plan_note.",
+    "Recintos 1–3 + T rotulados; suma 19,48 m². La tercera imagen sí es planta amueblada (misma orientación que el plano, terraza a la izquierda): sin eu_plan_views.",
+    "Galería en el orden de la ficha: portada = fachada de entrada."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_OSLO_4x6.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios; mismo MD5 que en docs/catalogo/sistema-europeo/)"
+  }
+}
