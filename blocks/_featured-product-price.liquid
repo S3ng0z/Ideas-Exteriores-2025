@@ -4,9 +4,9 @@
   assign product = block.settings.product
 
   if settings.currency_code_enabled_product_cards
-    assign price_min = product.price_min | money_with_currency
+    assign price_min = product.price_min | money | remove: '€' | strip | append: ' €'
   else
-    assign price_min = product.price_min | money
+    assign price_min = product.price_min | money | remove: '€' | strip | append: ' €'
   endif
 
   if product.price_varies

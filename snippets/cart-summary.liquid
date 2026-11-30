@@ -7,7 +7,7 @@
       <span class="cart__summary-item cart__original-total">
         <span class="cart__original-total-label">{{ 'content.cart_subtotal' | t }}</span>
         <span class="cart__original-total-value cart-secondary-typography">
-          {{- cart.original_total_price | money -}}
+          {{- cart.original_total_price | money | remove: '€' | strip | append: ' €' -}}
         </span>
       </span>
       <div class="cart__summary-discounts">
@@ -23,7 +23,7 @@
                 {{ discount.title | escape }}
               </span>
               <span class="cart__discount-value cart-secondary-typography"
-                >-{{ discount.total_allocated_amount | money -}}
+                >-{{ discount.total_allocated_amount | money | remove: '€' | strip | append: ' €' -}}
               </span>
             </li>
           {%- endfor -%}
@@ -46,9 +46,9 @@
 
   {%- liquid
     if settings.currency_code_enabled_cart_total
-      assign total_price = cart.total_price | money_with_currency
+      assign total_price = cart.total_price | money | remove: '€' | strip | append: ' €'
     else
-      assign total_price = cart.total_price | money
+      assign total_price = cart.total_price | money | remove: '€' | strip | append: ' €'
     endif
   -%}
 

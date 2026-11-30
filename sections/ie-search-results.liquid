@@ -50,7 +50,7 @@
                         </span>
                         <span class="ie-search-results__details">
                           <span class="ie-search-results__name">{{ result.title | escape }}</span>
-                          <span class="ie-search-results__price">{{ result.price | money }}</span>
+                          <span class="ie-search-results__price">{{ result.price | money | remove: '€' | strip | append: ' €' }}</span>
                           <span class="ie-search-results__action">Ver producto <span aria-hidden="true">→</span></span>
                         </span>
                       </a>

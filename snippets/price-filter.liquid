@@ -33,21 +33,21 @@
           class="hide-when-empty"
           ref="facetStatus"
           data-currency="{{ localization.country.currency.iso_code }}"
-          data-money-format="{{ shop.money_format }}"
+          data-money-format="{{ shop.money_format | remove: '€' | strip | append: ' €' }}"
           data-range-max="{{ filter.range_max }}"
         >
           {%- if filter.min_value.value != null or filter.max_value.value != null %}
             {%- if filter.min_value.value != null and filter.max_value.value != null %}
-              {{- filter.min_value.value | money -}}
+              {{- filter.min_value.value | money | remove: '€' | strip | append: ' €' -}}
               –
-              {{- filter.max_value.value | money -}}
+              {{- filter.max_value.value | money | remove: '€' | strip | append: ' €' -}}
             {%- elsif filter.min_value.value != null -%}
-              {{ filter.min_value.value | money }}–{{ filter.range_max | money }}
+              {{ filter.min_value.value | money | remove: '€' | strip | append: ' €' }}–{{ filter.range_max | money | remove: '€' | strip | append: ' €' }}
 
             {%- elsif filter.max_value.value != null -%}
-              {{- 0 | money -}}
+              {{- 0 | money | remove: '€' | strip | append: ' €' -}}
               –
-              {{- filter.max_value.value | money -}}
+              {{- filter.max_value.value | money | remove: '€' | strip | append: ' €' -}}
             {%- endif -%}
           {%- endif -%}
         </span>
@@ -129,7 +129,7 @@
         </div>
 
         <div class="price-facet__highest-price">
-          {%- assign formatted_highest_price = filter.range_max | money -%}
+          {%- assign formatted_highest_price = filter.range_max | money | remove: '€' | strip | append: ' €' -%}
           {{ 'content.price_filter' | t: price: formatted_highest_price }}
         </div>
 

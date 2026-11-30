@@ -26,9 +26,9 @@
       <p>El precio mostrado en la ficha es orientativo y debe vincularse a un alcance de suministro documentado.</p>
       {% if basic != blank or standard != blank or passive != blank %}
         <dl class="ie-sip__prices">
-          {% if basic != blank %}<div><dt>BASIC</dt><dd>{{ basic | money_with_currency }}</dd></div>{% endif %}
-          {% if standard != blank %}<div><dt>STANDARD</dt><dd>{{ standard | money_with_currency }}</dd></div>{% endif %}
-          {% if passive != blank %}<div><dt>PASSIVE</dt><dd>{{ passive | money_with_currency }}</dd></div>{% endif %}
+          {% if basic != blank %}<div><dt>BASIC</dt><dd>{{ basic | money | remove: '€' | strip | append: ' €' }}</dd></div>{% endif %}
+          {% if standard != blank %}<div><dt>STANDARD</dt><dd>{{ standard | money | remove: '€' | strip | append: ' €' }}</dd></div>{% endif %}
+          {% if passive != blank %}<div><dt>PASSIVE</dt><dd>{{ passive | money | remove: '€' | strip | append: ' €' }}</dd></div>{% endif %}
         </dl>
         <p class="ie-sip__note">Las configuraciones son denominaciones comerciales. PASSIVE no supone certificación Passivhaus. Confirma partidas e impuestos antes de contratar.</p>
       {% endif %}
@@ -47,9 +47,9 @@
         <article class="ie-sip__tier-card">
           <h4>{{ tier | upcase }} · Paneles SIP</h4>
           {% case tier %}
-          {% when 'basic' %}{% if basic != blank %}<p class="ie-sip__tier-amount">{{ basic | money }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-basic-full' %}</div>
-          {% when 'standard' %}{% if standard != blank %}<p class="ie-sip__tier-amount">{{ standard | money }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-standard-full' %}</div>
-          {% when 'passive' %}{% if passive != blank %}<p class="ie-sip__tier-amount">{{ passive | money }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-passive-full' %}</div>
+          {% when 'basic' %}{% if basic != blank %}<p class="ie-sip__tier-amount">{{ basic | money | remove: '€' | strip | append: ' €' }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-basic-full' %}</div>
+          {% when 'standard' %}{% if standard != blank %}<p class="ie-sip__tier-amount">{{ standard | money | remove: '€' | strip | append: ' €' }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-standard-full' %}</div>
+          {% when 'passive' %}{% if passive != blank %}<p class="ie-sip__tier-amount">{{ passive | money | remove: '€' | strip | append: ' €' }}</p>{% endif %}<div class="ie-sip__tier-copy rte">{% render 'ie-sip-alice-passive-full' %}</div>
           {% endcase %}
         </article>
       {% endfor %}

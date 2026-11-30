@@ -49,7 +49,7 @@
             <p class="ie-sip-pdp__package-label">{{ block.settings.label }}</p>
 
             {% if tier_price != blank %}
-              <p class="ie-sip-pdp__package-price">{{ tier_price | money }}</p>
+              <p class="ie-sip-pdp__package-price">{{ tier_price | money | remove: '€' | strip | append: ' €' }}</p>
             {% endif %}
 
             {% if block.settings.tax_note != blank %}

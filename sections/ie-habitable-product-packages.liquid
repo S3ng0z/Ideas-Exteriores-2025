@@ -67,7 +67,7 @@
         <article class="ie-hab-pdp__package-card ie-hab-pdp__package-card--{{ block.settings.tone }}" {{ block.shopify_attributes }}>
           <header class="ie-hab-pdp__package-head">
             <p class="ie-hab-pdp__package-label">{{ block.settings.label }}</p>
-            {% if tier_price != blank %}<p class="ie-hab-pdp__package-price">{{ tier_price | money }}</p>{% endif %}
+            {% if tier_price != blank %}<p class="ie-hab-pdp__package-price">{{ tier_price | money | remove: '€' | strip | append: ' €' }}</p>{% endif %}
             {% if tier_tax_note != blank %}<p class="ie-hab-pdp__package-tax">{{ tier_tax_note }}</p>{% endif %}
             {% if tier_summary != blank %}<p class="ie-hab-pdp__package-summary">{{ tier_summary }}</p>{% endif %}
           </header>

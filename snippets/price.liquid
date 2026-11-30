@@ -58,11 +58,11 @@
   {%- if selected_variant.unit_price and show_unit_price %}
     {%- liquid
       if product.handle == closest.product.handle and settings.currency_code_enabled_product_pages
-        assign unit_price = selected_variant.unit_price | money_with_currency
+        assign unit_price = selected_variant.unit_price | money | remove: '€' | strip | append: ' €'
       elsif product.handle != closest.product.handle and settings.currency_code_enabled_product_cards
-        assign unit_price = selected_variant.unit_price | money_with_currency
+        assign unit_price = selected_variant.unit_price | money | remove: '€' | strip | append: ' €'
       else
-        assign unit_price = selected_variant.unit_price | money
+        assign unit_price = selected_variant.unit_price | money | remove: '€' | strip | append: ' €'
       endif
     -%}
     {% render 'unit-price', variant: selected_variant, price: unit_price %}
