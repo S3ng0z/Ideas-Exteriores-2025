@@ -278,3 +278,34 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 - Recintos 1–4 con un decimal (rotulados): 48,3 m². Pared 44 mm (opción 68 mm), sin calificar el uso como estacional; cubierta a varias aguas con tégola; carpinterías gama Superior con medidas de la ficha.
 - IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración».
 - QA en la tienda real (WebFetch): cifras y rótulos de cabecera, encabezado y pie de planta propios, tabla 1–4 sin fila exterior, ficha enlazada.
+
+## PVP · Modalidad A (suministro de kit) · aplicado el 2026-11-30
+
+Precios tomados de la web del proveedor el 30/11/2026 (configuración base; el proveedor los marca como provisionales). Campaña Black Friday activa: `price` = precio vigente y `compareAtPrice` = precio sin promoción. **Al terminar la campaña hay que revisar los 24 precios.** Cabinas: versión «con terraza y alero».
+
+| Modelo | PVP (€) | Tachado (€) |
+|---|---:|---:|
+| ALDAN | 33.363 | 39.250 |
+| BURGAS | 16.380 | 19.271 |
+| CATALAN | 49.982 | — |
+| DUERO | 24.989 | 29.399 |
+| EBRO | 37.323 | 43.909 |
+| FORTUNA | 14.234 | 16.746 |
+| GDANSK | 44.995 | 49.994 |
+| GILA | 13.734 | 21.129 |
+| GIZA | 31.486 | 37.042 |
+| KARE | 45.942 | 51.047 |
+| LENA | 8.813 | 13.558 |
+| MANITOBA | 15.448 | 18.174 |
+| MILK | 32.884 | 38.687 |
+| MODERNA | 13.777 | 16.208 |
+| NASSER | 54.591 | — |
+| OKA | 43.642 | — |
+| OSLO 4×4 | 13.193 | 15.521 |
+| OSLO 4×6 | 18.140 | 21.341 |
+| PAMPLONA 4×4 | 11.868 | 13.962 |
+| PAMPLONA 4×6 | 15.139 | 17.811 |
+| ROND XL | 9.425 | 14.500 |
+| TEIDE | 15.566 | 18.313 |
+| VAN XL | 12.768 | 15.021 |
+| VOLTA | 29.748 | 34.998 |
