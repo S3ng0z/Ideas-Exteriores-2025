@@ -1,0 +1,308 @@
+/*
+ * IE · Sistema Europeo · colección. Sección editorial ie-european-collection-hub + listado main-collection
+ * (configuración de /collections/wpc-decking, con imagen apaisada).
+ */
+{
+  "sections": {
+    "ie_euc_intro": {
+      "type": "ie-european-collection-hub",
+      "blocks": {
+        "criterion_1": {
+          "type": "criterion",
+          "settings": {
+            "index": "01 · Cabinas",
+            "title": "OSLO y PAMPLONA",
+            "text": "Una envolvente curva o en arco forma a la vez paredes y cubierta, con alero frontal y terraza de tarima delante de la entrada."
+          }
+        },
+        "criterion_2": {
+          "type": "criterion",
+          "settings": {
+            "index": "02 · Minicasas",
+            "title": "LENA y ROND XL",
+            "text": "Casas compactas de perfiles de madera apilada, con dormitorio, baño y porche cubierto bajo la propia cubierta."
+          }
+        },
+        "criterion_3": {
+          "type": "criterion",
+          "settings": {
+            "index": "03 · Tamaño",
+            "title": "4×4 o 4×6",
+            "text": "Las cabinas 4×4 son un único espacio; las 4×6 suman un segundo recinto. OSLO 4×6 incorpora sala, cocina y aseo."
+          }
+        },
+        "guide_1": {
+          "type": "guide",
+          "settings": {
+            "index": "01 · Suministro",
+            "title": "Kit de madera",
+            "text": "Muros, tabiques, suelo, estructura y tablero de cubierta y carpinterías de la configuración de referencia, mecanizados e identificados, con planos e instrucciones de montaje."
+          }
+        },
+        "guide_2": {
+          "type": "guide",
+          "settings": {
+            "index": "02 · Servicios aparte",
+            "title": "Transporte, descarga y montaje",
+            "text": "Se presupuestan por separado según la ubicación y la disponibilidad. Base, instalaciones y protección de la madera no están incluidas."
+          }
+        },
+        "guide_3": {
+          "type": "guide",
+          "settings": {
+            "index": "03 · Trámites",
+            "title": "Proyecto y licencia",
+            "text": "Una construcción prefabricada no está automáticamente exenta de autorización urbanística. Consulta la normativa de tu municipio antes de comprar."
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Sirven para vivir todo el año?",
+            "answer": "La configuración de referencia está indicada para uso estacional. El uso autorizado en cada parcela depende del planeamiento y del proyecto técnico; consúltalo antes de comprar."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El precio incluye transporte y montaje?",
+            "answer": "No. El precio publicado corresponde al suministro del kit de madera en su configuración de referencia. Transporte, descarga y montaje se presupuestan aparte."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué significa la superficie con altura libre ≥ 1,6 m?",
+            "answer": "En las cabinas PAMPLONA, la forma en arco hace que la altura baje hacia los laterales. Su ficha indica qué parte de la superficie en planta tiene al menos 1,6 m de altura libre."
+          }
+        }
+      },
+      "block_order": [
+        "criterion_1",
+        "criterion_2",
+        "criterion_3",
+        "guide_1",
+        "guide_2",
+        "guide_3",
+        "faq_1",
+        "faq_2",
+        "faq_3"
+      ],
+      "settings": {
+        "eyebrow": "IDEAS EXTERIORES · Sistema Europeo",
+        "products_label": "Ver modelos",
+        "contact_label": "Consultar mi proyecto",
+        "aside_label": "Pensadas para uso estacional",
+        "faq_heading": "Preguntas frecuentes",
+        "cta_label": "Solicitar asesoramiento",
+        "secondary_label": "Conocer el Sistema Europeo",
+        "secondary_link": "/pages/european-timber-construction-system",
+        "criteria_heading": "Cómo comparar los modelos",
+        "guide_heading": "Qué incluye el precio publicado",
+        "guide_intro": "El precio de cada modelo corresponde al suministro del kit de madera en su configuración de referencia. El presupuesto personalizado detalla opciones, servicios e impuestos.",
+        "heading": "Minicasas y cabañas del Sistema Europeo",
+        "lead": "Construcciones de madera de 15 a 26 m² para alojamiento de temporada, estudio o espacio de descanso: cabinas con envolvente curva o en arco y minicasas compactas con dormitorio y baño. Compara superficie, distribución y espacio exterior en cada ficha.",
+        "aside_text": "Las paredes de referencia, de 34 o 42 mm, se entregan sin aislar. Si buscas un uso prolongado, revisa en el presupuesto las soluciones de aislamiento de cada modelo. El uso autorizado depende del planeamiento y del proyecto técnico.",
+        "criteria_intro": "Seis modelos compactos con dos formas de construir: envolvente continua de madera en las cabinas y perfiles de madera apilada en las minicasas.",
+        "cta_heading": "¿Buscas un espacio compacto para tu parcela?",
+        "cta_text": "Indícanos ubicación, uso previsto y servicios que necesitas. Te ayudamos a elegir entre cabina y minicasa, y la configuración más adecuada."
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "blocks": {
+        "filters": {
+          "type": "filters",
+          "static": true,
+          "settings": {
+            "enable_filtering": true,
+            "filter_style": "horizontal",
+            "filter_width": "centered",
+            "text_label_case": "uppercase",
+            "show_swatch_label": true,
+            "show_filter_label": true,
+            "enable_sorting": true,
+            "enable_grid_density": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "padding-block-start": 8,
+            "padding-block-end": 8,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "facets_margin_bottom": 8,
+            "facets_margin_right": 20
+          },
+          "blocks": {}
+        },
+        "product-card": {
+          "type": "product-card",
+          "static": true,
+          "settings": {
+            "product": "{{ closest.product }}",
+            "product_card_gap": 12,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "card-gallery": {
+              "type": "_product-card-gallery",
+              "settings": {
+                "product": "{{ closest.product }}",
+                "image_ratio": "landscape",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group": {
+              "type": "group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "product_title_hgAHWC": {
+                  "type": "product-title",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price": {
+                  "type": "price",
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "color": "var(--color-foreground)",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "swatches": {
+                  "type": "swatches",
+                  "name": "t:names.swatches",
+                  "disabled": true,
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "product_swatches_alignment": "center",
+                    "product_swatches_alignment_mobile": "flex-start",
+                    "hide_padding": false,
+                    "product_swatches_padding_top": 4,
+                    "product_swatches_padding_bottom": 0,
+                    "product_swatches_padding_left": 0,
+                    "product_swatches_padding_right": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "product_title_hgAHWC",
+                "price",
+                "swatches"
+              ]
+            }
+          },
+          "block_order": [
+            "card-gallery",
+            "group"
+          ]
+        }
+      },
+      "settings": {
+        "layout_type": "grid",
+        "product_card_size": "large",
+        "mobile_product_card_size": "large",
+        "product_grid_width": "centered",
+        "full_width_on_mobile": true,
+        "columns_gap_horizontal": 16,
+        "columns_gap_vertical": 16,
+        "padding-inline-start": 0,
+        "padding-inline-end": 0,
+        "color_scheme": "scheme-1",
+        "padding-block-start": 20,
+        "padding-block-end": 48
+      }
+    }
+  },
+  "order": [
+    "ie_euc_intro",
+    "main"
+  ]
+}

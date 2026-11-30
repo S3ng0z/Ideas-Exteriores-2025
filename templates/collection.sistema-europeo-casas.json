@@ -1,0 +1,308 @@
+/*
+ * IE · Sistema Europeo · colección. Sección editorial ie-european-collection-hub + listado main-collection
+ * (configuración de /collections/wpc-decking, con imagen apaisada).
+ */
+{
+  "sections": {
+    "ie_euc_intro": {
+      "type": "ie-european-collection-hub",
+      "blocks": {
+        "criterion_1": {
+          "type": "criterion",
+          "settings": {
+            "index": "01 · Tamaño y distribución",
+            "title": "De uno a tres dormitorios",
+            "text": "Desde unos 32 m² hasta más de 100 m² de recintos interiores. GIZA, NASSER y OKA reparten el programa en dos plantas."
+          }
+        },
+        "criterion_2": {
+          "type": "criterion",
+          "settings": {
+            "index": "02 · Pared y uso",
+            "title": "34, 44 o 68 mm",
+            "text": "El espesor de pared condiciona el aislamiento posible. Las paredes de menor espesor sin aislar se orientan a uso estacional; para un uso prolongado conviene más espesor y aislamiento en paredes, cubierta y suelo."
+          }
+        },
+        "criterion_3": {
+          "type": "criterion",
+          "settings": {
+            "index": "03 · Espacio exterior",
+            "title": "Porche, terraza o sin exterior",
+            "text": "La mayoría integra porche o terraza bajo la cubierta; MILK, MODERNA y TEIDE no los incluyen. La superficie exterior de cada modelo figura en su ficha."
+          }
+        },
+        "guide_1": {
+          "type": "guide",
+          "settings": {
+            "index": "01 · Suministro",
+            "title": "Kit de madera",
+            "text": "Muros, tabiques, suelo, estructura y tablero de cubierta y carpinterías de la configuración de referencia, mecanizados e identificados, con planos e instrucciones de montaje."
+          }
+        },
+        "guide_2": {
+          "type": "guide",
+          "settings": {
+            "index": "02 · Servicios aparte",
+            "title": "Transporte, descarga y montaje",
+            "text": "Se presupuestan por separado según la ubicación y la disponibilidad. Base, instalaciones y protección de la madera no están incluidas."
+          }
+        },
+        "guide_3": {
+          "type": "guide",
+          "settings": {
+            "index": "03 · Trámites",
+            "title": "Proyecto y licencia",
+            "text": "Una construcción prefabricada no está automáticamente exenta de autorización urbanística. Consulta la normativa de tu municipio antes de comprar."
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El precio incluye transporte y montaje?",
+            "answer": "No. El precio publicado corresponde al suministro del kit de madera en su configuración de referencia. Transporte, descarga y montaje se presupuestan aparte."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo modificar la distribución?",
+            "answer": "Pueden estudiarse cambios antes de fabricar, siempre que respeten los elementos estructurales. Las modificaciones se recogen en el presupuesto personalizado."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia para instalar una casa de madera?",
+            "answer": "Depende del uso, la actuación, la parcela y la normativa aplicable en cada municipio. Una construcción prefabricada no está automáticamente exenta de autorización urbanística."
+          }
+        }
+      },
+      "block_order": [
+        "criterion_1",
+        "criterion_2",
+        "criterion_3",
+        "guide_1",
+        "guide_2",
+        "guide_3",
+        "faq_1",
+        "faq_2",
+        "faq_3"
+      ],
+      "settings": {
+        "eyebrow": "IDEAS EXTERIORES · Sistema Europeo",
+        "products_label": "Ver modelos",
+        "contact_label": "Consultar mi proyecto",
+        "aside_label": "Antes de decidir",
+        "faq_heading": "Preguntas frecuentes",
+        "cta_label": "Solicitar asesoramiento",
+        "secondary_label": "Conocer el Sistema Europeo",
+        "secondary_link": "/pages/european-timber-construction-system",
+        "criteria_heading": "Cómo comparar los modelos",
+        "guide_heading": "Qué incluye el precio publicado",
+        "guide_intro": "El precio de cada modelo corresponde al suministro del kit de madera en su configuración de referencia. El presupuesto personalizado detalla opciones, servicios e impuestos.",
+        "heading": "Casas de madera del Sistema Europeo",
+        "lead": "Casas de una y dos plantas con muros de perfiles horizontales de madera maciza apilada, de 32 a 109 m² de recintos interiores. Compara superficie, distribución, espesor de pared y espacio exterior, y revisa en cada ficha el alcance del suministro.",
+        "aside_text": "Las superficies de cada modelo proceden de su plano de referencia y no equivalen a superficie útil ni construida. Disponer de dormitorios y baño no implica aptitud como vivienda: el uso autorizado depende del planeamiento, la parcela y el proyecto técnico.",
+        "criteria_intro": "Dieciocho modelos con la misma lógica constructiva y necesidades distintas: desde casas compactas de un dormitorio hasta plantas amplias con despacho, despensa o segundo baño.",
+        "cta_heading": "¿Qué modelo encaja con tu parcela?",
+        "cta_text": "Indícanos ubicación, uso previsto, superficie que necesitas y servicios que buscas. Revisaremos contigo el modelo, la configuración y las partidas del presupuesto."
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "blocks": {
+        "filters": {
+          "type": "filters",
+          "static": true,
+          "settings": {
+            "enable_filtering": true,
+            "filter_style": "horizontal",
+            "filter_width": "centered",
+            "text_label_case": "uppercase",
+            "show_swatch_label": true,
+            "show_filter_label": true,
+            "enable_sorting": true,
+            "enable_grid_density": true,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "padding-block-start": 8,
+            "padding-block-end": 8,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "facets_margin_bottom": 8,
+            "facets_margin_right": 20
+          },
+          "blocks": {}
+        },
+        "product-card": {
+          "type": "product-card",
+          "static": true,
+          "settings": {
+            "product": "{{ closest.product }}",
+            "product_card_gap": 12,
+            "inherit_color_scheme": true,
+            "color_scheme": "",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "card-gallery": {
+              "type": "_product-card-gallery",
+              "settings": {
+                "product": "{{ closest.product }}",
+                "image_ratio": "landscape",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "group": {
+              "type": "group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 4,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "product_title_hgAHWC": {
+                  "type": "product-title",
+                  "name": "t:names.product_title",
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "width": "fit-content",
+                    "max_width": "normal",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "wrap": "pretty",
+                    "color": "var(--color-foreground)",
+                    "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "price": {
+                  "type": "price",
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "show_sale_price_first": true,
+                    "show_installments": false,
+                    "show_tax_info": false,
+                    "type_preset": "paragraph",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font": "var(--font-body--family)",
+                    "font_size": "1rem",
+                    "line_height": "normal",
+                    "letter_spacing": "normal",
+                    "case": "none",
+                    "color": "var(--color-foreground)",
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                },
+                "swatches": {
+                  "type": "swatches",
+                  "name": "t:names.swatches",
+                  "disabled": true,
+                  "settings": {
+                    "product": "{{ closest.product }}",
+                    "product_swatches_alignment": "center",
+                    "product_swatches_alignment_mobile": "flex-start",
+                    "hide_padding": false,
+                    "product_swatches_padding_top": 4,
+                    "product_swatches_padding_bottom": 0,
+                    "product_swatches_padding_left": 0,
+                    "product_swatches_padding_right": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "product_title_hgAHWC",
+                "price",
+                "swatches"
+              ]
+            }
+          },
+          "block_order": [
+            "card-gallery",
+            "group"
+          ]
+        }
+      },
+      "settings": {
+        "layout_type": "grid",
+        "product_card_size": "large",
+        "mobile_product_card_size": "large",
+        "product_grid_width": "centered",
+        "full_width_on_mobile": true,
+        "columns_gap_horizontal": 16,
+        "columns_gap_vertical": 16,
+        "padding-inline-start": 0,
+        "padding-inline-end": 0,
+        "color_scheme": "scheme-1",
+        "padding-block-start": 20,
+        "padding-block-end": 48
+      }
+    }
+  },
+  "order": [
+    "ie_euc_intro",
+    "main"
+  ]
+}

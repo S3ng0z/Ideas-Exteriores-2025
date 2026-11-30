@@ -1,0 +1,189 @@
+{% comment %}
+  IE · Sistema Europeo · cabecera editorial de colección.
+  Misma estructura que la página de referencia /collections/wpc-decking (ie-wpc-protech-hub):
+  migas · hero con acciones y nota lateral · criterios · alcance · preguntas · CTA · ancla al listado.
+  Todo el texto es configurable (ajustes y bloques) para reutilizarla en varias colecciones.
+  Estilos en ie-european-collection-hub.css, acotados a .ie-euc-scope.
+{% endcomment %}
+{{ 'ie-european-collection-hub.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign euc_count = collection.products_count
+  assign euc_contact = section.settings.contact_link | default: '/pages/contact-ideas-exteriores'
+  assign criteria_count = 0
+  assign guide_count = 0
+  assign faq_count = 0
+  for block in section.blocks
+    case block.type
+      when 'criterion'
+        assign criteria_count = criteria_count | plus: 1
+      when 'guide'
+        assign guide_count = guide_count | plus: 1
+      when 'faq'
+        assign faq_count = faq_count | plus: 1
+    endcase
+  endfor
+-%}
+
+<div class="ie-euc-scope">
+  <section class="ie-euc" aria-labelledby="ie-euc-title-{{ section.id }}">
+    <div class="ie-euc__inner">
+      {% render 'ie-breadcrumb',
+        breadcrumb_object: collection,
+        current_title: collection.title,
+        class_name: 'ie-euc__breadcrumb',
+        fallback_1_label: 'Productos',
+        fallback_1_link: '/pages/timber-products'
+      %}
+
+      <header class="ie-euc__hero">
+        <div>
+          {% if section.settings.eyebrow != blank %}<p class="ie-euc__eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+          <h1 id="ie-euc-title-{{ section.id }}">{{ section.settings.heading | default: collection.title | escape }}</h1>
+          {% if section.settings.lead != blank %}<p class="ie-euc__lead">{{ section.settings.lead | escape }}</p>{% endif %}
+          <div class="ie-euc__actions">
+            <a class="ie-euc__button ie-euc__button--primary" href="#ie-euc-products">{{ section.settings.products_label | escape }} ({{ euc_count }}) ↓</a>
+            <a class="ie-euc__button ie-euc__button--outline" href="{{ euc_contact }}">{{ section.settings.contact_label | escape }} →</a>
+          </div>
+        </div>
+
+        {% if section.settings.aside_text != blank %}
+          <aside class="ie-euc__hero-aside">
+            {% if section.settings.aside_label != blank %}<p class="ie-euc__eyebrow">{{ section.settings.aside_label | escape }}</p>{% endif %}
+            <p>{{ section.settings.aside_text | escape }}</p>
+          </aside>
+        {% endif %}
+      </header>
+
+      {% if criteria_count > 0 %}
+        <section class="ie-euc__criteria" aria-labelledby="ie-euc-criteria-{{ section.id }}">
+          <div class="ie-euc__section-head">
+            <h2 id="ie-euc-criteria-{{ section.id }}">{{ section.settings.criteria_heading | escape }}</h2>
+            {% if section.settings.criteria_intro != blank %}<p>{{ section.settings.criteria_intro | escape }}</p>{% endif %}
+          </div>
+          <div class="ie-euc__cards">
+            {% for block in section.blocks %}
+              {% if block.type == 'criterion' %}
+                <article {{ block.shopify_attributes }}>
+                  {% if block.settings.index != blank %}<span class="ie-euc__index">{{ block.settings.index | escape }}</span>{% endif %}
+                  <h3>{{ block.settings.title | escape }}</h3>
+                  <p>{{ block.settings.text | escape }}</p>
+                </article>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+
+      {% if guide_count > 0 %}
+        <section class="ie-euc__guide" aria-labelledby="ie-euc-guide-{{ section.id }}">
+          <div class="ie-euc__section-head">
+            <h2 id="ie-euc-guide-{{ section.id }}">{{ section.settings.guide_heading | escape }}</h2>
+            {% if section.settings.guide_intro != blank %}<p>{{ section.settings.guide_intro | escape }}</p>{% endif %}
+          </div>
+          <div class="ie-euc__cards">
+            {% for block in section.blocks %}
+              {% if block.type == 'guide' %}
+                <article {{ block.shopify_attributes }}>
+                  {% if block.settings.index != blank %}<span class="ie-euc__index">{{ block.settings.index | escape }}</span>{% endif %}
+                  <h3>{{ block.settings.title | escape }}</h3>
+                  <p>{{ block.settings.text | escape }}</p>
+                </article>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+
+      {% if faq_count > 0 %}
+        <section class="ie-euc__faq" aria-labelledby="ie-euc-faq-{{ section.id }}">
+          <div>
+            <h2 id="ie-euc-faq-{{ section.id }}">{{ section.settings.faq_heading | escape }}</h2>
+          </div>
+          <div class="ie-euc__faq-items">
+            {% for block in section.blocks %}
+              {% if block.type == 'faq' %}
+                <details {{ block.shopify_attributes }}>
+                  <summary>{{ block.settings.question | escape }}</summary>
+                  <p>{{ block.settings.answer | escape }}</p>
+                </details>
+              {% endif %}
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+
+      {% if section.settings.cta_heading != blank %}
+        <section class="ie-euc__cta">
+          <div>
+            <h2>{{ section.settings.cta_heading | escape }}</h2>
+            {% if section.settings.cta_text != blank %}<p>{{ section.settings.cta_text | escape }}</p>{% endif %}
+          </div>
+          <div class="ie-euc__cta-actions">
+            <a class="ie-euc__button ie-euc__button--primary" href="{{ euc_contact }}">{{ section.settings.cta_label | escape }}</a>
+            {% if section.settings.secondary_link != blank and section.settings.secondary_label != blank %}
+              <a class="ie-euc__button ie-euc__button--outline" href="{{ section.settings.secondary_link }}">{{ section.settings.secondary_label | escape }}</a>
+            {% endif %}
+          </div>
+        </section>
+      {% endif %}
+
+      <div id="ie-euc-products" aria-hidden="true"></div>
+    </div>
+  </section>
+</div>
+
+{% schema %}
+{
+  "name": "IE · Colección Europeo",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "IDEAS EXTERIORES · Sistema Europeo" },
+    { "type": "text", "id": "heading", "label": "Título (H1)", "info": "Vacío: título de la colección." },
+    { "type": "textarea", "id": "lead", "label": "Entradilla" },
+    { "type": "text", "id": "products_label", "label": "Botón al listado", "default": "Ver modelos" },
+    { "type": "text", "id": "contact_label", "label": "Botón de contacto", "default": "Consultar mi proyecto" },
+    { "type": "url", "id": "contact_link", "label": "Enlace de contacto", "info": "Vacío: /pages/contact-ideas-exteriores." },
+    { "type": "text", "id": "aside_label", "label": "Nota lateral · antetítulo", "default": "Antes de decidir" },
+    { "type": "textarea", "id": "aside_text", "label": "Nota lateral · texto" },
+    { "type": "text", "id": "criteria_heading", "label": "Criterios · título", "default": "Cómo comparar los modelos" },
+    { "type": "textarea", "id": "criteria_intro", "label": "Criterios · introducción" },
+    { "type": "text", "id": "guide_heading", "label": "Alcance · título", "default": "Qué incluye el precio publicado" },
+    { "type": "textarea", "id": "guide_intro", "label": "Alcance · introducción" },
+    { "type": "text", "id": "faq_heading", "label": "Preguntas · título", "default": "Preguntas frecuentes" },
+    { "type": "text", "id": "cta_heading", "label": "CTA · título" },
+    { "type": "textarea", "id": "cta_text", "label": "CTA · texto" },
+    { "type": "text", "id": "cta_label", "label": "CTA · botón", "default": "Solicitar asesoramiento" },
+    { "type": "text", "id": "secondary_label", "label": "CTA · enlace secundario · texto" },
+    { "type": "url", "id": "secondary_link", "label": "CTA · enlace secundario" }
+  ],
+  "blocks": [
+    {
+      "type": "criterion",
+      "name": "Criterio",
+      "settings": [
+        { "type": "text", "id": "index", "label": "Índice" },
+        { "type": "text", "id": "title", "label": "Título" },
+        { "type": "textarea", "id": "text", "label": "Texto" }
+      ]
+    },
+    {
+      "type": "guide",
+      "name": "Alcance",
+      "settings": [
+        { "type": "text", "id": "index", "label": "Índice" },
+        { "type": "text", "id": "title", "label": "Título" },
+        { "type": "textarea", "id": "text", "label": "Texto" }
+      ]
+    },
+    {
+      "type": "faq",
+      "name": "Pregunta",
+      "settings": [
+        { "type": "text", "id": "question", "label": "Pregunta" },
+        { "type": "textarea", "id": "answer", "label": "Respuesta" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "IE · Colección Europeo" }]
+}
+{% endschema %}

@@ -309,3 +309,10 @@ Precios tomados de la web del proveedor el 30/11/2026 (configuración base; el p
 | TEIDE | 15.566 | 18.313 |
 | VAN XL | 12.768 | 15.021 |
 | VOLTA | 29.748 | 34.998 |
+
+## Colecciones del Sistema Europeo · 2026-11-30
+
+- Colecciones: `casas-sistema-europeo` (18 modelos, plantilla `collection.sistema-europeo-casas`) y `minicasas-y-cabanas-sistema-europeo` (6 modelos, plantilla `collection.sistema-europeo-minicasas`).
+- Patrón de la página de referencia `/collections/wpc-decking` (`collection.wpc-protech-decking`): sección editorial encima del listado + `main-collection` con la misma configuración (imagen apaisada en lugar de cuadrada, por los renders 3:2).
+- Nueva sección reutilizable `sections/ie-european-collection-hub.liquid` (textos en ajustes y bloques `criterion` / `guide` / `faq`; sin URLs por defecto en el esquema). CSS `assets/ie-european-collection-hub.css`, derivado de `ie-wpc-protech-hub.css` y acotado a `.ie-euc-scope`; los ajustes del listado usan `body:has(.ie-euc-scope)` en lugar de la clase `collection-<handle>`, para no depender del handle.
+- Migas: metafields `custom.n1`/`n2` de cada colección (Productos › Viviendas en madera), como `light-frame-houses`.
