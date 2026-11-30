@@ -37,3 +37,10 @@ Referencia: `/pages/timber-homes-and-modules` (2026-11-30).
 
 Push a `main` (sincronización con el tema `Ideas-Exteriores-2025/main`) + SEO de la página sin «a medida».
 Rollback: `git revert` del commit.
+
+## Incidencia de despliegue (resuelta)
+
+La sincronización GitHub → Shopify rechazó la sección sin aviso en GitHub: el nombre de bloque
+«Modelo destacado (producto)» superaba el **máximo de 25 caracteres** de Shopify. Theme Check no lo detecta.
+Diagnóstico: subida de prueba a un tema no publicado (Dawn) con `theme_commit`, que devuelve el error exacto;
+archivo de prueba eliminado después. Regla para futuras secciones: nombres de bloque ≤ 25 caracteres.
