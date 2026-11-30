@@ -1,0 +1,460 @@
+{{ 'ie-timber-homes-hub.css' | asset_url | stylesheet_tag }}
+
+{% comment %}
+  Hub «Viviendas en madera» (/pages/timber-homes-and-modules).
+  Territorio HABITABLES → familias de vivienda y módulos de trabajo.
+  - Las familias son objetos Collection elegidos en el editor (fuente única).
+  - Nº de modelos, superficie y precio «desde» se calculan en vivo a partir
+    de la colección; no se escriben a mano para evitar datos desactualizados.
+  - El sistema constructivo se muestra como atributo, no como puerta de entrada.
+  - No se publican prestaciones cuantitativas (U, fuego, acústica): dependen
+    de la composición validada de cada modelo.
+{% endcomment %}
+
+{%- liquid
+  assign ie_sid = section.id
+  assign ie_contact = section.settings.contact_link | default: '/pages/contact-ideas-exteriores'
+  assign ie_family_blocks = section.blocks | where: 'type', 'family'
+  assign ie_use_blocks = section.blocks | where: 'type', 'use'
+  assign ie_faq_blocks = section.blocks | where: 'type', 'faq'
+  assign ie_link_blocks = section.blocks | where: 'type', 'resource'
+  assign ie_criteria_blocks = section.blocks | where: 'type', 'criterion'
+-%}
+
+{%- capture ie_family_data -%}
+  {%- comment -%} Pre-cálculo por familia: handle|count|min_price|min_area|max_area {%- endcomment -%}
+  {%- for block in ie_family_blocks -%}
+    {%- assign c = block.settings.family -%}
+    {%- if c != blank -%}
+      {%- assign min_price = 0 -%}
+      {%- assign min_area = 0 -%}
+      {%- assign max_area = 0 -%}
+      {%- for p in c.products -%}
+        {%- if p.price_min > 0 -%}
+          {%- if min_price == 0 or p.price_min < min_price -%}{%- assign min_price = p.price_min -%}{%- endif -%}
+        {%- endif -%}
+        {%- if p.title contains 'm²' -%}
+          {%- assign a = p.title | split: ' m²' | first | split: ' ' | last | replace: ',', '.' | times: 1.0 -%}
+          {%- if a > 0 -%}
+            {%- if min_area == 0 or a < min_area -%}{%- assign min_area = a -%}{%- endif -%}
+            {%- if a > max_area -%}{%- assign max_area = a -%}{%- endif -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {{- c.handle }}|{{ c.products_count }}|{{ min_price }}|{{ min_area }}|{{ max_area }};
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign ie_rows = ie_family_data | strip | split: ';' -%}
+
+<section class="ie-th" aria-labelledby="ie-th-title-{{ ie_sid }}">
+  <div class="ie-th__inner">
+    {% render 'ie-breadcrumb', breadcrumb_object: page, current_title: page.title, class_name: 'ie-th__breadcrumb' %}
+
+    {%- comment -%} 1 · HERO {%- endcomment -%}
+    <header class="ie-th__hero">
+      <div class="ie-th__hero-copy">
+        {%- if section.settings.eyebrow != blank -%}<p class="ie-th__eyebrow">{{ section.settings.eyebrow | escape }}</p>{%- endif -%}
+        <h1 id="ie-th-title-{{ ie_sid }}">{{ section.settings.heading | escape }}</h1>
+        {%- if section.settings.lead != blank -%}<div class="ie-th__lead">{{ section.settings.lead }}</div>{%- endif -%}
+        <div class="ie-th__actions">
+          <a class="ie-th__button ie-th__button--primary" href="#ie-th-families">{{ section.settings.primary_label | default: 'Ver familias de modelos' | escape }} <span aria-hidden="true">↓</span></a>
+          <a class="ie-th__button ie-th__button--outline" href="#ie-th-uses">{{ section.settings.secondary_label | default: 'Elegir según el uso' | escape }} <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <aside class="ie-th__hero-steps" aria-label="{{ section.settings.steps_title | escape }}">
+        <p class="ie-th__steps-heading">{{ section.settings.steps_title | escape }}</p>
+        <ol>
+          <li><span>01</span><strong>{{ section.settings.step_1 | escape }}</strong></li>
+          <li><span>02</span><strong>{{ section.settings.step_2 | escape }}</strong></li>
+          <li><span>03</span><strong>{{ section.settings.step_3 | escape }}</strong></li>
+        </ol>
+      </aside>
+    </header>
+
+    {%- comment -%} 2 · ELECCIÓN POR USO (task-first) {%- endcomment -%}
+    {%- if ie_use_blocks.size > 0 -%}
+      <section class="ie-th__block" id="ie-th-uses" aria-labelledby="ie-th-uses-title">
+        <div class="ie-th__section-head">
+          <div>
+            <p class="ie-th__eyebrow">{{ section.settings.uses_eyebrow | escape }}</p>
+            <h2 id="ie-th-uses-title">{{ section.settings.uses_heading | escape }}</h2>
+          </div>
+          <p>{{ section.settings.uses_intro | escape }}</p>
+        </div>
+        <div class="ie-th__uses">
+          {%- for block in ie_use_blocks -%}
+            <article class="ie-th__use" {{ block.shopify_attributes }}>
+              <span class="ie-th__index">{{ block.settings.index | escape }}</span>
+              <h3>{{ block.settings.title | escape }}</h3>
+              <p>{{ block.settings.text | escape }}</p>
+              <ul class="ie-th__use-links" aria-label="Familias recomendadas">
+                {%- for i in (1..2) -%}
+                  {%- assign k = 'family_' | append: i -%}
+                  {%- assign kl = 'label_' | append: i -%}
+                  {%- assign uc = block.settings[k] -%}
+                  {%- if uc != blank -%}
+                    <li><a href="#ie-th-family-{{ uc.handle }}">{{ block.settings[kl] | default: uc.title | escape }} <span aria-hidden="true">→</span></a></li>
+                  {%- endif -%}
+                {%- endfor -%}
+              </ul>
+            </article>
+          {%- endfor -%}
+        </div>
+        {%- if section.settings.uses_note != blank -%}<p class="ie-th__note">{{ section.settings.uses_note | escape }}</p>{%- endif -%}
+      </section>
+    {%- endif -%}
+
+    {%- comment -%} 3 · FAMILIAS {%- endcomment -%}
+    <section class="ie-th__block" id="ie-th-families" aria-labelledby="ie-th-families-title">
+      <div class="ie-th__section-head">
+        <div>
+          <p class="ie-th__eyebrow">{{ section.settings.families_eyebrow | escape }}</p>
+          <h2 id="ie-th-families-title">{{ section.settings.families_heading | escape }}</h2>
+        </div>
+        <p>{{ section.settings.families_intro | escape }}</p>
+      </div>
+
+      <div class="ie-th__grid">
+        {%- for block in ie_family_blocks -%}
+          {%- assign c = block.settings.family -%}
+          {%- if c != blank -%}
+            {%- liquid
+              assign row = blank
+              for r in ie_rows
+                assign parts = r | split: '|'
+                if parts[0] == c.handle
+                  assign row = parts
+                  break
+                endif
+              endfor
+              assign f_title = block.settings.title | default: c.title
+              assign f_image = block.settings.image | default: c.image | default: c.products.first.featured_image
+              assign f_count = row[1] | plus: 0
+              assign f_price = row[2] | plus: 0
+              assign f_amin = row[3] | times: 1.0
+              assign f_amax = row[4] | times: 1.0
+            -%}
+            <article class="ie-th__card" id="ie-th-family-{{ c.handle }}" {{ block.shopify_attributes }}>
+              <a class="ie-th__card-link" href="{{ c.url }}" aria-label="Ver los {{ f_count }} modelos de {{ f_title | escape }}">
+                <div class="ie-th__media">
+                  {%- if f_image != blank -%}
+                    {{ f_image | image_url: width: 1300 | image_tag: loading: 'lazy', alt: f_title, class: 'ie-th__image', widths: '360, 560, 760, 1000, 1300', sizes: '(max-width: 749px) 100vw, (max-width: 1180px) 50vw, 25vw' }}
+                  {%- else -%}
+                    <span class="ie-th__image-fallback" aria-hidden="true">IDEAS EXTERIORES</span>
+                  {%- endif -%}
+                  {%- if block.settings.system != blank -%}<span class="ie-th__tag">{{ block.settings.system | escape }}</span>{%- endif -%}
+                </div>
+                <div class="ie-th__card-body">
+                  <p class="ie-th__card-kicker">{{ block.settings.kicker | escape }}</p>
+                  <h3>{{ f_title | escape }}</h3>
+                  <p class="ie-th__card-description">{{ block.settings.description | escape }}</p>
+                  <dl class="ie-th__facts">
+                    <div><dt>Modelos</dt><dd>{{ f_count }}</dd></div>
+                    <div><dt>Superficie</dt><dd>
+                      {%- if block.settings.surface_override != blank -%}
+                        {{ block.settings.surface_override | escape }}
+                      {%- elsif f_amax > 0 -%}
+                        {%- render 'ie-th-area', value: f_amin -%}{%- if f_amax != f_amin -%}–{%- render 'ie-th-area', value: f_amax -%}{%- endif %} m²
+                      {%- else -%}—{%- endif -%}
+                    </dd></div>
+                    <div><dt>Desde</dt><dd>{%- if f_price > 0 -%}{{ f_price | money_without_trailing_zeros | remove: '€' | strip }} €{%- else -%}Consultar{%- endif -%}</dd></div>
+                  </dl>
+                  <span class="ie-th__card-action">Ver {{ f_count }} modelos <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            </article>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      <p class="ie-th__note">{{ section.settings.price_note | escape }}</p>
+    </section>
+
+    {%- comment -%} 4 · COMPARATIVA (mismos datos que las tarjetas) {%- endcomment -%}
+    {%- if section.settings.show_compare and ie_family_blocks.size > 1 -%}
+      <section class="ie-th__block" id="ie-th-compare" aria-labelledby="ie-th-compare-title">
+        <div class="ie-th__section-head">
+          <div>
+            <p class="ie-th__eyebrow">{{ section.settings.compare_eyebrow | escape }}</p>
+            <h2 id="ie-th-compare-title">{{ section.settings.compare_heading | escape }}</h2>
+          </div>
+          <p>{{ section.settings.compare_intro | escape }}</p>
+        </div>
+        <div class="ie-th__table-wrap" role="region" aria-labelledby="ie-th-compare-title" tabindex="0">
+          <table class="ie-th__table">
+            <thead>
+              <tr>
+                <th scope="col">Familia</th>
+                <th scope="col">Sistema constructivo</th>
+                <th scope="col">Enfoque de uso</th>
+                <th scope="col">Modelos</th>
+                <th scope="col">Superficie</th>
+                <th scope="col">Desde</th>
+              </tr>
+            </thead>
+            <tbody>
+              {%- for block in ie_family_blocks -%}
+                {%- assign c = block.settings.family -%}
+                {%- if c != blank -%}
+                  {%- liquid
+                    assign row = blank
+                    for r in ie_rows
+                      assign parts = r | split: '|'
+                      if parts[0] == c.handle
+                        assign row = parts
+                        break
+                      endif
+                    endfor
+                    assign f_amin = row[3] | times: 1.0
+                    assign f_amax = row[4] | times: 1.0
+                    assign f_price = row[2] | plus: 0
+                  -%}
+                  <tr>
+                    <th scope="row"><a href="{{ c.url }}">{{ block.settings.title | default: c.title | escape }}</a></th>
+                    <td data-label="Sistema">{%- if block.settings.system_url != blank -%}<a href="{{ block.settings.system_url }}">{{ block.settings.system | escape }}</a>{%- else -%}{{ block.settings.system | escape }}{%- endif -%}</td>
+                    <td data-label="Enfoque">{{ block.settings.use_focus | escape }}</td>
+                    <td data-label="Modelos">{{ row[1] }}</td>
+                    <td data-label="Superficie">
+                      {%- if block.settings.surface_override != blank -%}{{ block.settings.surface_override | escape }}
+                      {%- elsif f_amax > 0 -%}{%- render 'ie-th-area', value: f_amin -%}{%- if f_amax != f_amin -%}–{%- render 'ie-th-area', value: f_amax -%}{%- endif %} m²
+                      {%- else -%}—{%- endif -%}
+                    </td>
+                    <td data-label="Desde">{%- if f_price > 0 -%}{{ f_price | money_without_trailing_zeros | remove: '€' | strip }} €{%- else -%}Consultar{%- endif -%}</td>
+                  </tr>
+                {%- endif -%}
+              {%- endfor -%}
+            </tbody>
+          </table>
+        </div>
+        {%- if section.settings.systems_link != blank -%}
+          <p class="ie-th__note">{{ section.settings.compare_note | escape }} <a href="{{ section.settings.systems_link }}">{{ section.settings.systems_link_label | escape }} <span aria-hidden="true">→</span></a></p>
+        {%- endif -%}
+      </section>
+    {%- endif -%}
+
+    {%- comment -%} 5 · CRITERIOS ANTES DE ELEGIR {%- endcomment -%}
+    <section class="ie-th__block" id="ie-th-guide" aria-labelledby="ie-th-guide-title">
+      <div class="ie-th__section-head">
+        <div>
+          <p class="ie-th__eyebrow">{{ section.settings.guide_eyebrow | escape }}</p>
+          <h2 id="ie-th-guide-title">{{ section.settings.guide_heading | escape }}</h2>
+        </div>
+        <p>{{ section.settings.guide_intro | escape }}</p>
+      </div>
+      <div class="ie-th__criteria">
+        {%- for block in ie_criteria_blocks -%}
+          <article {{ block.shopify_attributes }}>
+            <span class="ie-th__index">{{ forloop.index | prepend: '0' }}</span>
+            <h3>{{ block.settings.title | escape }}</h3>
+            <p>{{ block.settings.text | escape }}</p>
+          </article>
+        {%- endfor -%}
+      </div>
+    </section>
+
+    {%- comment -%} 6 · RECURSOS: evidencia cerca de la decisión {%- endcomment -%}
+    {%- if ie_link_blocks.size > 0 -%}
+      <section class="ie-th__block" aria-labelledby="ie-th-resources-title">
+        <div class="ie-th__section-head">
+          <div>
+            <p class="ie-th__eyebrow">{{ section.settings.resources_eyebrow | escape }}</p>
+            <h2 id="ie-th-resources-title">{{ section.settings.resources_heading | escape }}</h2>
+          </div>
+          <p>{{ section.settings.resources_intro | escape }}</p>
+        </div>
+        <div class="ie-th__resources">
+          {%- for block in ie_link_blocks -%}
+            {%- if block.settings.link != blank -%}
+              <a class="ie-th__resource" href="{{ block.settings.link }}" {{ block.shopify_attributes }}>
+                <span class="ie-th__index">{{ block.settings.index | escape }}</span>
+                <strong>{{ block.settings.title | escape }}</strong>
+                <span class="ie-th__resource-text">{{ block.settings.text | escape }}</span>
+                <span class="ie-th__resource-action">Consultar <span aria-hidden="true">→</span></span>
+              </a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      </section>
+    {%- endif -%}
+
+    {%- comment -%} 7 · FAQ {%- endcomment -%}
+    {%- if ie_faq_blocks.size > 0 -%}
+      <section class="ie-th__faq" aria-labelledby="ie-th-faq-title">
+        <div>
+          <p class="ie-th__eyebrow">{{ section.settings.faq_eyebrow | escape }}</p>
+          <h2 id="ie-th-faq-title">{{ section.settings.faq_heading | escape }}</h2>
+        </div>
+        <div class="ie-th__faq-items">
+          {%- for block in ie_faq_blocks -%}
+            <details {{ block.shopify_attributes }}>
+              <summary>{{ block.settings.question | escape }}</summary>
+              <div>{{ block.settings.answer | escape }}</div>
+            </details>
+          {%- endfor -%}
+        </div>
+      </section>
+    {%- endif -%}
+
+    {%- comment -%} 8 · CTA {%- endcomment -%}
+    <section class="ie-th__cta" aria-labelledby="ie-th-cta-title">
+      <div>
+        <p class="ie-th__eyebrow">{{ section.settings.cta_eyebrow | escape }}</p>
+        <h2 id="ie-th-cta-title">{{ section.settings.cta_heading | escape }}</h2>
+        <p>{{ section.settings.cta_text | escape }}</p>
+      </div>
+      <div class="ie-th__cta-actions">
+        <a class="ie-th__button ie-th__button--light" href="{{ ie_contact }}">{{ section.settings.cta_label | escape }} <span aria-hidden="true">↗</span></a>
+        <a class="ie-th__text-link" href="#ie-th-families">Volver a las familias <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+  </div>
+</section>
+
+{%- comment -%} Datos estructurados: listado de colecciones + FAQ visibles {%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": {{ page.title | json }},
+  "url": {{ request.origin | append: page.url | json }},
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {%- assign n = 0 -%}
+      {%- for block in ie_family_blocks -%}
+        {%- assign c = block.settings.family -%}
+        {%- if c != blank -%}
+          {%- assign n = n | plus: 1 -%}
+          {%- if n > 1 -%},{%- endif -%}
+          {"@type": "ListItem", "position": {{ n }}, "name": {{ block.settings.title | default: c.title | json }}, "url": {{ request.origin | append: c.url | json }}}
+        {%- endif -%}
+      {%- endfor -%}
+    ]
+  }
+}
+</script>
+{%- if ie_faq_blocks.size > 0 -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {%- for block in ie_faq_blocks -%}
+      {"@type": "Question", "name": {{ block.settings.question | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ block.settings.answer | json }}}}{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "IE · Viviendas · Hub",
+  "tag": "div",
+  "class": "ie-timber-homes-hub-section",
+  "settings": [
+    {"type": "header", "content": "Cabecera"},
+    {"type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Habitables · Viviendas y módulos en madera"},
+    {"type": "text", "id": "heading", "label": "Título H1", "default": "Viviendas de madera: elige la familia de modelos que encaja contigo"},
+    {"type": "richtext", "id": "lead", "label": "Introducción"},
+    {"type": "text", "id": "primary_label", "label": "CTA principal", "default": "Ver familias de modelos"},
+    {"type": "text", "id": "secondary_label", "label": "CTA secundario", "default": "Elegir según el uso"},
+    {"type": "text", "id": "steps_title", "label": "Pasos · título", "default": "Una elección ordenada"},
+    {"type": "text", "id": "step_1", "label": "Paso 1", "default": "Define el uso y la superficie"},
+    {"type": "text", "id": "step_2", "label": "Paso 2", "default": "Compara familias y modelos"},
+    {"type": "text", "id": "step_3", "label": "Paso 3", "default": "Revisa el alcance y pide presupuesto"},
+    {"type": "header", "content": "Elección por uso"},
+    {"type": "text", "id": "uses_eyebrow", "label": "Antetítulo", "default": "Empieza por el uso"},
+    {"type": "text", "id": "uses_heading", "label": "Título", "default": "¿Qué necesitas resolver?"},
+    {"type": "textarea", "id": "uses_intro", "label": "Introducción"},
+    {"type": "textarea", "id": "uses_note", "label": "Nota"},
+    {"type": "header", "content": "Familias"},
+    {"type": "text", "id": "families_eyebrow", "label": "Antetítulo", "default": "Familias de modelos"},
+    {"type": "text", "id": "families_heading", "label": "Título", "default": "Cuatro familias, un mismo criterio de elección"},
+    {"type": "textarea", "id": "families_intro", "label": "Introducción"},
+    {"type": "textarea", "id": "price_note", "label": "Nota de precio"},
+    {"type": "header", "content": "Comparativa"},
+    {"type": "checkbox", "id": "show_compare", "label": "Mostrar comparativa", "default": true},
+    {"type": "text", "id": "compare_eyebrow", "label": "Antetítulo", "default": "Comparativa rápida"},
+    {"type": "text", "id": "compare_heading", "label": "Título", "default": "Las familias, lado a lado"},
+    {"type": "textarea", "id": "compare_intro", "label": "Introducción"},
+    {"type": "textarea", "id": "compare_note", "label": "Nota"},
+    {"type": "url", "id": "systems_link", "label": "Enlace comparativa de sistemas"},
+    {"type": "text", "id": "systems_link_label", "label": "Texto enlace sistemas", "default": "Comparar sistemas constructivos"},
+    {"type": "header", "content": "Criterios"},
+    {"type": "text", "id": "guide_eyebrow", "label": "Antetítulo", "default": "Antes de elegir modelo"},
+    {"type": "text", "id": "guide_heading", "label": "Título", "default": "Lo que conviene revisar primero"},
+    {"type": "textarea", "id": "guide_intro", "label": "Introducción"},
+    {"type": "header", "content": "Recursos"},
+    {"type": "text", "id": "resources_eyebrow", "label": "Antetítulo", "default": "Del modelo a la entrega"},
+    {"type": "text", "id": "resources_heading", "label": "Título", "default": "Información útil para decidir"},
+    {"type": "textarea", "id": "resources_intro", "label": "Introducción"},
+    {"type": "header", "content": "FAQ y cierre"},
+    {"type": "text", "id": "faq_eyebrow", "label": "FAQ · antetítulo", "default": "Preguntas frecuentes"},
+    {"type": "text", "id": "faq_heading", "label": "FAQ · título", "default": "Dudas habituales antes de presupuestar"},
+    {"type": "text", "id": "cta_eyebrow", "label": "CTA · antetítulo", "default": "Siguiente paso"},
+    {"type": "text", "id": "cta_heading", "label": "CTA · título", "default": "Elige una familia. Después, el modelo."},
+    {"type": "textarea", "id": "cta_text", "label": "CTA · texto"},
+    {"type": "text", "id": "cta_label", "label": "CTA · botón", "default": "Consultar con el equipo"},
+    {"type": "url", "id": "contact_link", "label": "CTA · enlace"}
+  ],
+  "blocks": [
+    {
+      "type": "family",
+      "name": "Familia de modelos",
+      "settings": [
+        {"type": "collection", "id": "family", "label": "Colección Shopify"},
+        {"type": "image_picker", "id": "image", "label": "Imagen (opcional)"},
+        {"type": "text", "id": "kicker", "label": "Antetítulo", "default": "01 · Vivienda"},
+        {"type": "text", "id": "title", "label": "Nombre visible"},
+        {"type": "textarea", "id": "description", "label": "Descripción"},
+        {"type": "text", "id": "system", "label": "Sistema constructivo"},
+        {"type": "url", "id": "system_url", "label": "Página del sistema"},
+        {"type": "text", "id": "use_focus", "label": "Enfoque de uso"},
+        {"type": "text", "id": "surface_override", "label": "Superficie (sustituye el cálculo automático)", "info": "Úsalo solo si los títulos de producto no incluyen m²."}
+      ]
+    },
+    {
+      "type": "use",
+      "name": "Uso",
+      "settings": [
+        {"type": "text", "id": "index", "label": "Índice", "default": "01 · Uso"},
+        {"type": "text", "id": "title", "label": "Título"},
+        {"type": "textarea", "id": "text", "label": "Texto"},
+        {"type": "collection", "id": "family_1", "label": "Familia recomendada 1"},
+        {"type": "text", "id": "label_1", "label": "Texto enlace 1"},
+        {"type": "collection", "id": "family_2", "label": "Familia recomendada 2"},
+        {"type": "text", "id": "label_2", "label": "Texto enlace 2"}
+      ]
+    },
+    {
+      "type": "criterion",
+      "name": "Criterio",
+      "settings": [
+        {"type": "text", "id": "title", "label": "Título"},
+        {"type": "textarea", "id": "text", "label": "Texto"}
+      ]
+    },
+    {
+      "type": "resource",
+      "name": "Recurso",
+      "settings": [
+        {"type": "text", "id": "index", "label": "Índice"},
+        {"type": "text", "id": "title", "label": "Título"},
+        {"type": "textarea", "id": "text", "label": "Texto"},
+        {"type": "url", "id": "link", "label": "Enlace"}
+      ]
+    },
+    {
+      "type": "faq",
+      "name": "Pregunta frecuente",
+      "settings": [
+        {"type": "text", "id": "question", "label": "Pregunta"},
+        {"type": "textarea", "id": "answer", "label": "Respuesta"}
+      ]
+    }
+  ],
+  "max_blocks": 24,
+  "presets": [{"name": "IE · Viviendas · Hub"}]
+}
+{% endschema %}

@@ -1,0 +1,2 @@
+{%- comment -%} Formatea una superficie decimal en formato es-ES (46,3 · 101). Uso: render 'ie-th-area', value: 46.3 {%- endcomment -%}
+{%- assign ie_v = value | times: 1.0 | round: 1 -%}{%- assign ie_f = ie_v | floor -%}{%- if ie_v == ie_f -%}{{ ie_f }}{%- else -%}{{ ie_v | append: '' | replace: '.', ',' }}{%- endif -%}

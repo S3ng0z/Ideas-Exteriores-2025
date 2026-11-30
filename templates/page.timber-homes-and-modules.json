@@ -1,0 +1,256 @@
+/* Hub exclusivo de /pages/timber-homes-and-modules (Viviendas en madera). Fuentes: colecciones Shopify. */
+{
+  "sections": {
+    "main": {
+      "type": "ie-timber-homes-hub",
+      "blocks": {
+        "family_01": {
+          "type": "family",
+          "settings": {
+            "family": "european-timber-houses",
+            "kicker": "01 · Madera maciza",
+            "title": "Casas de madera · Sistema Europeo",
+            "description": "Casas en kit con muros de perfiles de madera maciza machihembrados. Revisa en cada ficha el espesor de pared y si incluye aislamiento.",
+            "system": "Madera maciza",
+            "system_url": "/pages/european-timber-construction-system",
+            "use_focus": "Segunda residencia; uso anual con aislamiento"
+          }
+        },
+        "family_02": {
+          "type": "family",
+          "settings": {
+            "family": "light-frame-houses",
+            "kicker": "02 · Entramado ligero",
+            "title": "Casas de entramado ligero",
+            "description": "Viviendas de una y dos alturas con estructura de entramado ligero y distintos niveles de terminación por modelo.",
+            "system": "Entramado ligero",
+            "system_url": "/pages/light-frame-construction-system",
+            "use_focus": "Vivienda habitual"
+          }
+        },
+        "family_03": {
+          "type": "family",
+          "settings": {
+            "family": "sip-panel-houses",
+            "kicker": "03 · Panel SIP",
+            "title": "Casas con panel SIP",
+            "description": "Viviendas con paneles prefabricados de caras resistentes y núcleo aislante. Compara distribución, superficie y alcance.",
+            "system": "Panel SIP",
+            "system_url": "/pages/sip-panels-system",
+            "use_focus": "Vivienda habitual o segunda residencia"
+          }
+        },
+        "family_04": {
+          "type": "family",
+          "settings": {
+            "family": "sip-offices-and-studios",
+            "kicker": "04 · Trabajo y estudio",
+            "title": "Estudios y oficinas SIP",
+            "description": "Módulos SIP MaxSpace de 6 × 4 m para teletrabajo, estudio o despacho en el jardín. Tres distribuciones sobre una misma huella.",
+            "system": "Panel SIP",
+            "system_url": "/pages/sip-panels-system",
+            "use_focus": "Oficina o estudio de jardín",
+            "surface_override": "6 × 4 m"
+          }
+        },
+        "use_01": {
+          "type": "use",
+          "settings": {
+            "index": "01 · Vivir todo el año",
+            "title": "Vivienda habitual",
+            "text": "Prioriza modelos con envolvente aislada y un nivel de terminación definido. La parcela, la normativa municipal y el proyecto condicionan la viabilidad.",
+            "family_1": "light-frame-houses",
+            "label_1": "Casas de entramado ligero",
+            "family_2": "sip-panel-houses",
+            "label_2": "Casas con panel SIP"
+          }
+        },
+        "use_02": {
+          "type": "use",
+          "settings": {
+            "index": "02 · Descanso y temporada",
+            "title": "Segunda residencia",
+            "text": "Las casas compactas de madera maciza son un punto de partida ajustado. Comprueba si el modelo incluye aislamiento antes de compararlo con una vivienda de uso permanente.",
+            "family_1": "european-timber-houses",
+            "label_1": "Casas de madera · Sistema Europeo",
+            "family_2": "sip-panel-houses",
+            "label_2": "Casas con panel SIP"
+          }
+        },
+        "use_03": {
+          "type": "use",
+          "settings": {
+            "index": "03 · Trabajo en casa",
+            "title": "Oficina o estudio en el jardín",
+            "text": "Un módulo independiente para teletrabajo, estudio o consulta. Revisa la base de apoyo, las instalaciones necesarias y el trámite municipal aplicable.",
+            "family_1": "sip-offices-and-studios",
+            "label_1": "Estudios y oficinas SIP"
+          }
+        },
+        "resource_01": {
+          "type": "resource",
+          "settings": {
+            "index": "01 · Proyecto",
+            "title": "Proyectos y licencias",
+            "text": "Documentación técnica y tramitación municipal para tu vivienda.",
+            "link": "/pages/project-management-permits"
+          }
+        },
+        "resource_02": {
+          "type": "resource",
+          "settings": {
+            "index": "02 · Base",
+            "title": "Bases y soleras",
+            "text": "El apoyo adecuado según terreno, modelo y sistema constructivo.",
+            "link": "/pages/timber-bases-and-foundations"
+          }
+        },
+        "resource_03": {
+          "type": "resource",
+          "settings": {
+            "index": "03 · Entrega",
+            "title": "Transporte y entrega",
+            "text": "Accesos, descarga y planificación logística hasta la parcela.",
+            "link": "/pages/wooden-houses-and-sheds-delivery"
+          }
+        },
+        "resource_04": {
+          "type": "resource",
+          "settings": {
+            "index": "04 · Garantía",
+            "title": "Garantías",
+            "text": "Condiciones de garantía de nuestras casas de madera.",
+            "link": "/pages/prefabricated-wooden-house-warranties"
+          }
+        },
+        "faq_01": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué incluye el precio «desde»?",
+            "answer": "Es el precio de partida del modelo en su configuración de referencia. Base o cimentación, transporte, descarga, montaje, proyecto, licencias e instalaciones solo están incluidos cuando la ficha o la propuesta lo indican expresamente."
+          }
+        },
+        "faq_02": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito proyecto y licencia para una casa de madera?",
+            "answer": "Una vivienda de madera es una edificación residencial y, con carácter general, necesita proyecto técnico y licencia municipal. El trámite concreto depende del municipio, la clasificación del suelo y el uso previsto."
+          }
+        },
+        "faq_03": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre madera maciza, entramado ligero y panel SIP?",
+            "answer": "Son tres formas de construir: muros de perfiles macizos, estructura de montantes con el aislamiento entre ellos o paneles prefabricados con núcleo aislante. Ninguno es mejor en abstracto: las prestaciones dependen de la composición concreta de cada modelo."
+          }
+        },
+        "faq_04": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo modificar la distribución de un modelo?",
+            "answer": "Los modelos parten de una distribución definida. Los cambios menores pueden estudiarse; los que afectan a estructura, huecos o envolvente requieren revisión técnica y pueden modificar el precio y el plazo."
+          }
+        },
+        "faq_05": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Un estudio u oficina de jardín puede usarse como vivienda?",
+            "answer": "No automáticamente. Un módulo de trabajo o estudio no equivale a una vivienda: el uso residencial depende de la normativa urbanística, del proyecto y de las prestaciones justificadas para esa ubicación."
+          }
+        },
+        "criterion_01": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso y ocupación",
+            "text": "Habitual, estacional o de trabajo. El uso determina el aislamiento, las instalaciones y la documentación que vas a necesitar."
+          }
+        },
+        "criterion_02": {
+          "type": "criterion",
+          "settings": {
+            "title": "Parcela y normativa",
+            "text": "Clasificación del suelo, retranqueos, accesos y ordenanza municipal. Conviene verificarlos antes de elegir modelo."
+          }
+        },
+        "criterion_03": {
+          "type": "criterion",
+          "settings": {
+            "title": "Alcance del precio",
+            "text": "Kit, estructura montada o terminación avanzada no son precios equivalentes. Compara siempre las mismas partidas."
+          }
+        },
+        "criterion_04": {
+          "type": "criterion",
+          "settings": {
+            "title": "Base, transporte y montaje",
+            "text": "La cimentación o solera, el acceso para el transporte y la descarga forman parte del coste real de la vivienda."
+          }
+        }
+      },
+      "block_order": [
+        "family_01",
+        "family_02",
+        "family_03",
+        "family_04",
+        "use_01",
+        "use_02",
+        "use_03",
+        "criterion_01",
+        "criterion_02",
+        "criterion_03",
+        "criterion_04",
+        "resource_01",
+        "resource_02",
+        "resource_03",
+        "resource_04",
+        "faq_01",
+        "faq_02",
+        "faq_03",
+        "faq_04",
+        "faq_05"
+      ],
+      "settings": {
+        "eyebrow": "Habitables · Viviendas y módulos en madera",
+        "heading": "Viviendas de madera para vivir, descansar o trabajar",
+        "lead": "<p>Casas de madera maciza, de entramado ligero y con panel SIP, además de módulos para trabajar o estudiar en el jardín. Elige por uso y superficie, compara modelos con datos homogéneos y revisa el alcance antes de pedir presupuesto.</p>",
+        "primary_label": "Ver familias de modelos",
+        "secondary_label": "Elegir según el uso",
+        "steps_title": "Una elección ordenada",
+        "step_1": "Define el uso y la superficie",
+        "step_2": "Compara familias y modelos",
+        "step_3": "Revisa el alcance y pide presupuesto",
+        "uses_eyebrow": "Empieza por el uso",
+        "uses_heading": "¿Qué necesitas resolver?",
+        "uses_intro": "El sistema constructivo es una decisión posterior. Empieza por cómo vas a usar el espacio y te indicamos qué familias revisar.",
+        "uses_note": "Un modelo de casa de madera no equivale por sí solo a una vivienda legalizada: el uso residencial exige proyecto, licencia y prestaciones justificadas para la ubicación concreta.",
+        "families_eyebrow": "Familias de modelos",
+        "families_heading": "Cuatro familias, un mismo criterio de elección",
+        "families_intro": "Cada familia agrupa modelos comparables. El número de modelos, la superficie y el precio de partida se actualizan directamente desde el catálogo.",
+        "price_note": "«Desde» es el precio del modelo más económico de la familia en su configuración de referencia y no incluye necesariamente base, transporte, montaje, proyecto ni licencias. La superficie corresponde a la denominación de cada modelo; el criterio de medición se detalla en su ficha.",
+        "show_compare": true,
+        "compare_eyebrow": "Comparativa rápida",
+        "compare_heading": "Las familias, lado a lado",
+        "compare_intro": "El sistema constructivo explica cómo se construye; el uso, la superficie y el alcance determinan qué modelo encaja contigo.",
+        "compare_note": "¿Dudas entre entramado ligero y panel SIP?",
+        "systems_link": "/pages/light-frame-vs-sip-comparison",
+        "systems_link_label": "Ver la comparativa de sistemas",
+        "guide_eyebrow": "Antes de elegir modelo",
+        "guide_heading": "Lo que conviene revisar primero",
+        "guide_intro": "Antes de comparar precios, asegúrate de que comparas soluciones con el mismo uso, la misma superficie y el mismo alcance.",
+        "resources_eyebrow": "Del modelo a la entrega",
+        "resources_heading": "Información útil para decidir",
+        "resources_intro": "Elegir el modelo es el primer paso. Estos servicios completan el recorrido hasta la entrega.",
+        "faq_eyebrow": "Preguntas frecuentes",
+        "faq_heading": "Dudas habituales antes de presupuestar",
+        "cta_eyebrow": "Siguiente paso",
+        "cta_heading": "Elige una familia. Después, el modelo.",
+        "cta_text": "Si tienes dudas sobre el uso, la parcela o el alcance, indícanos el modelo que te interesa y su ubicación. Te orientaremos antes de preparar una propuesta comparable.",
+        "cta_label": "Consultar con el equipo",
+        "contact_link": "/pages/contact-ideas-exteriores"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
