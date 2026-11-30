@@ -238,3 +238,8 @@ La captura de `theme_screenshot` muestra los **valores por defecto** de los camp
 ### Sincronización (2026-11-30)
 
 Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european-product-plan.liquid` aunque el código era válido. Se reenvió tocando el fichero; comprobado por `checksumMd5`.
+
+## PAMPLONA 4×6 · aplicado el 2026-11-30
+
+- Producto `PAMPLONA 4×6` (`/products/pamplona-4x6`, `gid://shopify/Product/16284139946328`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; ficha IE-SE-01 (`GenericFile/75611706655064`). Datos en `docs/product-migrations/2026-11-30-pamplona-4x6-sistema-europeo.json`. Sin cambios de plantilla.
+- Cabina de dos recintos (sala 12,02 m² y recinto posterior 7,84 m²; 15,03 m² con altura ≥ 1,6 m, desglosados por recinto). Cabecera «Cabina con alero 5,94 × 4,13 m» (sin terraza). Los renders son los de PAMPLONA 4×4 (lo indica la ficha): los alt avisan de que no muestran la longitud del modelo. El recinto posterior no tiene uso asignado y no se presenta como baño ni cocina.
