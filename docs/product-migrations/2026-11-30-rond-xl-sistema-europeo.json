@@ -1,0 +1,152 @@
+{
+  "product": {
+    "match_title": "ROND XL",
+    "title": "ROND XL",
+    "handle": "rond-xl",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE",
+    "vendor": "Ideas Exteriores",
+    "product_type": "Casa de madera · Sistema Europeo",
+    "tags": ["1 baño", "1 dormitorio", "casa de madera", "porche cubierto", "sistema-europeo", "una planta"],
+    "description_html": "<p>ROND XL es una casa de madera compacta de una planta del Sistema Europeo, con muros de perfiles horizontales de madera maciza apilada, planta casi cuadrada y cubierta a dos aguas.</p><p>En una esquina, bajo la propia cubierta, tiene un porche abierto. Desde él, una puerta acristalada de dos hojas da paso a la zona de día, con cocina y comedor, que comunica con un dormitorio y con un baño. Dimensiones máximas de 6,00 × 5,80 m; recintos interiores 25,9 m² y porche cubierto 6,0 m², según plano.</p><p>Configuración de referencia en suministro de kit. Transporte, descarga, montaje, base, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo_title": "ROND XL · Casa de madera compacta con porche esquinero | Sistema Europeo",
+    "seo_description": "Casa de madera compacta de una planta, con cubierta a dos aguas y porche esquinero integrado: dormitorio, baño y cocina-comedor. 25,9 m² de recintos interiores. Suministro en kit."
+  },
+  "media_alt_by_position": [
+    "ROND XL, casa de madera de una planta con cubierta a dos aguas y porche abierto en esquina bajo la cubierta. Render ilustrativo; la plataforma pavimentada, los escalones, el mobiliario y la vegetación no forman parte del modelo",
+    "ROND XL, vista en perspectiva del hastial con el porche abierto, la puerta de dos hojas y la fachada lateral. Render ilustrativo",
+    "ROND XL, distribución amueblada en vista cenital, con la misma orientación que el plano. Representación ilustrativa",
+    "ROND XL, plano de planta acotado con recintos y superficies"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una casa compacta de una planta con un dormitorio, baño y un porche esquinero integrado bajo la cubierta."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "En una esquina, bajo la propia cubierta, un porche abierto da paso por una puerta acristalada de dos hojas a la zona de día, con cocina y comedor. Desde ella se llega a un dormitorio y a un baño."
+    },
+    "eu_dimensions": { "type": "single_line_text_field", "value": "6,00 × 5,80 m" },
+    "eu_interior_area": { "type": "single_line_text_field", "value": "25,9 m²" },
+    "eu_terrace_area": { "type": "single_line_text_field", "value": "6,0 m²" },
+    "eu_terrace_label": { "type": "single_line_text_field", "value": "Porche cubierto" },
+    "eu_layout": { "type": "single_line_text_field", "value": "1 dormitorio · 1 baño" },
+    "eu_wall_height": { "type": "single_line_text_field", "value": "2.295 mm" },
+    "eu_wall": { "type": "single_line_text_field", "value": "34 mm de madera maciza; opción 44 mm" },
+    "eu_roof": { "type": "single_line_text_field", "value": "A dos aguas" },
+    "eu_insulation": { "type": "single_line_text_field", "value": "Opcional" },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Un porche en esquina que da paso a la zona de día, con dormitorio y baño"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "ROND XL se entra desde un porche cubierto de 6,02 m² metido en una esquina de la planta. La zona de día, con cocina y comedor, ocupa 9,20 m² y comunica con un dormitorio de 11,75 m² y con un baño de 4,96 m²."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en milímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies según el plano, a ejes de muro: no equivalen a la superficie útil ni a la construida. Los usos de los recintos son los de la planta amueblada. El mobiliario y el equipamiento de cocina y baño no forman parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 34 mm sin aislamiento, está indicada para un uso estacional. Para un uso prolongado conviene la pared de 44 mm con aislamiento. El uso autorizado en cada parcela depende del planeamiento y del proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          { "n": "1", "name": "Dormitorio", "area": "11,75" },
+          { "n": "2", "name": "Baño", "area": "4,96" },
+          { "n": "3", "name": "Cocina y comedor", "area": "9,20" }
+        ],
+        "total": "25,91",
+        "exterior": [
+          { "n": "T", "name": "Porche cubierto (exterior)", "area": "6,02" }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "ROND XL pertenece a la familia Sistema Europeo de Ideas Exteriores. Los muros se forman mediante perfiles horizontales de madera maciza mecanizados en taller y ensamblados durante el montaje.",
+          "detail": "Los perfiles, de abeto, se apilan mediante uniones machihembradas y se traban en las esquinas. La pared es a la vez cerramiento y elemento portante."
+        },
+        {
+          "label": "Tipología",
+          "value": "Casa compacta de una planta con porche esquinero integrado bajo la cubierta principal, delimitado por un pilar en la esquina."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "6,00 × 5,80 m de cotas totales, con el porche incluido. Altura de muro: 2.295 mm.",
+          "detail": "Entre ejes: 5.740 × 5.540 mm."
+        },
+        {
+          "label": "Superficies",
+          "value": "25,91 m² de recintos interiores y 6,02 m² de porche cubierto.",
+          "detail": "Recintos: suma del plano, a ejes. Porche: superficie rotulada en el plano. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared exterior",
+          "value": "Madera maciza de 34 mm, vista por ambas caras y sin aislamiento. Disponible en 44 mm, necesaria para aislar las paredes."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "A dos aguas, con la madera vista desde el interior. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Vigas de madera y tablero machihembrado de 17 mm. Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Porche",
+          "value": "Tarima de madera tratada bajo la cubierta.",
+          "detail": "Tablas impregnadas de 25 mm sobre rastreles biselados."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puertas y ventanas de madera con acristalamiento con cámara. Cuatro ventanas, puerta de dos hojas al porche y dos puertas interiores.",
+          "detail": "Gama Silver line. Ventanas de 800 × 1.200 mm. Puerta al porche de 1.410 × 1.930 mm; puertas interiores de 900 × 1.930 mm."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Puede incorporarse en paredes (con pared de 44 mm), cubierta y suelo."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        { "element": "Pared exterior", "reference": "34 mm", "option": "44 mm" },
+        { "element": "Aislamiento", "reference": "Sin aislamiento", "option": "Paredes (con 44 mm), cubierta y suelo, por separado" },
+        { "element": "Acabado de cubierta", "reference": "Tégola asfáltica", "option": "Chapa de acero (dos perfiles)" },
+        { "element": "Ventanas", "reference": "Silver line", "option": "Superior · Premium" },
+        { "element": "Puertas", "reference": "Silver line", "option": "Superior · Premium" },
+        { "element": "Canalones y bajantes", "reference": "No incluidos", "option": "Acero o PVC" }
+      ]
+    }
+  },
+  "notes": [
+    "Patrón MANITOBA: casa estándar con porche esquinero bajo la cubierta, pared 34 mm (uso estacional), opción 44 mm.",
+    "Dimensiones máximas 6,00 × 5,80 m = cotas totales con porche (sin discrepancia con la ficha). Recintos 1–3 + T; suma 25,91 m²; porche rotulado 6,02 m².",
+    "Galería en el orden de la ficha: portada = render frontal (con escalones y plataforma ajenos al modelo), luego perspectiva del hastial con el porche abierto.",
+    "Planta amueblada con la misma orientación que el plano."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_ROND_XL.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios; mismo MD5 que en docs/catalogo/sistema-europeo/)"
+  }
+}
