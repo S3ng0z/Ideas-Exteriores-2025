@@ -192,3 +192,12 @@ No aplicar filtros dentro de los argumentos de `image_tag` (p. ej. `alt: x | def
 ## Plantilla: tabla de recintos por plantas (2026-11-30)
 
 Retrocompatible. En `custom.eu_rooms.rooms` se admiten filas `{"group":"Planta baja"}` (encabezado de grupo) y `{"name":"Suma planta baja","area":"…","subtotal":true}` (subtotal). La columna Nº y la de superficie se activan si cualquier fila las lleva (antes se miraba solo la primera).
+
+## MODERNA · aplicado el 2026-11-30
+
+- Producto `MODERNA` (`/products/moderna`, `gid://shopify/Product/16284134211928`): `sistema-europeo`, `ACTIVE`, publicado en Tienda online; 4 imágenes con alt (renders sin «plano»/«distribuci»); `eu_plan_image` y `eu_layout_image` enlazados; ficha IE-SE-01 (`GenericFile/75611582136664`). Datos en `docs/product-migrations/2026-11-30-moderna-sistema-europeo.json`; fuentes en `docs/catalogo/sistema-europeo/moderna/`.
+- Sin terraza ni porche (regla MILK): sin `eu_terrace_*` y sin `exterior` en `eu_rooms`. Recintos sin numerar (sin columna Nº), suma rotulada 48,30 m²; zona de día 33,90 m². Plano acotado en centímetros (`eu_plan_caption`).
+- 9,13 × 5,38 m = cotas totales del plano (913,4 × 538,0 cm). Pared 34 mm sin aislar, uso estacional; opción 44 mm, necesaria para aislar paredes. Cubierta a dos aguas asimétrica con tégola; carpinterías Silver line (la ficha no detalla número ni medidas: no se publican).
+- Galería en el orden de la ficha: portada en perspectiva (fachada trasera + hastial del dormitorio), luego frontal de la fachada trasera. Planta amueblada con la misma orientación que el plano.
+- IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración». Sin cambios de theme.
+- QA: WebFetch bloqueado por `robots.txt` y la tienda no es accesible desde el entorno; verificado con captura del tema publicado (`theme_screenshot`, móvil): cifras de cabecera sin terraza, tabla de 4 recintos con 48,30 m², secciones completas.
