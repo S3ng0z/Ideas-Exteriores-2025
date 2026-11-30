@@ -188,3 +188,7 @@ No aplicar filtros dentro de los argumentos de `image_tag` (p. ej. `alt: x | def
 
 - Producto `LENA` (`/products/lena`, `gid://shopify/Product/16272614293848`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes con alt; plano y distribución enlazados; ficha IE-SE-01 (`GenericFile/75528384676184`). Datos en `docs/product-migrations/2026-11-26-lena-sistema-europeo.json`.
 - 5,08 × 6,16 m con porche; recintos 17,72 m²; porche 11,09 m² por cotas (el plano rotula 11,43 m²). El plano numera con «2» la zona de día y el baño: se conserva la numeración y se explica en `eu_plan_note`. Pared 34 mm (uso estacional), opción 44 mm. Cubierta a un agua con lámina asfáltica.
+
+## Plantilla: tabla de recintos por plantas (2026-11-30)
+
+Retrocompatible. En `custom.eu_rooms.rooms` se admiten filas `{"group":"Planta baja"}` (encabezado de grupo) y `{"name":"Suma planta baja","area":"…","subtotal":true}` (subtotal). La columna Nº y la de superficie se activan si cualquier fila las lleva (antes se miraba solo la primera).

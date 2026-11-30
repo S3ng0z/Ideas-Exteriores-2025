@@ -1,0 +1,274 @@
+{
+  "product": {
+    "match_title": "NASSER",
+    "handle": "nasser",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE"
+  },
+  "media_alt_by_position": [
+    "NASSER, casa de madera de dos plantas con cubierta a dos aguas y terraza cubierta con cerchas vistas en el hastial. Render ilustrativo; mobiliario y pavimento exterior no incluidos",
+    "NASSER, vista en perspectiva de la terraza en L y la fachada lateral con el acceso al vestíbulo. Render ilustrativo",
+    "NASSER, distribución amueblada de la planta baja, con la misma orientación que el plano. Representación ilustrativa",
+    "NASSER, distribución amueblada de la planta alta bajo cubierta. Representación ilustrativa",
+    "NASSER, plano acotado de la planta baja con recintos y superficies",
+    "NASSER, plano acotado de la planta alta con recintos y superficies"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una casa de dos plantas con tres dormitorios, baño, aseo y una terraza cubierta en L."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "En la planta baja, salón, cocina, un dormitorio y un aseo, con salida a la terraza por una puerta de dos hojas y un acceso lateral al vestíbulo de la escalera. Arriba, bajo la cubierta, dos dormitorios, un baño y un distribuidor."
+    },
+    "eu_dimensions": {
+      "type": "single_line_text_field",
+      "value": "9,07 × 7,51 m"
+    },
+    "eu_interior_area": {
+      "type": "single_line_text_field",
+      "value": "73,3 m²"
+    },
+    "eu_terrace_area": {
+      "type": "single_line_text_field",
+      "value": "25,4 m²"
+    },
+    "eu_terrace_label": {
+      "type": "single_line_text_field",
+      "value": "Terraza cubierta"
+    },
+    "eu_layout": {
+      "type": "single_line_text_field",
+      "value": "3 dormitorios · baño y aseo"
+    },
+    "eu_wall_height": {
+      "type": "single_line_text_field",
+      "value": "3.120 mm"
+    },
+    "eu_wall": {
+      "type": "single_line_text_field",
+      "value": "68 mm de madera maciza"
+    },
+    "eu_roof": {
+      "type": "single_line_text_field",
+      "value": "A dos aguas"
+    },
+    "eu_insulation": {
+      "type": "single_line_text_field",
+      "value": "Opcional"
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "La vida de día abajo, junto a la terraza; el descanso, arriba"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "La planta baja reúne salón, cocina, un dormitorio y un aseo, con el salón abierto a la terraza cubierta y un vestíbulo lateral para la escalera. La planta alta, bajo cubierta, suma dos dormitorios, un baño y un distribuidor: 73,26 m² de recintos entre las dos plantas."
+    },
+    "eu_plan_views": {
+      "type": "json",
+      "value": {
+        "figure_label": "Plano de referencia",
+        "plan_label": "Planta baja",
+        "layout_label": "Planta alta",
+        "layout_caption": "Planta alta bajo cubierta. Cotas en milímetros, sin escala gráfica."
+      }
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Planta baja. Cotas en milímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies rotuladas en los planos, a ejes de muro: no equivalen a la superficie útil ni a la construida. En la planta alta la altura libre se reduce bajo los faldones de la cubierta; las franjas laterales de menor altura están incluidas en las cifras. La terraza ocupa el hastial y una franja de la fachada lateral. Usos orientativos; el equipamiento de cocina y baños no forma parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 68 mm sin aislamiento, admite incorporar aislamiento. Para un uso prolongado conviene añadirlo en paredes, cubierta y suelo. Disponer de dormitorios y baños no implica aptitud como vivienda: el uso autorizado depende del planeamiento, la parcela y el proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          {
+            "group": "Planta baja"
+          },
+          {
+            "n": "1",
+            "name": "Salón",
+            "area": "11,88"
+          },
+          {
+            "n": "2",
+            "name": "Cocina",
+            "area": "8,02"
+          },
+          {
+            "n": "3",
+            "name": "Dormitorio",
+            "area": "9,28"
+          },
+          {
+            "n": "4",
+            "name": "Aseo",
+            "area": "2,00"
+          },
+          {
+            "n": "5",
+            "name": "Vestíbulo y escalera",
+            "area": "5,53"
+          },
+          {
+            "name": "Suma planta baja",
+            "area": "36,71",
+            "subtotal": true
+          },
+          {
+            "group": "Planta alta, bajo cubierta"
+          },
+          {
+            "n": "6",
+            "name": "Dormitorio",
+            "area": "8,08"
+          },
+          {
+            "n": "7",
+            "name": "Dormitorio",
+            "area": "8,02"
+          },
+          {
+            "n": "8",
+            "name": "Distribuidor",
+            "area": "7,28"
+          },
+          {
+            "n": "9",
+            "name": "Baño",
+            "area": "5,50"
+          },
+          {
+            "n": "10",
+            "name": "Llegada de escalera",
+            "area": "7,67"
+          },
+          {
+            "name": "Suma planta alta",
+            "area": "36,55",
+            "subtotal": true
+          }
+        ],
+        "total": "73,26",
+        "exterior": [
+          {
+            "n": "T1",
+            "name": "Terraza cubierta (exterior)",
+            "area": "25,38"
+          }
+        ]
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "NASSER pertenece a la familia Sistema Europeo de Ideas Exteriores. Los muros se forman mediante perfiles horizontales de madera maciza mecanizados en taller y ensamblados durante el montaje.",
+          "detail": "Los perfiles, de abeto, se apilan mediante uniones machihembradas y se traban en las esquinas. La pared es a la vez cerramiento y elemento portante."
+        },
+        {
+          "label": "Tipología",
+          "value": "Casa de dos plantas, con la planta alta bajo cubierta, y terraza cubierta en L en el hastial y parte de la fachada lateral.",
+          "detail": "Dos accesos: puerta de dos hojas al salón desde la terraza y puerta lateral al vestíbulo de la escalera."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "9,07 × 7,51 m de cotas totales, con terraza. Altura de muro: 3.120 mm.",
+          "detail": "Cuerpo de la casa de 6.175 mm de frente; terraza de 2.795 mm de fondo a ejes en el hastial."
+        },
+        {
+          "label": "Superficies",
+          "value": "36,71 m² de recintos en planta baja y 36,55 m² en planta alta; 25,38 m² de terraza cubierta.",
+          "detail": "Superficies rotuladas en los planos. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared exterior",
+          "value": "Madera maciza de 68 mm, vista por ambas caras y sin aislamiento. Admite aislamiento."
+        },
+        {
+          "label": "Suelo y forjado",
+          "value": "Estructura de madera tratada con tarima interior, forjado de madera entre plantas y escalera interior.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "A dos aguas, con cerchas vistas en el hastial de la terraza y la madera vista desde el interior. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Vigas de madera y tablero machihembrado de 17 mm. Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Terraza",
+          "value": "Tarima de madera tratada bajo la cubierta, con pilares y barandilla de madera.",
+          "detail": "Tablas impregnadas de 25 mm sobre rastreles biselados."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puertas y ventanas de madera con acristalamiento con cámara: siete ventanas y nueve puertas, entre ellas una de dos hojas a la terraza.",
+          "detail": "Gama Superior. Ventanas: dos de 1.200 × 1.200 mm, una de 1.220 × 1.220 mm, una de 800 × 1.200 mm, dos de 720 × 1.200 mm y una de 600 × 600 mm. Puertas: una de 1.600 × 2.000 mm, una de 900 × 2.000 mm, seis de 800 × 2.000 mm y una de 770 × 2.000 mm."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Puede incorporarse en paredes, cubierta y suelo, por separado."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        {
+          "element": "Pared exterior",
+          "reference": "68 mm",
+          "option": "—"
+        },
+        {
+          "element": "Aislamiento",
+          "reference": "Sin aislamiento",
+          "option": "Paredes, cubierta y suelo, por separado"
+        },
+        {
+          "element": "Acabado de cubierta",
+          "reference": "Tégola asfáltica",
+          "option": "Chapa de acero (dos perfiles) · Fibrocemento"
+        },
+        {
+          "element": "Ventanas",
+          "reference": "Superior",
+          "option": "Premium"
+        },
+        {
+          "element": "Puertas",
+          "reference": "Superior",
+          "option": "Premium"
+        },
+        {
+          "element": "Canalones y bajantes",
+          "reference": "No incluidos",
+          "option": "Acero o PVC"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Dos plantas con plano acotado cada una: eu_plan_image = plano de planta baja, eu_layout_image = plano de planta alta; conmutador «Planta baja / Planta alta» (eu_plan_views). Plantas amuebladas en la galería (posiciones 3 y 4).",
+    "Tabla de recintos agrupada por planta con subtotales (filas group/subtotal); total 73,26 m².",
+    "Distribución «3 dormitorios · baño y aseo» (la ficha indica 2 baños, uno de ellos aseo)."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_NASSER.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios)"
+  }
+}

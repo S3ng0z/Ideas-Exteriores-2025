@@ -2,7 +2,7 @@
   IE · Sistema Europeo · planta y distribución de referencia.
   custom.eu_rooms (json): {"rooms":[{"n":"1","name":"Salón-comedor","area":"15,8"}],"total":"46,3","exterior":[{"n":"1","name":"Terraza cubierta (exterior)","area":"9,5"}]}
   custom.eu_plan_image / custom.eu_layout_image (file_reference, imagen). custom.eu_plan_heading / custom.eu_plan_intro / custom.eu_plan_caption / custom.eu_plan_note sustituyen al pie y la nota comunes; si los recintos no llevan "n", se oculta la columna Nº. Si faltan, se buscan en las imágenes del producto por texto alternativo («plano» / «amueblad»).
-  Opcionales: custom.eu_plan_views (json) {"figure_label","plan_label","layout_label","layout_caption"} para modelos sin plano acotado (p. ej. planta baja / planta alta). Recintos sin "area": tabla de dos columnas con "detail" y cabeceras en rooms.head (["Planta","Espacios"]).
+  Opcionales: custom.eu_plan_views (json) {"figure_label","plan_label","layout_label","layout_caption"} para modelos sin plano acotado (p. ej. planta baja / planta alta). Filas opcionales en rooms: {"group":"Planta baja"} (encabezado) y {"name":"Suma planta baja","area":"36,71","subtotal":true}. Recintos sin "area": tabla de dos columnas con "detail" y cabeceras en rooms.head (["Planta","Espacios"]).
 {% endcomment %}
 {% liquid
   assign rooms = product.metafields.custom.eu_rooms.value
@@ -17,13 +17,19 @@
   assign plan_label = views.plan_label | default: 'Plano acotado'
   assign layout_label = views.layout_label | default: 'Distribución amueblada'
   assign layout_caption = views.layout_caption | default: section.settings.layout_caption
-  assign show_area = true
-  if rooms.rooms.first.area == blank
-    assign show_area = false
-  endif
+  assign show_area = false
   assign show_idx = false
-  if rooms.rooms.first.n != blank
-    assign show_idx = true
+  for r in rooms.rooms
+    if r.area != blank
+      assign show_area = true
+    endif
+    if r.n != blank
+      assign show_idx = true
+    endif
+  endfor
+  assign col_count = 2
+  if show_idx
+    assign col_count = 3
   endif
   for image in product.images
     assign alt = image.alt | downcase
@@ -84,7 +90,13 @@
             </thead>
             <tbody>
               {% for room in rooms.rooms %}
-                <tr>{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                {% if room.group != blank %}
+                  <tr class="is-group"><th scope="colgroup" colspan="{{ col_count }}">{{ room.group }}</th></tr>
+                {% elsif room.subtotal %}
+                  <tr class="is-subtotal">{% if show_idx %}<td></td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                {% else %}
+                  <tr>{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                {% endif %}
               {% endfor %}
             </tbody>
             {% if rooms.total != blank %}
