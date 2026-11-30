@@ -212,3 +212,15 @@ Retrocompatible. En `custom.eu_rooms.rooms` se admiten filas `{"group":"Planta b
 ## Plantilla: medida en lugar de superficie (2026-11-30)
 
 Retrocompatible. Una fila de `custom.eu_rooms` (recintos o exterior) con `"dim":"596 × 198 cm"` muestra esa medida en lugar de «… m²». Para porches o balcones sin superficie publicada.
+
+## OSLO 4×4 · aplicado el 2026-11-30
+
+- Producto `OSLO 4×4` (`/products/oslo-4x4`, `gid://shopify/Product/16284137488728`): `sistema-europeo`, `ACTIVE`, publicado en Tienda online; 4 imágenes con alt; `eu_plan_image` (plano) y `eu_layout_image` (render interior) enlazados; ficha IE-SE-01 (`GenericFile/75611632206168`). Datos en `docs/product-migrations/2026-11-30-oslo-4x4-sistema-europeo.json`; fuentes en `docs/catalogo/sistema-europeo/oslo-4x4/`.
+- **Primer modelo tipo cabina** (envolvente curva, pared única de 42 mm). Sin cambios de theme; campos opcionales: `eu_height_label` «Altura» (2.830 mm, altura indicada por el fabricante, no altura de muro) y `eu_plan_views.layout_label` «Interior» con su `layout_caption` (la tercera imagen es un render interior, no una planta amueblada). `product_type` «Cabina de madera · Sistema Europeo».
+- Opciones propias de la ficha: versión con alero y terraza (otras bajo consulta), pared 42 mm sin opción (opción vacía → «—»), aislamiento y otros acabados bajo estudio. Sin gamas de carpintería ni canalones.
+- 6,36 × 4,06 m = cotas totales con terraza. Superficies rotuladas: interior 14,62 m² (= cotas a ejes 3.674 × 3.980 mm), terraza 10,09 m² (incluye la parte bajo el alero). Uso estacional.
+- IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración».
+
+### QA: limitación de `theme_screenshot` (2026-11-30)
+
+La captura de `theme_screenshot` muestra los **valores por defecto** de los campos leídos con `| default:` (`eu_terrace_label`, `eu_height_label`, `eu_plan_heading`, `eu_plan_intro`, `eu_use_note`, `eu_plan_views`), también en modelos ya verificados como MANITOBA. La tienda real los pinta bien (verificado con WebFetch en MANITOBA y OSLO 4×4). No usar la captura para validar esos rótulos: comprobar en la tienda real o leer los metafields por Admin API.
