@@ -21,9 +21,13 @@
       assign ie_card_count = ie_card_count | plus: 1
     elsif b.type == 'product_family' and b.settings.product != blank
       assign ie_card_count = ie_card_count | plus: 1
+    elsif b.type == 'page_family' and b.settings.link != blank
+      assign ie_card_count = ie_card_count | plus: 1
     endif
   endfor
   assign ie_alt_blocks = section.blocks | where: 'type', 'alternative'
+  assign ie_system_heading = section.settings.system_heading | default: 'Sistema constructivo'
+  assign ie_fact_heading = section.settings.fact_heading | default: 'Superficie'
   assign ie_use_blocks = section.blocks | where: 'type', 'use'
   assign ie_faq_blocks = section.blocks | where: 'type', 'faq'
   assign ie_link_blocks = section.blocks | where: 'type', 'resource'
@@ -116,9 +120,13 @@
                 {%- for i in (1..2) -%}
                   {%- assign k = 'family_' | append: i -%}
                   {%- assign kl = 'label_' | append: i -%}
+                  {%- assign ku = 'link_' | append: i -%}
                   {%- assign uc = block.settings[k] -%}
+                  {%- assign uu = block.settings[ku] -%}
                   {%- if uc != blank -%}
                     <li><a href="#ie-th-family-{{ uc.handle }}">{{ block.settings[kl] | default: uc.title | escape }} <span aria-hidden="true">→</span></a></li>
+                  {%- elsif uu != blank -%}
+                    <li><a href="#ie-th-family-{{ uu | split: '?' | first | split: '/' | last }}">{{ block.settings[kl] | escape }} <span aria-hidden="true">→</span></a></li>
                   {%- endif -%}
                 {%- endfor -%}
               </ul>
@@ -139,20 +147,31 @@
         <p>{{ section.settings.families_intro | escape }}</p>
       </div>
 
-      <div class="ie-th__grid">
+      <div class="ie-th__grid{% if ie_card_count == 3 or ie_card_count == 5 or ie_card_count == 6 %} ie-th__grid--3{% endif %}">
         {%- for block in section.blocks -%}
           {%- liquid
             assign c = blank
-            if block.type == 'family'
+            assign f_image = blank
+            if block.type == 'family' and block.settings.family != blank
               assign c = block.settings.family
+              assign f_url = c.url
+              assign f_anchor = c.handle
+              assign f_title = block.settings.title | default: c.title
               assign f_image = block.settings.image | default: c.image | default: c.products.first.featured_image
-            elsif block.type == 'product_family'
+            elsif block.type == 'product_family' and block.settings.product != blank
               assign c = block.settings.product
+              assign f_url = c.url
+              assign f_anchor = c.handle
+              assign f_title = block.settings.title | default: c.title
               assign f_image = block.settings.image | default: c.featured_image
+            elsif block.type == 'page_family' and block.settings.link != blank
+              assign c = block.settings.link
+              assign f_url = block.settings.link
+              assign f_anchor = f_url | split: '?' | first | split: '/' | last
+              assign f_title = block.settings.title
+              assign f_image = block.settings.image
             endif
-          -%}
-          {%- if c != blank -%}
-            {%- liquid
+            if c != blank
               assign row = blank
               for r in ie_rows
                 assign parts = r | split: '|'
@@ -161,14 +180,22 @@
                   break
                 endif
               endfor
-              assign f_title = block.settings.title | default: c.title
               assign f_count = row[1] | plus: 0
               assign f_price = row[2] | plus: 0
               assign f_amin = row[3] | times: 1.0
               assign f_amax = row[4] | times: 1.0
-            -%}
-            <article class="ie-th__card" id="ie-th-family-{{ c.handle }}" {{ block.shopify_attributes }}>
-              <a class="ie-th__card-link" href="{{ c.url }}" aria-label="{% if f_count == 1 %}Ver el modelo {% else %}Ver los {{ f_count }} modelos de {% endif %}{{ f_title | escape }}">
+              if block.settings.cta_label != blank
+                assign f_cta = block.settings.cta_label
+              elsif f_count == 1
+                assign f_cta = 'Ver el modelo'
+              else
+                assign f_cta = 'Ver ' | append: f_count | append: ' modelos'
+              endif
+            endif
+          -%}
+          {%- if c != blank -%}
+            <article class="ie-th__card" id="ie-th-family-{{ f_anchor }}" {{ block.shopify_attributes }}>
+              <a class="ie-th__card-link" href="{{ f_url }}" aria-label="{{ f_cta | escape }}: {{ f_title | escape }}">
                 <div class="ie-th__media">
                   {%- if f_image != blank -%}
                     {{ f_image | image_url: width: 1300 | image_tag: loading: 'lazy', alt: f_title, class: 'ie-th__image', widths: '360, 560, 760, 1000, 1300', sizes: '(max-width: 749px) 100vw, (max-width: 1180px) 50vw, 25vw' }}
@@ -182,17 +209,11 @@
                   <h3>{{ f_title | escape }}</h3>
                   <p class="ie-th__card-description">{{ block.settings.description | escape }}</p>
                   <dl class="ie-th__facts">
-                    <div><dt>Modelos</dt><dd>{{ f_count }}</dd></div>
-                    <div><dt>Superficie</dt><dd>
-                      {%- if block.settings.surface_override != blank -%}
-                        {{ block.settings.surface_override | escape }}
-                      {%- elsif f_amax > 0 -%}
-                        {%- render 'ie-th-area', value: f_amin -%}{%- if f_amax != f_amin -%}–{%- render 'ie-th-area', value: f_amax -%}{%- endif %} m²
-                      {%- else -%}—{%- endif -%}
-                    </dd></div>
-                    <div><dt>Desde</dt><dd>{%- if f_price > 0 -%}{{ f_price | money_without_trailing_zeros | remove: '€' | strip }} €{%- else -%}Consultar{%- endif -%}</dd></div>
+                    <div><dt>Modelos</dt><dd>{% render 'ie-th-fact', b: block, kind: 'models', count: f_count %}</dd></div>
+                    <div><dt>{{ block.settings.fact_label | default: ie_fact_heading | escape }}</dt><dd>{% render 'ie-th-fact', b: block, kind: 'surface', amin: f_amin, amax: f_amax %}</dd></div>
+                    <div><dt>Desde</dt><dd>{% render 'ie-th-fact', b: block, kind: 'price', price: f_price %}</dd></div>
                   </dl>
-                  <span class="ie-th__card-action">{% if f_count == 1 %}Ver el modelo{% else %}Ver {{ f_count }} modelos{% endif %} <span aria-hidden="true">↗</span></span>
+                  <span class="ie-th__card-action">{{ f_cta | escape }} <span aria-hidden="true">↗</span></span>
                 </div>
               </a>
             </article>
@@ -217,10 +238,10 @@
             <thead>
               <tr>
                 <th scope="col">Familia</th>
-                <th scope="col">Sistema constructivo</th>
+                <th scope="col">{{ ie_system_heading | escape }}</th>
                 <th scope="col">Enfoque de uso</th>
                 <th scope="col">Modelos</th>
-                <th scope="col">Superficie</th>
+                <th scope="col">{{ ie_fact_heading | escape }}</th>
                 <th scope="col">Desde</th>
               </tr>
             </thead>
@@ -228,14 +249,27 @@
               {%- for block in section.blocks -%}
                 {%- liquid
                   assign c = blank
-                  if block.type == 'family'
+                  assign f_image = blank
+                  if block.type == 'family' and block.settings.family != blank
                     assign c = block.settings.family
-                  elsif block.type == 'product_family'
+                    assign f_url = c.url
+                    assign f_anchor = c.handle
+                    assign f_title = block.settings.title | default: c.title
+                    assign f_image = block.settings.image | default: c.image | default: c.products.first.featured_image
+                  elsif block.type == 'product_family' and block.settings.product != blank
                     assign c = block.settings.product
+                    assign f_url = c.url
+                    assign f_anchor = c.handle
+                    assign f_title = block.settings.title | default: c.title
+                    assign f_image = block.settings.image | default: c.featured_image
+                  elsif block.type == 'page_family' and block.settings.link != blank
+                    assign c = block.settings.link
+                    assign f_url = block.settings.link
+                    assign f_anchor = f_url | split: '?' | first | split: '/' | last
+                    assign f_title = block.settings.title
+                    assign f_image = block.settings.image
                   endif
-                -%}
-                {%- if c != blank -%}
-                  {%- liquid
+                  if c != blank
                     assign row = blank
                     for r in ie_rows
                       assign parts = r | split: '|'
@@ -244,21 +278,27 @@
                         break
                       endif
                     endfor
+                    assign f_count = row[1] | plus: 0
+                    assign f_price = row[2] | plus: 0
                     assign f_amin = row[3] | times: 1.0
                     assign f_amax = row[4] | times: 1.0
-                    assign f_price = row[2] | plus: 0
-                  -%}
+                    if block.settings.cta_label != blank
+                      assign f_cta = block.settings.cta_label
+                    elsif f_count == 1
+                      assign f_cta = 'Ver el modelo'
+                    else
+                      assign f_cta = 'Ver ' | append: f_count | append: ' modelos'
+                    endif
+                  endif
+                -%}
+                {%- if c != blank -%}
                   <tr>
-                    <th scope="row"><a href="{{ c.url }}">{{ block.settings.title | default: c.title | escape }}</a></th>
-                    <td data-label="Sistema">{%- if block.settings.system_url != blank -%}<a href="{{ block.settings.system_url }}">{{ block.settings.system | escape }}</a>{%- else -%}{{ block.settings.system | escape }}{%- endif -%}</td>
+                    <th scope="row"><a href="{{ f_url }}">{{ f_title | escape }}</a></th>
+                    <td data-label="{{ ie_system_heading | escape }}">{%- if block.settings.system_url != blank -%}<a href="{{ block.settings.system_url }}">{{ block.settings.system | escape }}</a>{%- else -%}{{ block.settings.system | escape }}{%- endif -%}</td>
                     <td data-label="Enfoque">{{ block.settings.use_focus | escape }}</td>
-                    <td data-label="Modelos">{{ row[1] }}</td>
-                    <td data-label="Superficie">
-                      {%- if block.settings.surface_override != blank -%}{{ block.settings.surface_override | escape }}
-                      {%- elsif f_amax > 0 -%}{%- render 'ie-th-area', value: f_amin -%}{%- if f_amax != f_amin -%}–{%- render 'ie-th-area', value: f_amax -%}{%- endif %} m²
-                      {%- else -%}—{%- endif -%}
-                    </td>
-                    <td data-label="Desde">{%- if f_price > 0 -%}{{ f_price | money_without_trailing_zeros | remove: '€' | strip }} €{%- else -%}Consultar{%- endif -%}</td>
+                    <td data-label="Modelos">{% render 'ie-th-fact', b: block, kind: 'models', count: f_count %}</td>
+                    <td data-label="{{ ie_fact_heading | escape }}">{% render 'ie-th-fact', b: block, kind: 'surface', amin: f_amin, amax: f_amax %}</td>
+                    <td data-label="Desde">{% render 'ie-th-fact', b: block, kind: 'price', price: f_price %}</td>
                   </tr>
                 {%- endif -%}
               {%- endfor -%}
@@ -387,11 +427,13 @@
       {%- assign n = 0 -%}
       {%- for block in section.blocks -%}
         {%- assign c = blank -%}
-        {%- if block.type == 'family' -%}{%- assign c = block.settings.family -%}{%- elsif block.type == 'product_family' -%}{%- assign c = block.settings.product -%}{%- endif -%}
+        {%- assign ie_ld_url = blank -%}
+        {%- if block.type == 'family' -%}{%- assign c = block.settings.family -%}{%- assign ie_ld_url = c.url -%}{%- elsif block.type == 'product_family' -%}{%- assign c = block.settings.product -%}{%- assign ie_ld_url = c.url -%}{%- elsif block.type == 'page_family' -%}{%- assign c = block.settings.link -%}{%- assign ie_ld_url = c -%}{%- endif -%}
         {%- if c != blank -%}
           {%- assign n = n | plus: 1 -%}
           {%- if n > 1 -%},{%- endif -%}
-          {"@type": "ListItem", "position": {{ n }}, "name": {{ block.settings.title | default: c.title | json }}, "url": {{ request.origin | append: c.url | json }}}
+          {%- if ie_ld_url contains '://' -%}{%- assign ie_ld_abs = ie_ld_url -%}{%- else -%}{%- assign ie_ld_abs = request.origin | append: ie_ld_url -%}{%- endif -%}
+          {"@type": "ListItem", "position": {{ n }}, "name": {{ block.settings.title | default: c.title | json }}, "url": {{ ie_ld_abs | json }}}
         {%- endif -%}
       {%- endfor -%}
     ]
@@ -444,6 +486,8 @@
     {"type": "text", "id": "compare_heading", "label": "Título", "default": "Las familias, lado a lado"},
     {"type": "textarea", "id": "compare_intro", "label": "Introducción"},
     {"type": "textarea", "id": "compare_note", "label": "Nota"},
+    {"type": "text", "id": "system_heading", "label": "Columna «sistema» · título", "default": "Sistema constructivo"},
+    {"type": "text", "id": "fact_heading", "label": "Columna «medidas» · título", "default": "Superficie"},
     {"type": "url", "id": "systems_link", "label": "Enlace comparativa de sistemas"},
     {"type": "text", "id": "systems_link_label", "label": "Texto enlace sistemas", "default": "Comparar sistemas constructivos"},
     {"type": "header", "content": "Alternativas"},
@@ -480,7 +524,9 @@
         {"type": "text", "id": "system", "label": "Sistema constructivo"},
         {"type": "url", "id": "system_url", "label": "Página del sistema"},
         {"type": "text", "id": "use_focus", "label": "Enfoque de uso"},
-        {"type": "text", "id": "surface_override", "label": "Superficie (sustituye el cálculo automático)", "info": "Úsalo solo si los títulos de producto no incluyen m²."}
+        {"type": "text", "id": "surface_override", "label": "Superficie (sustituye el cálculo automático)", "info": "Úsalo solo si los títulos de producto no incluyen m²."},
+        {"type": "text", "id": "fact_label", "label": "Etiqueta del dato de medidas", "info": "Por defecto, la de la columna de la comparativa."},
+        {"type": "text", "id": "price_suffix", "label": "Unidad del precio", "info": "Ej.: /m² para tarimas."}
       ]
     },
     {
@@ -495,7 +541,27 @@
         {"type": "text", "id": "system", "label": "Sistema / material"},
         {"type": "url", "id": "system_url", "label": "Página del sistema"},
         {"type": "text", "id": "use_focus", "label": "Enfoque de uso"},
-        {"type": "text", "id": "surface_override", "label": "Superficie / medidas (texto)"}
+        {"type": "text", "id": "surface_override", "label": "Superficie / medidas (texto)"},
+        {"type": "text", "id": "fact_label", "label": "Etiqueta del dato de medidas"}
+      ]
+    },
+    {
+      "type": "page_family",
+      "name": "Solución (página)",
+      "settings": [
+        {"type": "url", "id": "link", "label": "Página de la solución"},
+        {"type": "image_picker", "id": "image", "label": "Imagen"},
+        {"type": "text", "id": "kicker", "label": "Antetítulo"},
+        {"type": "text", "id": "title", "label": "Nombre visible"},
+        {"type": "textarea", "id": "description", "label": "Descripción"},
+        {"type": "text", "id": "system", "label": "Sistema / material"},
+        {"type": "url", "id": "system_url", "label": "Página del sistema"},
+        {"type": "text", "id": "use_focus", "label": "Enfoque de uso"},
+        {"type": "text", "id": "models_label", "label": "Dato «Modelos»", "default": "Por proyecto"},
+        {"type": "text", "id": "fact_label", "label": "Etiqueta del dato de medidas"},
+        {"type": "text", "id": "surface_override", "label": "Dato de medidas"},
+        {"type": "text", "id": "price_label", "label": "Dato «Desde»", "default": "Presupuesto"},
+        {"type": "text", "id": "cta_label", "label": "Texto del enlace", "default": "Ver solución"}
       ]
     },
     {
@@ -517,8 +583,10 @@
         {"type": "text", "id": "title", "label": "Título"},
         {"type": "textarea", "id": "text", "label": "Texto"},
         {"type": "collection", "id": "family_1", "label": "Familia recomendada 1"},
+        {"type": "url", "id": "link_1", "label": "o página recomendada 1"},
         {"type": "text", "id": "label_1", "label": "Texto enlace 1"},
         {"type": "collection", "id": "family_2", "label": "Familia recomendada 2"},
+        {"type": "url", "id": "link_2", "label": "o página recomendada 2"},
         {"type": "text", "id": "label_2", "label": "Texto enlace 2"}
       ]
     },
@@ -549,7 +617,7 @@
       ]
     }
   ],
-  "max_blocks": 24,
+  "max_blocks": 30,
   "presets": [{"name": "IE · Hub de familias"}]
 }
 {% endschema %}

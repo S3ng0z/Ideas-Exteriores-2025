@@ -149,3 +149,5 @@
 .ie-th__alternative-action{margin-top:auto;font-size:.9rem;font-weight:650;color:var(--forest);text-decoration:underline;text-underline-offset:4px}
 @media(max-width:749px){.ie-th__alternatives{grid-template-columns:1fr;gap:14px}.ie-th__alternative{padding:24px}}
 @media(prefers-reduced-motion:reduce){.ie-th__alternative{transition:none}}
+/* Rejilla a 3 columnas para 3, 5 o 6 familias */
+@media(min-width:1181px){.ie-th__grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}}

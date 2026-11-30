@@ -1,0 +1,320 @@
+/* Hub de /pages/garden-structures-in-wood (Estructuras de jardín). Sección ie-timber-homes-hub, compartida con Viviendas y Casetas. */
+{
+  "sections": {
+    "main": {
+      "type": "ie-timber-homes-hub",
+      "blocks": {
+        "family_01": {
+          "type": "page_family",
+          "settings": {
+            "link": "/pages/bespoke-wooden-pergolas",
+            "image": "shopify://shop_images/pergola_003.png",
+            "kicker": "01 · Sombra",
+            "title": "Pérgolas · Madera a medida",
+            "description": "Pérgolas adosadas o exentas para jardín, terraza o ático. Medidas, cubierta, anclajes y acabados se definen en cada proyecto.",
+            "system": "Madera estructural",
+            "use_focus": "Sombra o protección de lluvia",
+            "models_label": "Por proyecto",
+            "fact_label": "Medidas",
+            "surface_override": "Según espacio",
+            "price_label": "Presupuesto",
+            "cta_label": "Ver pérgolas"
+          }
+        },
+        "family_02": {
+          "type": "page_family",
+          "settings": {
+            "link": "/pages/bespoke-wooden-porches",
+            "image": "shopify://shop_images/porche_001.png",
+            "kicker": "02 · Vivienda",
+            "title": "Porches · Madera a medida",
+            "description": "Porches adosados a fachada o exentos, con cubierta de panel sándwich, policarbonato, vidrio o teja según el uso y la estética de la vivienda.",
+            "system": "Madera estructural",
+            "use_focus": "Prolongar la vivienda hacia el exterior",
+            "models_label": "Por proyecto",
+            "fact_label": "Medidas",
+            "surface_override": "Según espacio",
+            "price_label": "Presupuesto",
+            "cta_label": "Ver porches"
+          }
+        },
+        "family_03": {
+          "type": "family",
+          "settings": {
+            "family": "wooden-gazebos",
+            "kicker": "03 · Reunión",
+            "title": "Cenadores · Madera",
+            "description": "Cenadores y gazebos de catálogo en cuatro líneas de diseño para comer, reunirse o crear una zona de sombra en el jardín.",
+            "system": "Madera",
+            "use_focus": "Comedor o estancia en el jardín",
+            "fact_label": "Medidas",
+            "surface_override": "2 × 1,15 – 6 × 3 m"
+          }
+        },
+        "family_04": {
+          "type": "family",
+          "settings": {
+            "family": "natural-wood-decking",
+            "kicker": "04 · Suelo",
+            "title": "Tarimas · Madera natural",
+            "description": "Tarimas de exterior en maderas tropicales, pino o abeto tratados y bambú, con distintos perfiles y espesores.",
+            "system": "Madera natural",
+            "use_focus": "Terrazas y jardines",
+            "fact_label": "Material",
+            "surface_override": "Tropicales, pino, abeto y bambú",
+            "price_suffix": "/m²"
+          }
+        },
+        "family_05": {
+          "type": "family",
+          "settings": {
+            "family": "wpc-decking",
+            "kicker": "05 · Suelo",
+            "title": "Tarimas · Composite WPC ProTech",
+            "description": "Tarima de composite madera-polímero en perfiles alveolares, macizos y coextruidos, con acabados lisos y bicolor reversibles.",
+            "system": "Composite WPC",
+            "use_focus": "Terrazas y piscinas con poco mantenimiento",
+            "fact_label": "Material",
+            "surface_override": "Alveolar, macizo y coextruido",
+            "price_suffix": "/m²"
+          }
+        },
+        "use_01": {
+          "type": "use",
+          "settings": {
+            "index": "01 · Sombra",
+            "title": "Sombra y refugio junto a la casa",
+            "text": "Una pérgola da sombra; un porche prolonga la vivienda con una cubierta estanca. Si quieres protegerte de la lluvia, la cubierta debe diseñarse como tal.",
+            "link_1": "/pages/bespoke-wooden-pergolas",
+            "label_1": "Pérgolas · Madera a medida",
+            "link_2": "/pages/bespoke-wooden-porches",
+            "label_2": "Porches · Madera a medida"
+          }
+        },
+        "use_02": {
+          "type": "use",
+          "settings": {
+            "index": "02 · Reunión",
+            "title": "Comer o reunirse en el jardín",
+            "text": "Un cenador exento crea una estancia independiente sin apoyarse en la fachada. Revisa medidas, base de apoyo y anclajes.",
+            "family_1": "wooden-gazebos",
+            "label_1": "Cenadores · Madera",
+            "link_2": "/pages/bespoke-wooden-pergolas",
+            "label_2": "Pérgolas · Madera a medida"
+          }
+        },
+        "use_03": {
+          "type": "use",
+          "settings": {
+            "index": "03 · Suelo",
+            "title": "Un suelo exterior duradero",
+            "text": "La madera natural aporta tacto y calidez y necesita mantenimiento periódico; el composite WPC lo reduce. Ambos requieren una subestructura ventilada.",
+            "family_1": "natural-wood-decking",
+            "label_1": "Tarimas · Madera natural",
+            "family_2": "wpc-decking",
+            "label_2": "Tarimas · Composite WPC ProTech"
+          }
+        },
+        "alternative_01": {
+          "type": "alternative",
+          "settings": {
+            "index": "01 · Espacio cerrado",
+            "title": "Casetas de madera",
+            "text": "Para guardar, trabajar o disponer de una estancia cerrada en el jardín.",
+            "link": "/pages/wooden-sheds-and-outbuildings",
+            "label": "Ver casetas"
+          }
+        },
+        "alternative_02": {
+          "type": "alternative",
+          "settings": {
+            "index": "02 · Piscina",
+            "title": "Poolhouse Oasis+ · Madera y aluminio",
+            "text": "Espacio acristalado de madera y aluminio con cubierta de panel sándwich para la zona de piscina.",
+            "link": "/products/oasis-poolhouse-wood-aluminum",
+            "label": "Ver el modelo"
+          }
+        },
+        "alternative_03": {
+          "type": "alternative",
+          "settings": {
+            "index": "03 · Diseño",
+            "title": "Diseño 3D y asesoría técnica",
+            "text": "Visualiza la estructura en tu espacio y resuelve las decisiones técnicas antes de presupuestar.",
+            "link": "/pages/wood-3d-design-consulting",
+            "label": "Ver el servicio"
+          }
+        },
+        "criterion_01": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso y exposición",
+            "text": "Sombra, lluvia, viento o uso intensivo. La exposición condiciona estructura, cubierta, acabado y mantenimiento."
+          }
+        },
+        "criterion_02": {
+          "type": "criterion",
+          "settings": {
+            "title": "Medidas y apoyos",
+            "text": "Largo, ancho y altura libre, si la estructura va adosada o exenta y sobre qué soporte se ancla."
+          }
+        },
+        "criterion_03": {
+          "type": "criterion",
+          "settings": {
+            "title": "Alcance del precio",
+            "text": "Kit, suministro con montaje o proyecto completo no son precios equivalentes. Compara siempre las mismas partidas."
+          }
+        },
+        "criterion_04": {
+          "type": "criterion",
+          "settings": {
+            "title": "Mantenimiento",
+            "text": "La madera exterior necesita revisiones y renovar su protección según orientación y clima; el composite requiere menos atención."
+          }
+        },
+        "resource_01": {
+          "type": "resource",
+          "settings": {
+            "index": "01 · Base",
+            "title": "Bases y soleras",
+            "text": "El apoyo adecuado según terreno, estructura y anclajes.",
+            "link": "/pages/timber-bases-and-foundations"
+          }
+        },
+        "resource_02": {
+          "type": "resource",
+          "settings": {
+            "index": "02 · Montaje",
+            "title": "Montaje profesional",
+            "text": "Montaje con un alcance y una secuencia de ejecución definidos.",
+            "link": "/pages/timber-structure-installation"
+          }
+        },
+        "resource_03": {
+          "type": "resource",
+          "settings": {
+            "index": "03 · Protección",
+            "title": "Tratamiento y protección",
+            "text": "Criterios para proteger la madera según uso, exposición y acabado.",
+            "link": "/pages/wood-treatment-protection"
+          }
+        },
+        "resource_04": {
+          "type": "resource",
+          "settings": {
+            "index": "04 · Cuidado",
+            "title": "Mantenimiento y reparación",
+            "text": "Revisiones y renovación de la protección para alargar la vida de la madera.",
+            "link": "/pages/wood-maintenance-repair"
+          }
+        },
+        "faq_01": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia para una pérgola, un porche o un cenador?",
+            "answer": "Depende del municipio, de las dimensiones, de si la estructura va adosada o exenta y, en su caso, de las normas de la comunidad. Consulta la ordenanza antes de instalar."
+          }
+        },
+        "faq_02": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Una pérgola protege de la lluvia?",
+            "answer": "Solo si su cubierta está diseñada para ello, con pendiente, solapes y evacuación del agua. Una pérgola de lamas o de sombreo no es estanca."
+          }
+        },
+        "faq_03": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre una pérgola y un porche?",
+            "answer": "La pérgola es una estructura ligera, normalmente abierta o de sombra. El porche se integra con la vivienda y lleva una cubierta pensada para proteger de la lluvia."
+          }
+        },
+        "faq_04": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El precio incluye montaje y anclajes?",
+            "answer": "No debe darse por hecho. Cada ficha o propuesta especifica si incluye transporte, base, anclajes, montaje y acabados."
+          }
+        },
+        "faq_05": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Tarima de madera natural o composite WPC?",
+            "answer": "La madera natural ofrece el tacto y el aspecto de la madera real, con mantenimiento periódico. El composite WPC reduce ese mantenimiento. En ambos casos, subestructura, ventilación y drenaje determinan el resultado."
+          }
+        }
+      },
+      "block_order": [
+        "family_01",
+        "family_02",
+        "family_03",
+        "family_04",
+        "family_05",
+        "use_01",
+        "use_02",
+        "use_03",
+        "alternative_01",
+        "alternative_02",
+        "alternative_03",
+        "criterion_01",
+        "criterion_02",
+        "criterion_03",
+        "criterion_04",
+        "resource_01",
+        "resource_02",
+        "resource_03",
+        "resource_04",
+        "faq_01",
+        "faq_02",
+        "faq_03",
+        "faq_04",
+        "faq_05"
+      ],
+      "settings": {
+        "eyebrow": "Exterior · Estructuras y suelos de jardín",
+        "heading": "Estructuras de jardín en madera: sombra, refugio y suelo exterior",
+        "lead": "<p>Pérgolas y porches por proyecto, cenadores de catálogo y tarimas de madera natural o composite WPC. Elige por uso y espacio, compara opciones con datos homogéneos y revisa el alcance antes de pedir presupuesto.</p>",
+        "primary_label": "Ver soluciones",
+        "secondary_label": "Elegir según el uso",
+        "steps_title": "Una elección ordenada",
+        "step_1": "Define el uso y el espacio",
+        "step_2": "Compara soluciones y modelos",
+        "step_3": "Confirma base, anclajes y montaje",
+        "uses_eyebrow": "Empieza por el uso",
+        "uses_heading": "¿Qué quieres resolver en tu exterior?",
+        "uses_intro": "El material y el sistema son decisiones posteriores. Empieza por el uso del espacio y te indicamos qué soluciones revisar.",
+        "uses_note": "Pérgolas, porches y cenadores pueden requerir licencia o comunicación previa según el municipio, la ubicación y las dimensiones.",
+        "families_eyebrow": "Soluciones de exterior",
+        "families_heading": "Cinco soluciones, un mismo criterio de elección",
+        "families_intro": "Pérgolas y porches se definen por proyecto; cenadores y tarimas tienen catálogo. El número de modelos y el precio de partida se actualizan desde el catálogo.",
+        "price_note": "«Desde» es el precio del modelo más económico de cada familia. En las tarimas se expresa por m² de material y no incluye necesariamente subestructura, accesorios ni instalación. Pérgolas y porches se presupuestan por proyecto.",
+        "show_compare": true,
+        "compare_eyebrow": "Comparativa rápida",
+        "compare_heading": "Las soluciones, lado a lado",
+        "compare_intro": "El material explica cómo está hecho; el uso, las medidas y el alcance determinan qué solución encaja contigo.",
+        "system_heading": "Material",
+        "fact_heading": "Medidas / tipo",
+        "alternatives_eyebrow": "Otras opciones",
+        "alternatives_heading": "¿Buscas otra solución para tu exterior?",
+        "alternatives_intro": "Algunas necesidades se resuelven mejor con un espacio cerrado o con un estudio previo del proyecto.",
+        "guide_eyebrow": "Antes de elegir",
+        "guide_heading": "Lo que conviene revisar primero",
+        "guide_intro": "Antes de comparar precios, asegúrate de que comparas soluciones con el mismo uso, las mismas medidas y el mismo alcance.",
+        "resources_eyebrow": "De la elección al montaje",
+        "resources_heading": "Información útil para decidir",
+        "resources_intro": "Elegir la solución es el primer paso. Estos servicios completan el recorrido hasta la estructura instalada.",
+        "faq_eyebrow": "Antes de comprar o presupuestar",
+        "faq_heading": "Resolvemos las dudas habituales",
+        "cta_eyebrow": "Siguiente paso",
+        "cta_heading": "Elige la solución. Después, el modelo.",
+        "cta_text": "Si tienes dudas sobre uso, medidas o anclajes, cuéntanos qué espacio tienes y qué necesitas. Te orientaremos antes de preparar una propuesta.",
+        "cta_label": "Consultar mi proyecto",
+        "contact_link": "/pages/contact-ideas-exteriores"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

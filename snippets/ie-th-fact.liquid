@@ -1,0 +1,36 @@
+{%- comment -%}
+  Dato homogéneo de una tarjeta del hub de familias (ie-timber-homes-hub).
+  Parámetros: b (bloque), kind ('models' | 'surface' | 'price'), count, price, amin, amax.
+{%- endcomment -%}
+{%- liquid
+  case kind
+    when 'models'
+      if b.settings.models_label != blank
+        echo b.settings.models_label | escape
+      else
+        echo count
+      endif
+    when 'surface'
+      if b.settings.surface_override != blank
+        echo b.settings.surface_override | escape
+      elsif amax > 0
+        render 'ie-th-area', value: amin
+        if amax != amin
+          echo '–'
+          render 'ie-th-area', value: amax
+        endif
+        echo ' m²'
+      else
+        echo '—'
+      endif
+    when 'price'
+      if b.settings.price_label != blank
+        echo b.settings.price_label | escape
+      elsif price > 0
+        echo price | money_without_trailing_zeros | remove: '€' | strip | append: ' €'
+        echo b.settings.price_suffix | escape
+      else
+        echo 'Consultar'
+      endif
+  endcase
+-%}
