@@ -6,4 +6,4 @@ Shopify theme: Ideas-Exteriores-2025/main
 
 This metadata file requests a new GitHub push event without modifying storefront theme files.
 
-Sync request: 2026-11-23 · Sistema Europeo (template + showcase/specs/faq)
+Sync request: 2026-11-30 · Casetas de madera (hub de familias compartido)
