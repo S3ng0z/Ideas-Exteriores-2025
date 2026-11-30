@@ -1,48 +1,290 @@
-/* Landing exclusiva de la página Casetas de madera. Fuentes: colecciones y producto Shopify. */
+/* Hub de /pages/wooden-sheds-and-outbuildings (Casetas de madera). Sección compartida con Viviendas en madera. */
 {
   "sections": {
     "main": {
-      "type": "ie-sheds-hub",
+      "type": "ie-timber-homes-hub",
       "blocks": {
         "family_01": {
           "type": "family",
           "settings": {
-            "family": "casetas-de-entramado-ligero",
-            "kicker": "01 · Entramado ligero",
-            "title": "Casetas de entramado ligero",
-            "description": "Compara soluciones de madera de esta familia por modelo, distribución y alcance de suministro."
+            "family": "european-timber-mini-houses-and-cabins",
+            "kicker": "01 · Estancia de jardín",
+            "title": "Minicasas y cabañas · Sistema Europeo",
+            "description": "Cabañas y minicasas en kit con muros de perfiles de madera maciza, para ocio, estudio o uso estacional. Revisa en cada ficha el espesor de pared y el aislamiento.",
+            "system": "Sistema Europeo",
+            "system_url": "/pages/european-timber-construction-system",
+            "use_focus": "Ocio, estudio o uso estacional"
           }
         },
         "family_02": {
           "type": "family",
           "settings": {
             "family": "sip-smartfit-sheds",
-            "kicker": "02 · SIP SmartFit",
-            "title": "Casetas SIP SmartFit",
-            "description": "Explora modelos de casetas SIP SmartFit y revisa las dimensiones, el contenido del kit y sus opciones."
+            "kicker": "02 · Caseta modular",
+            "title": "Casetas · Sistema SIP SmartFit",
+            "description": "Casetas modulares con paneles SIP sobre una huella de 4,5 × 3,5 m. Seis distribuciones para comparar fachada, huecos y contenido del kit.",
+            "system": "Sistema SIP",
+            "system_url": "/pages/sip-panels-system",
+            "use_focus": "Espacio auxiliar de jardín",
+            "surface_override": "4,5 × 3,5 m"
           }
         },
         "family_03": {
           "type": "family",
           "settings": {
             "family": "sip-compactkit-sheds",
-            "kicker": "03 · SIP CompactKit",
-            "title": "Casetas SIP CompactKit",
-            "description": "Encuentra modelos compactos para jardín y comprueba el kit, la preparación de la base y el montaje."
+            "kicker": "03 · Caseta compacta",
+            "title": "Casetas · Sistema SIP CompactKit",
+            "description": "Kits SIP para casetas pequeñas de 3,5 × 3 m y 4 × 3 m, pensados para almacenaje o un espacio auxiliar compacto.",
+            "system": "Sistema SIP",
+            "system_url": "/pages/sip-panels-system",
+            "use_focus": "Almacenaje o espacio compacto",
+            "surface_override": "3,5 × 3 – 4 × 3 m"
+          }
+        },
+        "family_04": {
+          "type": "product_family",
+          "settings": {
+            "product": "oasis-poolhouse-wood-aluminum",
+            "kicker": "04 · Zona de piscina",
+            "title": "Poolhouse Oasis+ · Madera y aluminio",
+            "description": "Estructura de madera y aluminio con acristalamiento y cubierta de panel sándwich, para jardín, terraza amplia o zona de piscina. Medidas y opciones según configuración.",
+            "system": "Madera y aluminio",
+            "use_focus": "Jardín, terraza o piscina",
+            "surface_override": "Según configuración"
+          }
+        },
+        "use_01": {
+          "type": "use",
+          "settings": {
+            "index": "01 · Ocio y estancia",
+            "title": "Estancia o cabaña de jardín",
+            "text": "Para descansar, recibir visitas o usar el espacio por temporadas. Comprueba aislamiento, carpinterías y base antes de comparar precios.",
+            "family_1": "european-timber-mini-houses-and-cabins",
+            "label_1": "Minicasas y cabañas · Sistema Europeo",
+            "family_2": "sip-smartfit-sheds",
+            "label_2": "Casetas · Sistema SIP SmartFit"
+          }
+        },
+        "use_02": {
+          "type": "use",
+          "settings": {
+            "index": "02 · Trabajo y taller",
+            "title": "Taller o estudio en el jardín",
+            "text": "Si vas a trabajar con frecuencia, revisa luz natural, aislamiento e instalaciones. Para un despacho de uso diario, valora también los estudios SIP.",
+            "family_1": "sip-smartfit-sheds",
+            "label_1": "Casetas · Sistema SIP SmartFit",
+            "family_2": "european-timber-mini-houses-and-cabins",
+            "label_2": "Minicasas y cabañas · Sistema Europeo"
+          }
+        },
+        "use_03": {
+          "type": "use",
+          "settings": {
+            "index": "03 · Almacenaje",
+            "title": "Guardar herramientas, bicis o mobiliario",
+            "text": "Una caseta compacta suele ser suficiente. Revisa el ancho de puerta, la altura libre y el acceso para colocarla en la parcela.",
+            "family_1": "sip-compactkit-sheds",
+            "label_1": "Casetas · Sistema SIP CompactKit",
+            "family_2": "sip-smartfit-sheds",
+            "label_2": "Casetas · Sistema SIP SmartFit"
+          }
+        },
+        "alternative_01": {
+          "type": "alternative",
+          "settings": {
+            "index": "01 · A medida",
+            "title": "Casetas a medida",
+            "text": "Cuando ningún modelo encaja por medidas, uso o ubicación, estudiamos la viabilidad de una caseta específica: diseño, fabricación y montaje.",
+            "link": "/pages/bespoke-wooden-sheds",
+            "label": "Ver casetas a medida"
+          }
+        },
+        "alternative_02": {
+          "type": "alternative",
+          "settings": {
+            "index": "02 · Trabajo diario",
+            "title": "Estudios y oficinas · Sistema SIP",
+            "text": "Módulos de 6 × 4 m pensados para teletrabajo, estudio o despacho en el jardín.",
+            "link": "/collections/sip-offices-and-studios",
+            "label": "Ver estudios y oficinas"
+          }
+        },
+        "alternative_03": {
+          "type": "alternative",
+          "settings": {
+            "index": "03 · Vivienda",
+            "title": "Viviendas de madera",
+            "text": "Si buscas una casa para vivir o una segunda residencia, consulta las familias de vivienda.",
+            "link": "/pages/timber-homes-and-modules",
+            "label": "Ver viviendas de madera"
+          }
+        },
+        "criterion_01": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso previsto",
+            "text": "Almacenaje, taller, ocio o trabajo. El uso condiciona distribución, ventilación, aislamiento e instalaciones."
+          }
+        },
+        "criterion_02": {
+          "type": "criterion",
+          "settings": {
+            "title": "Medidas y accesos",
+            "text": "Revisa anchura, fondo y altura, el paso hasta el jardín y las distancias a linderos que exija tu municipio."
+          }
+        },
+        "criterion_03": {
+          "type": "criterion",
+          "settings": {
+            "title": "Alcance del kit",
+            "text": "Comprueba qué incluye cada ficha: paneles o perfiles, cubierta, carpinterías, suelo y acabados."
+          }
+        },
+        "criterion_04": {
+          "type": "criterion",
+          "settings": {
+            "title": "Base y montaje",
+            "text": "La solera o base de apoyo, el drenaje y el montaje se definen aparte y condicionan el coste final."
+          }
+        },
+        "resource_01": {
+          "type": "resource",
+          "settings": {
+            "index": "01 · Base",
+            "title": "Bases y soleras",
+            "text": "El apoyo adecuado según terreno, modelo y sistema constructivo.",
+            "link": "/pages/timber-bases-and-foundations"
+          }
+        },
+        "resource_02": {
+          "type": "resource",
+          "settings": {
+            "index": "02 · Montaje",
+            "title": "Montaje profesional",
+            "text": "Montaje de la caseta con un alcance y una secuencia de ejecución definidos.",
+            "link": "/pages/timber-structure-installation"
+          }
+        },
+        "resource_03": {
+          "type": "resource",
+          "settings": {
+            "index": "03 · Protección",
+            "title": "Tratamiento y protección",
+            "text": "Criterios para proteger la madera según uso, exposición y acabado.",
+            "link": "/pages/wood-treatment-protection"
+          }
+        },
+        "resource_04": {
+          "type": "resource",
+          "settings": {
+            "index": "04 · Entrega",
+            "title": "Transporte y entrega",
+            "text": "Accesos, descarga y planificación logística hasta la parcela.",
+            "link": "/pages/wooden-houses-and-sheds-delivery"
+          }
+        },
+        "faq_01": {
+          "type": "faq",
+          "settings": {
+            "question": "¿La caseta incluye base y montaje?",
+            "answer": "No debe darse por hecho. Cada ficha o propuesta especifica si incluye base, transporte, descarga, montaje, anclajes y acabados. Comprueba las exclusiones antes de comparar precios."
+          }
+        },
+        "faq_02": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Se puede instalar en cualquier jardín?",
+            "answer": "Depende de la base de apoyo, los accesos, la exposición, el drenaje, las dimensiones y las normas municipales. La instalación y el trámite exigible deben verificarse para cada ubicación."
+          }
+        },
+        "faq_03": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia para instalar una caseta?",
+            "answer": "Depende del municipio, de las dimensiones, de la posición en la parcela y del uso. Consulta la ordenanza municipal antes de comprar."
+          }
+        },
+        "faq_04": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre SmartFit y CompactKit?",
+            "answer": "Las dos gamas utilizan Sistema SIP. SmartFit trabaja sobre una huella de 4,5 × 3,5 m con seis distribuciones; CompactKit agrupa kits más pequeños, de 3,5 × 3 m y 4 × 3 m."
+          }
+        },
+        "faq_05": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Una caseta puede utilizarse como vivienda?",
+            "answer": "No automáticamente. El uso residencial o de ocupación habitual depende de la normativa urbanística, del proyecto y de las prestaciones justificadas. Una caseta de jardín no equivale por defecto a una vivienda."
           }
         }
       },
       "block_order": [
         "family_01",
         "family_02",
-        "family_03"
+        "family_03",
+        "family_04",
+        "use_01",
+        "use_02",
+        "use_03",
+        "alternative_01",
+        "alternative_02",
+        "alternative_03",
+        "criterion_01",
+        "criterion_02",
+        "criterion_03",
+        "criterion_04",
+        "resource_01",
+        "resource_02",
+        "resource_03",
+        "resource_04",
+        "faq_01",
+        "faq_02",
+        "faq_03",
+        "faq_04",
+        "faq_05"
       ],
       "settings": {
-        "eyebrow": "Habitables · Casetas y espacios auxiliares",
-        "heading": "Casetas de madera para cada necesidad",
-        "intro": "Descubre casetas de madera para jardín, almacenaje y espacios auxiliares. Compara nuestras familias de modelos y comprueba medidas, configuración, base y montaje antes de elegir.",
-        "offices_collection": "sip-offices-and-studios",
-        "poolhouse_product": "oasis-poolhouse-wood-aluminum",
+        "eyebrow": "Habitables · Casetas, minicasas y espacios de jardín",
+        "heading": "Casetas de madera para guardar, trabajar o disfrutar del jardín",
+        "lead": "<p>Minicasas y cabañas en Sistema Europeo, casetas en Sistema SIP en dos gamas y el Poolhouse Oasis+ para la zona de piscina. Elige por uso y medidas, compara modelos con datos homogéneos y revisa el alcance antes de pedir presupuesto.</p>",
+        "primary_label": "Ver familias de modelos",
+        "secondary_label": "Elegir según el uso",
+        "steps_title": "Una elección más sencilla",
+        "step_1": "Define el uso y el espacio disponible",
+        "step_2": "Compara familias y modelos",
+        "step_3": "Confirma kit, base e instalación",
+        "uses_eyebrow": "Empieza por el uso",
+        "uses_heading": "¿Para qué la necesitas?",
+        "uses_intro": "El sistema constructivo es una decisión posterior. Empieza por el uso del espacio y te indicamos qué familias revisar.",
+        "uses_note": "Una caseta de jardín no equivale por defecto a una vivienda ni a un espacio de ocupación permanente: ese uso depende de la normativa urbanística, del proyecto y de las prestaciones justificadas.",
+        "families_eyebrow": "Familias de modelos",
+        "families_heading": "Cuatro opciones, un mismo criterio de elección",
+        "families_intro": "Cada familia agrupa modelos comparables. El número de modelos, las medidas y el precio de partida se actualizan directamente desde el catálogo.",
+        "price_note": "«Desde» es el precio del modelo más económico de cada familia en su configuración de referencia y no incluye necesariamente base, transporte, montaje ni licencias. En el Poolhouse Oasis+ es una referencia de la configuración básica. Cada ficha detalla su alcance.",
+        "show_compare": true,
+        "compare_eyebrow": "Comparativa rápida",
+        "compare_heading": "Las familias, lado a lado",
+        "compare_intro": "El sistema constructivo explica cómo se construye; el uso, las medidas y el alcance determinan qué modelo encaja contigo.",
+        "compare_note": "¿Dudas entre Sistema Europeo y Sistema SIP?",
+        "systems_link": "/pages/compare-and-choose-timber-systems",
+        "systems_link_label": "Comparar sistemas constructivos",
+        "alternatives_eyebrow": "Otras opciones",
+        "alternatives_heading": "¿Buscas algo diferente a una caseta de catálogo?",
+        "alternatives_intro": "Algunas necesidades se resuelven mejor con otra familia o con un estudio específico de viabilidad.",
+        "guide_eyebrow": "Antes de elegir modelo",
+        "guide_heading": "Lo que conviene revisar primero",
+        "guide_intro": "Antes de comparar precios, asegúrate de que comparas casetas con el mismo uso, las mismas medidas y el mismo alcance.",
+        "resources_eyebrow": "Del modelo a la instalación",
+        "resources_heading": "Información útil para decidir",
+        "resources_intro": "Elegir el modelo es el primer paso. Estos servicios completan el recorrido hasta la caseta instalada.",
+        "faq_eyebrow": "Antes de comprar o presupuestar",
+        "faq_heading": "Resolvemos las dudas habituales",
+        "cta_eyebrow": "Siguiente paso",
+        "cta_heading": "Elige una familia. Después, el modelo.",
+        "cta_text": "Si tienes dudas sobre uso, medidas, parcela o alcance, indícanos qué necesitas y dónde. Te orientaremos antes de preparar una propuesta.",
+        "cta_label": "Consultar mi proyecto",
         "contact_link": "/pages/contact-ideas-exteriores"
       }
     }
