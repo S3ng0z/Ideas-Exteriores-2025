@@ -269,3 +269,12 @@ Un push simultáneo con otra sesión dejó sin sincronizar `sections/ie-european
 
 - Producto `VAN XL` (`/products/van-xl`, `gid://shopify/Product/16284144304472`): `sistema-europeo`, `ACTIVE`, publicado; 4 imágenes; plano y distribución enlazados; ficha IE-SE-01 (`GenericFile/75611808727384`). Datos en `docs/product-migrations/2026-11-30-van-xl-sistema-europeo.json`. Sin cambios de plantilla.
 - 6,75 × 5,76 m con porche; recintos 32,83 m² (sin columna Nº: el plano no numera, aunque la ficha sí); porche 5,17 m² por cotas (430,8 × 120 cm). Cotas parciales que no suman las totales y cota de 405,2 cm en revisión: indicado en `eu_plan_note`. Pared 34 mm (uso estacional), opción 44 mm; Silver line.
+
+## VOLTA · aplicado el 2026-11-30
+
+- Producto `VOLTA` (`/products/volta`, `gid://shopify/Product/16284144632152`): `sistema-europeo`, `ACTIVE`, publicado en Tienda online; 4 imágenes con alt; plano y planta amueblada enlazados; ficha IE-SE-01 (`GenericFile/75611815510360`). Datos en `docs/product-migrations/2026-11-30-volta-sistema-europeo.json`; fuentes en `docs/catalogo/sistema-europeo/volta/`.
+- **Primer modelo en ángulo.** Sin cambios de theme: `eu_dimensions_label` «Longitud de las alas» con «7,19 · 6,03 m» (no hay rectángulo envolvente acotado). Plano con cotas exteriores en centímetros y en su orientación original; no acota la anchura del ala de salón ni la terraza (`eu_plan_caption`).
+- **Terraza sin superficie publicada** (en verificación): cabecera «Terraza: Tarima», como la ficha; sin fila `exterior` en `eu_rooms`; indicado en `eu_plan_note`. Regla para casos así: no calcular ni estimar la superficie.
+- Recintos 1–4 con un decimal (rotulados): 48,3 m². Pared 44 mm (opción 68 mm), sin calificar el uso como estacional; cubierta a varias aguas con tégola; carpinterías gama Superior con medidas de la ficha.
+- IE-SE-02 / IE-SE-03 sin cambios (mismo MD5). Precio 0,00 € → «Presupuesto según configuración».
+- QA en la tienda real (WebFetch): cifras y rótulos de cabecera, encabezado y pie de planta propios, tabla 1–4 sin fila exterior, ficha enlazada.
