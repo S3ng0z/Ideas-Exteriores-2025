@@ -1,0 +1,196 @@
+{
+  "product": {
+    "match_title": "TEIDE",
+    "handle": "teide",
+    "template_suffix": "sistema-europeo",
+    "status": "ACTIVE"
+  },
+  "media_alt_by_position": [
+    "TEIDE, casa de madera de una planta con cubierta a dos aguas y puerta de entrada en el hastial. Render ilustrativo; camino, mobiliario exterior y vegetación no incluidos",
+    "TEIDE, vista en perspectiva del hastial de entrada y la fachada lateral con ventanas. Render ilustrativo",
+    "TEIDE, distribución amueblada en vista cenital, con la misma orientación que el plano. Representación ilustrativa",
+    "TEIDE, plano de planta acotado con recintos numerados y superficies"
+  ],
+  "metafields": {
+    "eu_subtitle": {
+      "type": "single_line_text_field",
+      "value": "Una casa de una planta con dos dormitorios, baño y una amplia zona de día abierta."
+    },
+    "eu_short_description": {
+      "type": "multi_line_text_field",
+      "value": "Se entra por el hastial principal a una zona de día en L con salón, comedor y cocina. Desde ella se llega a dos dormitorios y a un baño. Sin porche ni terraza: una casa rectangular y compacta."
+    },
+    "eu_dimensions": {
+      "type": "single_line_text_field",
+      "value": "8,00 × 6,25 m"
+    },
+    "eu_interior_area": {
+      "type": "single_line_text_field",
+      "value": "46,3 m²"
+    },
+    "eu_layout": {
+      "type": "single_line_text_field",
+      "value": "2 dormitorios · 1 baño"
+    },
+    "eu_wall_height": {
+      "type": "single_line_text_field",
+      "value": "2.430 mm"
+    },
+    "eu_wall": {
+      "type": "single_line_text_field",
+      "value": "34 mm de madera maciza; opción 44 mm"
+    },
+    "eu_roof": {
+      "type": "single_line_text_field",
+      "value": "A dos aguas"
+    },
+    "eu_insulation": {
+      "type": "single_line_text_field",
+      "value": "Opcional"
+    },
+    "eu_plan_heading": {
+      "type": "single_line_text_field",
+      "value": "Una zona de día en L que reparte a los dormitorios y al baño"
+    },
+    "eu_plan_intro": {
+      "type": "multi_line_text_field",
+      "value": "TEIDE dedica la mitad de su superficie a una zona de día en L de 23,41 m², con salón, comedor y cocina, a la que se entra directamente desde el hastial. Desde ella se accede a los dos dormitorios, de 10,19 y 9,17 m², y al baño."
+    },
+    "eu_plan_caption": {
+      "type": "single_line_text_field",
+      "value": "Plano de planta. Cotas en milímetros, sin escala gráfica."
+    },
+    "eu_plan_note": {
+      "type": "multi_line_text_field",
+      "value": "Superficies según el plano, a ejes de muro: no equivalen a la superficie útil ni a la construida. Los usos son los de la planta amueblada. El modelo no incluye porche ni terraza. El mobiliario y el equipamiento de cocina y baño no forman parte del modelo."
+    },
+    "eu_use_note": {
+      "type": "multi_line_text_field",
+      "value": "La configuración de referencia, con pared de 34 mm sin aislamiento, está indicada para un uso estacional. Para un uso prolongado conviene la pared de 44 mm con aislamiento en paredes, cubierta y suelo. Disponer de dormitorios y baño no implica aptitud como vivienda: el uso autorizado depende del planeamiento, la parcela y el proyecto técnico."
+    },
+    "eu_rooms": {
+      "type": "json",
+      "value": {
+        "rooms": [
+          {
+            "n": "1",
+            "name": "Salón, comedor y cocina",
+            "area": "23,41"
+          },
+          {
+            "n": "2",
+            "name": "Baño",
+            "area": "3,55"
+          },
+          {
+            "n": "3",
+            "name": "Dormitorio",
+            "area": "10,19"
+          },
+          {
+            "n": "4",
+            "name": "Dormitorio",
+            "area": "9,17"
+          }
+        ],
+        "total": "46,32"
+      }
+    },
+    "eu_specs": {
+      "type": "json",
+      "value": [
+        {
+          "label": "Sistema constructivo",
+          "value": "TEIDE pertenece a la familia Sistema Europeo de Ideas Exteriores. Los muros se forman mediante perfiles horizontales de madera maciza mecanizados en taller y ensamblados durante el montaje.",
+          "detail": "Los perfiles, de abeto, se apilan mediante uniones machihembradas y se traban en las esquinas. La pared es a la vez cerramiento y elemento portante."
+        },
+        {
+          "label": "Tipología",
+          "value": "Casa rectangular de una planta, sin porche ni terraza, con la entrada en el hastial."
+        },
+        {
+          "label": "Dimensiones",
+          "value": "8,00 × 6,25 m de cotas totales. Altura de muro: 2.430 mm.",
+          "detail": "Entre ejes: 7.705 × 5.985 mm."
+        },
+        {
+          "label": "Superficies",
+          "value": "46,32 m² de recintos interiores.",
+          "detail": "Suma del plano, a ejes. Superficie útil y construida pendientes de verificación."
+        },
+        {
+          "label": "Pared exterior",
+          "value": "Madera maciza de 34 mm, vista por ambas caras y sin aislamiento. Disponible en 44 mm, necesaria para aislar las paredes."
+        },
+        {
+          "label": "Suelo",
+          "value": "Estructura de madera tratada con tarima interior de madera.",
+          "detail": "Vigas de arranque y viguetas impregnadas con protector; tarima machihembrada cepillada de 19 mm."
+        },
+        {
+          "label": "Cubierta",
+          "value": "A dos aguas, con la madera vista desde el interior. El material de acabado exterior está incluido; su colocación se presupuesta aparte.",
+          "detail": "Vigas de madera y tablero machihembrado de 17 mm. Acabado exterior de tégola asfáltica."
+        },
+        {
+          "label": "Carpinterías",
+          "value": "Puertas y ventanas de madera con acristalamiento con cámara: siete ventanas y cuatro puertas.",
+          "detail": "Gama Silver line. Ventanas: tres de 1.300 × 880 mm, tres de 1.000 × 880 mm y una de 600 × 600 mm. Puertas de 2.150 mm de altura: la de entrada, de 950 mm de ancho, y tres interiores de 850 mm."
+        },
+        {
+          "label": "Aislamiento",
+          "value": "No incluido en la configuración de referencia. Puede incorporarse en paredes (con pared de 44 mm), cubierta y suelo, por separado."
+        },
+        {
+          "label": "Acabado y protección",
+          "value": "La madera se entrega natural, sin acabado protector final.",
+          "detail": "Debe protegerse en los 14 días siguientes al montaje, incluidas ambas caras de puertas y ventanas."
+        }
+      ]
+    },
+    "eu_options": {
+      "type": "json",
+      "value": [
+        {
+          "element": "Pared exterior",
+          "reference": "34 mm",
+          "option": "44 mm"
+        },
+        {
+          "element": "Aislamiento",
+          "reference": "Sin aislamiento",
+          "option": "Paredes (con 44 mm), cubierta y suelo, por separado"
+        },
+        {
+          "element": "Acabado de cubierta",
+          "reference": "Tégola asfáltica",
+          "option": "Chapa de acero (dos perfiles)"
+        },
+        {
+          "element": "Ventanas",
+          "reference": "Silver line",
+          "option": "Superior · Premium"
+        },
+        {
+          "element": "Puertas",
+          "reference": "Silver line",
+          "option": "Superior · Premium"
+        },
+        {
+          "element": "Canalones y bajantes",
+          "reference": "No incluidos",
+          "option": "Acero o PVC"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Sin terraza ni porche (regla MILK): sin eu_terrace_* ni 'exterior' en eu_rooms; indicado en eu_plan_note y descripción.",
+    "8,00 × 6,25 m = cotas totales del plano (entre ejes 7.705 × 5.985 mm). Recintos 1–4, suma 46,32 m².",
+    "Renders con camino, mobiliario y vegetación ajenos al modelo: indicado en alt. Planta amueblada con la misma orientación que el plano."
+  ],
+  "files": {
+    "eu_datasheet": "IE-SE-01_Ficha_Tecnico_Comercial_TEIDE.pdf",
+    "shared": "IE-SE-02 e IE-SE-03 ya publicados (sin cambios)"
+  }
+}
