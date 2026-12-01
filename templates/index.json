@@ -55,7 +55,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p><strong>IDEAS EXTERIORES · CASAS, TARIMAS Y CONSTRUCCIÓN EN MADERA</strong></p><h1>Casas de madera prefabricadas, tarimas y soluciones para exterior</h1><p>Compara casas y casetas prefabricadas, pérgolas, porches, cenadores y tarima exterior de madera natural o WPC. Trabajamos con sistema europeo, entramado ligero y panel SIP, con modelos, acabados y alcance de suministro o montaje definidos antes del presupuesto.</p>",
+                "text": "<p><strong>IDEAS EXTERIORES · CONSTRUCCIÓN EN MADERA</strong></p><h1>Casas prefabricadas de madera, casetas y estructuras de jardín</h1><p>Viviendas en Sistema Europeo, Entramado Ligero y Sistema SIP, casetas y estudios de jardín, pérgolas, porches, cenadores y tarima exterior. Compara modelos, sistemas y alcance de montaje antes de pedir presupuesto.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -119,7 +119,7 @@
                 "button_ieExplore": {
                   "type": "button",
                   "settings": {
-                    "label": "Ver soluciones",
+                    "label": "Ver productos",
                     "link": "shopify://pages/timber-products",
                     "open_in_new_tab": false,
                     "style_class": "button",
@@ -196,87 +196,129 @@
           "type": "solution",
           "settings": {
             "number": "01",
-            "category": "Jardín y terraza",
-            "title": "Exterior",
-            "description": "Pérgolas, porches, cenadores y tarimas naturales o WPC para terrazas, jardines, piscinas y espacios exteriores.",
-            "image": "shopify://shop_images/00146.webp",
-            "collection": "wooden-gazebos",
-            "image_alt": "Cenador de madera para jardín",
+            "category": "Habitar",
+            "title": "Viviendas de madera",
+            "description": "Casas de madera · Sistema Europeo, Entramado Ligero y Sistema SIP, y estudios y oficinas · Sistema SIP MaxSpace.",
+            "image": "shopify://shop_images/BURGAS_1.png",
+            "collection": "european-timber-houses",
+            "image_alt": "Vivienda de madera prefabricada",
             "show_illustration": false,
-            "button_label": "Explorar exterior y tarimas",
-            "button_link": "/pages/timber-products"
+            "button_label": "Ver viviendas",
+            "button_link": "/pages/timber-homes"
           }
         },
         "solution_2": {
           "type": "solution",
           "settings": {
             "number": "02",
-            "category": "Vivienda y espacio adicional",
-            "title": "Habitables",
-            "description": "Casas, casetas, estudios y oficinas de jardín con soluciones y acabados definidos por modelo.",
-            "image": "shopify://shop_images/00225.webp",
-            "collection": "sip-panel-houses",
-            "image_alt": "Vivienda de madera con paneles SIP",
+            "category": "Ampliar",
+            "title": "Casetas de madera",
+            "description": "Minicasas y cabañas · Sistema Europeo, casetas · Sistema SIP SmartFit y CompactKit, y Poolhouse Oasis+.",
+            "image": "shopify://shop_images/00004.webp",
+            "collection": "sip-smartfit-sheds",
+            "image_alt": "Caseta de madera en jardín",
             "show_illustration": false,
-            "button_label": "Comparar casas y modelos",
-            "button_link": "/collections/sip-panel-houses"
+            "button_label": "Ver casetas",
+            "button_link": "/pages/wooden-sheds-and-outbuildings"
           }
         },
         "solution_3": {
           "type": "solution",
           "settings": {
             "number": "03",
-            "category": "Construcción en madera",
-            "title": "Estructuras",
-            "description": "Estructuras, cubiertas y soluciones técnicas para proyectos que requieren definir apoyos, cargas y montaje.",
-            "image": "shopify://shop_images/CANVA_00187.webp",
-            "collection": "",
-            "image_alt": "",
+            "category": "Exterior",
+            "title": "Estructuras de jardín",
+            "description": "Pérgolas y porches de madera, cenadores y tarimas de madera natural o composite WPC ProTech.",
+            "image": "shopify://shop_images/00026.webp",
+            "collection": "wooden-gazebos",
+            "image_alt": "Estructura de madera para jardín",
             "show_illustration": true,
-            "button_label": "Conocer nuestros servicios",
-            "button_link": "/pages/services"
+            "button_label": "Ver estructuras de jardín",
+            "button_link": "/pages/garden-structures-in-wood"
           }
         },
         "quick_1": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Casas · Sistema Europeo",
+            "link": "/collections/european-timber-houses"
+          }
+        },
+        "quick_2": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Casas · Entramado Ligero",
+            "link": "/collections/light-frame-houses"
+          }
+        },
+        "quick_3": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Casas · Sistema SIP",
+            "link": "/collections/sip-panel-houses"
+          }
+        },
+        "quick_4": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Estudios y oficinas MaxSpace",
+            "link": "/collections/sip-maxspace-studios-and-offices"
+          }
+        },
+        "quick_5": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Minicasas y cabañas",
+            "link": "/collections/european-timber-mini-houses-and-cabins"
+          }
+        },
+        "quick_6": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Casetas SmartFit",
+            "link": "/collections/sip-smartfit-sheds"
+          }
+        },
+        "quick_7": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Casetas CompactKit",
+            "link": "/collections/sip-compactkit-sheds"
+          }
+        },
+        "quick_8": {
           "type": "quick_link",
           "settings": {
             "label": "Pérgolas",
             "link": "/pages/wooden-pergolas"
           }
         },
-        "quick_2": {
+        "quick_9": {
           "type": "quick_link",
           "settings": {
-            "label": "Tarima natural",
-            "link": "/collections/natural-wood-decking"
+            "label": "Porches",
+            "link": "/pages/wooden-porches"
           }
         },
-        "quick_3": {
+        "quick_10": {
           "type": "quick_link",
           "settings": {
             "label": "Cenadores",
             "link": "/collections/wooden-gazebos"
           }
         },
-        "quick_4": {
+        "quick_11": {
           "type": "quick_link",
           "settings": {
-            "label": "Tarima ProTech",
+            "label": "Tarima natural",
+            "link": "/collections/natural-wood-decking"
+          }
+        },
+        "quick_12": {
+          "type": "quick_link",
+          "settings": {
+            "label": "Tarima WPC ProTech",
             "link": "/collections/wpc-decking"
-          }
-        },
-        "quick_5": {
-          "type": "quick_link",
-          "settings": {
-            "label": "Casas de madera",
-            "link": "/pages/timber-products"
-          }
-        },
-        "quick_6": {
-          "type": "quick_link",
-          "settings": {
-            "label": "Todos los productos",
-            "link": "/pages/timber-products"
           }
         }
       },
@@ -289,15 +331,21 @@
         "quick_3",
         "quick_4",
         "quick_5",
-        "quick_6"
+        "quick_6",
+        "quick_7",
+        "quick_8",
+        "quick_9",
+        "quick_10",
+        "quick_11",
+        "quick_12"
       ],
       "settings": {
-        "eyebrow": "Encuentra tu solución",
-        "heading": "Elige la solución que necesitas",
-        "intro": "Compara soluciones para jardín, terraza y espacios habitables. Entra por producto y revisa modelos, materiales, sistema, suministro y montaje antes de pedir presupuesto.",
+        "eyebrow": "Empieza por el uso",
+        "heading": "¿Qué espacio quieres crear?",
+        "intro": "Tres tipos de producto con un mismo criterio: elige el uso, compara sus familias y entra en el modelo que encaja contigo.",
         "quick_label": "Ir directamente a",
         "show_shortcuts": true,
-        "show_numbers": true,
+        "show_numbers": false,
         "background": "#f6f6f2",
         "card_background": "#ffffff",
         "text_color": "#243129",
@@ -312,248 +360,19 @@
         "card_radius": 16
       }
     },
-    "section_gcxq38": {
-      "type": "section",
-      "blocks": {
-        "image_Q96A4Q": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Tipo_de_sistemas_Constructivos.webp",
-            "link": "",
-            "image_ratio": "square",
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "group_igLTgP": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 12,
-            "width": "custom",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "text_f39tJ8": {
-              "type": "text",
-              "name": "t:names.heading",
-              "settings": {
-                "text": "<h2>Sistemas constructivos para cada proyecto</h2>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 12,
-                "padding-block-end": 12,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "text_Dgm3TY": {
-              "type": "text",
-              "settings": {
-                "text": "<p>Trabajamos con tres sistemas constructivos para casas, casetas y espacios habitables, seleccionados según el uso, el nivel de acabado y el alcance de cada proyecto.</p><ul><li><strong>Sistema europeo:</strong> solución prefabricada en madera basada en modelos definidos y configuraciones estandarizadas, con piezas preparadas para un montaje preciso y un acabado natural.</li><li><strong>Entramado ligero:</strong> sistema estructural ligero y versátil que permite resolver distintas tipologías con configuraciones y acabados definidos.</li><li><strong>Panel SIP:</strong> sistema prefabricado con paneles estructurales aislados, orientado a una ejecución precisa y una envolvente eficiente.</li></ul><p>Te ayudamos a elegir la opción más adecuada y a definir suministro, acabado y montaje con un alcance claro desde el presupuesto.</p>",
-                "width": "100%",
-                "max_width": "none",
-                "alignment": "left",
-                "type_preset": "paragraph",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "color": "var(--color-foreground)",
-                "background": false,
-                "background_color": "#00000026",
-                "corner_radius": 0,
-                "padding-block-start": 12,
-                "padding-block-end": 12,
-                "padding-inline-start": 12,
-                "padding-inline-end": 12
-              },
-              "blocks": {}
-            },
-            "group_yqDTQ3": {
-              "type": "group",
-              "name": "t:names.group",
-              "settings": {
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "row",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "center",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "button_LkzC4B": {
-                  "type": "button",
-                  "name": "t:names.button",
-                  "settings": {
-                    "label": "Consultar servicios",
-                    "link": "shopify://pages/services",
-                    "open_in_new_tab": false,
-                    "style_class": "button",
-                    "width": "fit-content",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100
-                  },
-                  "blocks": {}
-                },
-                "button_cLMagy": {
-                  "type": "button",
-                  "settings": {
-                    "label": "Ver proyectos",
-                    "link": "shopify://pages/wood-project-gallery",
-                    "open_in_new_tab": false,
-                    "style_class": "button-secondary",
-                    "width": "fit-content",
-                    "custom_width": 100,
-                    "width_mobile": "fit-content",
-                    "custom_width_mobile": 100
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "button_LkzC4B",
-                "button_cLMagy"
-              ]
-            }
-          },
-          "block_order": [
-            "text_f39tJ8",
-            "text_Dgm3TY",
-            "group_yqDTQ3"
-          ]
-        }
-      },
-      "block_order": [
-        "image_Q96A4Q",
-        "group_igLTgP"
-      ],
-      "name": "t:names.image_with_text",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 32,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "scheme-1",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 40,
-        "padding-block-end": 40
-      }
-    },
     "ie_home_systems": {
       "type": "ie-home-systems",
       "blocks": {
         "system_1": {
           "type": "system",
           "settings": {
-            "number": "01 / Bastidores de madera",
-            "heading": "Entramado ligero",
+            "number": "02 / Bastidores de madera",
+            "heading": "Entramado Ligero",
             "description": "Estructura de montantes y travesaños de madera, con rigidización y aislamiento definidos en el proyecto. Una solución versátil para viviendas y espacios habitables.",
             "image": "shopify://shop_images/Timber_Frame_House_Under_Construction.webp",
             "image_alt": "",
             "diagram": "frame",
-            "primary_label": "Ver casas de entramado ligero",
+            "primary_label": "Ver casas · Entramado Ligero",
             "primary_link": "/collections/light-frame-houses",
             "secondary_label": "Conocer el sistema",
             "secondary_link": "/pages/light-frame-construction-system"
@@ -562,13 +381,13 @@
         "system_2": {
           "type": "system",
           "settings": {
-            "number": "02 / Panel prefabricado aislado",
-            "heading": "Panel SIP",
+            "number": "03 / Panel prefabricado aislado",
+            "heading": "Sistema SIP",
             "description": "Paneles con caras resistentes y núcleo aislante. Las juntas, apoyos, huecos y encuentros deben resolverse para conseguir las prestaciones del conjunto.",
             "image": "shopify://shop_images/Modern_Timber_Frame_House_in_Countryside.webp",
             "image_alt": "",
             "diagram": "sip",
-            "primary_label": "Ver casas con panel SIP",
+            "primary_label": "Ver casas · Sistema SIP",
             "primary_link": "/collections/sip-panel-houses",
             "secondary_label": "Conocer el sistema",
             "secondary_link": "/pages/sip-panels-system"
@@ -577,28 +396,28 @@
         "system_3": {
           "type": "system",
           "settings": {
-            "number": "03 / Madera perfilada",
-            "heading": "Sistema europeo",
-            "description": "Familia comercial vinculada a soluciones tipo Blockhaus/Blockbau y madera apilada. Nuestra propuesta emplea madera exterior perfilada y una capa técnica interior; no equivale automáticamente a cualquier sistema nórdico o finlandés.",
+            "number": "01 / Madera perfilada",
+            "heading": "Sistema Europeo",
+            "description": "Madera exterior perfilada con una capa técnica interior. Las prestaciones dependen de la composición definida para cada modelo.",
             "image": "shopify://shop_images/Timber_House_Corner_with_Construction_Cutaway.webp",
             "image_alt": "",
             "diagram": "european",
-            "primary_label": "Conocer el sistema europeo",
-            "primary_link": "/pages/european-timber-construction-system",
-            "secondary_label": "Consultar compatibilidad",
-            "secondary_link": "/pages/contact-ideas-exteriores"
+            "primary_label": "Ver casas · Sistema Europeo",
+            "primary_link": "/collections/european-timber-houses",
+            "secondary_label": "Conocer el sistema",
+            "secondary_link": "/pages/european-timber-construction-system"
           }
         }
       },
       "block_order": [
+        "system_3",
         "system_1",
-        "system_2",
-        "system_3"
+        "system_2"
       ],
       "settings": {
         "eyebrow": "Cómo construimos",
         "heading": "Tres sistemas constructivos en madera",
-        "intro": "Elige primero el uso y el modelo. Después definimos la tecnología, la composición y el nivel de acabado compatible con las prestaciones y el alcance de tu proyecto.",
+        "intro": "Elige primero el uso y el modelo. Después te ayudamos a confirmar el sistema, la composición y el nivel de acabado compatibles con tu proyecto.",
         "show_illustrations": true,
         "show_numbers": true,
         "columns": "3",
@@ -623,702 +442,72 @@
         "outro_background": "#f3f5ee"
       }
     },
-    "section_g3xbzL": {
-      "type": "section",
-      "blocks": {
-        "group_U9fQ4h": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_RJAVQf": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/design_1.webp",
-                "link": "",
-                "image_ratio": "square",
-                "width": "custom",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_79rFD4": {
-              "type": "group",
-              "settings": {
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 4,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_KdHD74": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Diseño configurable</strong></p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h4",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_kUHHxm": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Modelos definidos y opciones seleccionadas para adaptar la solución a cada uso con mayor claridad y control.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_KdHD74",
-                "text_kUHHxm"
-              ]
-            }
-          },
-          "block_order": [
-            "image_RJAVQf",
-            "group_79rFD4"
-          ]
-        },
-        "group_RCcGdQ": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_pEzXrH": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/built_system.webp",
-                "link": "",
-                "image_ratio": "square",
-                "width": "custom",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_zc8M7P": {
-              "type": "group",
-              "settings": {
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 4,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_HyRmrt": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Sistemas eficientes</strong></p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h4",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_zntnRd": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Sistema europeo, entramado ligero y panel SIP seleccionados según el uso, las prestaciones y el alcance del proyecto.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_HyRmrt",
-                "text_zntnRd"
-              ]
-            }
-          },
-          "block_order": [
-            "image_pEzXrH",
-            "group_zc8M7P"
-          ]
-        },
-        "group_mRC3qf": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_3yWmUT": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/Calidad.webp",
-                "link": "",
-                "image_ratio": "square",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_cQhjPV": {
-              "type": "group",
-              "settings": {
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 4,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_HMtCBh": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Calidad controlada</strong></p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h4",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_GW7cCc": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Materiales, soluciones técnicas y procesos definidos para una ejecución precisa y un alcance técnico claro.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_HMtCBh",
-                "text_GW7cCc"
-              ]
-            }
-          },
-          "block_order": [
-            "image_3yWmUT",
-            "group_cQhjPV"
-          ]
-        },
-        "group_gHiHzg": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_azUkc8": {
-              "type": "image",
-              "settings": {
-                "image": "shopify://shop_images/sostenibilidad.webp",
-                "link": "",
-                "image_ratio": "square",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "group_8Y48Mg": {
-              "type": "group",
-              "settings": {
-                "link": "",
-                "open_in_new_tab": false,
-                "content_direction": "column",
-                "vertical_on_mobile": true,
-                "horizontal_alignment": "flex-start",
-                "vertical_alignment": "center",
-                "align_baseline": false,
-                "horizontal_alignment_flex_direction_column": "flex-start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 4,
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "custom_height": 100,
-                "inherit_color_scheme": true,
-                "color_scheme": "",
-                "background_media": "none",
-                "video_position": "cover",
-                "background_image_position": "cover",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {
-                "text_Pr7jPh": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p><strong>Madera responsable</strong></p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "h4",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                },
-                "text_yHnhXa": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>Durabilidad, mantenimiento y uso eficiente de materiales como criterios para construir de forma responsable.</p>",
-                    "width": "100%",
-                    "max_width": "normal",
-                    "alignment": "center",
-                    "type_preset": "paragraph",
-                    "font": "var(--font-body--family)",
-                    "font_size": "",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "color": "var(--color-foreground)",
-                    "background": false,
-                    "background_color": "#00000026",
-                    "corner_radius": 0,
-                    "padding-block-start": 0,
-                    "padding-block-end": 0,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_Pr7jPh",
-                "text_yHnhXa"
-              ]
-            }
-          },
-          "block_order": [
-            "image_azUkc8",
-            "group_8Y48Mg"
-          ]
-        }
-      },
-      "block_order": [
-        "group_U9fQ4h",
-        "group_RCcGdQ",
-        "group_mRC3qf",
-        "group_gHiHzg"
-      ],
-      "custom_css": [
-        "img {width: 50%;}"
-      ],
-      "name": "t:names.icons_with_text",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "flex-start",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "small",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 0,
-        "padding-block-end": 0
-      }
-    },
     "section_paBGRU": {
       "type": "section",
       "blocks": {
-        "group_j3Y7eH": {
+        "text_ieProjTitle": {
+          "type": "text",
+          "name": "t:names.heading",
+          "settings": {
+            "text": "<h2>Trabajos realizados</h2>",
+            "width": "fit-content",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h4",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 12,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {}
+        },
+        "text_ieProjText": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Viviendas, casetas y estructuras de madera ya ejecutadas, como referencia de soluciones, acabados y montaje.</p>",
+            "width": "100%",
+            "max_width": "none",
+            "alignment": "left",
+            "type_preset": "paragraph",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "color": "var(--color-foreground)",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 12,
+            "padding-block-end": 12,
+            "padding-inline-start": 12,
+            "padding-inline-end": 12
+          },
+          "blocks": {}
+        },
+        "group_ieProjImages": {
           "type": "group",
+          "name": "t:names.group",
           "settings": {
             "link": "",
             "open_in_new_tab": false,
-            "content_direction": "column",
+            "content_direction": "row",
             "vertical_on_mobile": true,
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "center",
             "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
+            "horizontal_alignment_flex_direction_column": "flex-start",
             "vertical_alignment_flex_direction_column": "center",
             "gap": 16,
             "width": "fill",
@@ -1346,47 +535,225 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "image_inV4hF": {
-              "type": "image",
-              "name": "t:names.image",
+            "group_j3Y7eH": {
+              "type": "group",
               "settings": {
-                "image": "shopify://shop_images/00060.webp",
                 "link": "",
-                "image_ratio": "adapt",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 16,
                 "width": "fill",
                 "custom_width": 100,
                 "width_mobile": "fill",
                 "custom_width_mobile": 100,
                 "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
                 "padding-inline-end": 0
               },
-              "blocks": {}
+              "blocks": {
+                "image_inV4hF": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/00060.webp",
+                    "link": "",
+                    "image_ratio": "adapt",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_inV4hF"
+              ]
+            },
+            "group_P3aLjR": {
+              "type": "group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 16,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_LyBwkg": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/00062.webp",
+                    "link": "",
+                    "image_ratio": "adapt",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_LyBwkg"
+              ]
+            },
+            "group_cWgeMM": {
+              "type": "group",
+              "settings": {
+                "link": "",
+                "open_in_new_tab": false,
+                "content_direction": "column",
+                "vertical_on_mobile": true,
+                "horizontal_alignment": "flex-start",
+                "vertical_alignment": "center",
+                "align_baseline": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 16,
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "inherit_color_scheme": true,
+                "color_scheme": "",
+                "background_media": "none",
+                "video_position": "cover",
+                "background_image_position": "cover",
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 0,
+                "toggle_overlay": false,
+                "overlay_color": "#00000026",
+                "overlay_style": "solid",
+                "gradient_direction": "to top",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {
+                "image_jLWggm": {
+                  "type": "image",
+                  "name": "t:names.image",
+                  "settings": {
+                    "image": "shopify://shop_images/00068.webp",
+                    "link": "",
+                    "image_ratio": "adapt",
+                    "width": "fill",
+                    "custom_width": 100,
+                    "width_mobile": "fill",
+                    "custom_width_mobile": 100,
+                    "height": "fit",
+                    "border": "none",
+                    "border_width": 1,
+                    "border_opacity": 100,
+                    "border_radius": 0,
+                    "padding-block-start": 0,
+                    "padding-block-end": 0,
+                    "padding-inline-start": 0,
+                    "padding-inline-end": 0
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "image_jLWggm"
+              ]
             }
           },
           "block_order": [
-            "image_inV4hF"
+            "group_j3Y7eH",
+            "group_P3aLjR",
+            "group_cWgeMM"
           ]
         },
-        "group_P3aLjR": {
+        "group_ieProjActions": {
           "type": "group",
+          "name": "t:names.group",
           "settings": {
             "link": "",
             "open_in_new_tab": false,
-            "content_direction": "column",
+            "content_direction": "row",
             "vertical_on_mobile": true,
             "horizontal_alignment": "flex-start",
             "vertical_alignment": "center",
             "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
+            "horizontal_alignment_flex_direction_column": "flex-start",
             "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
+            "gap": 12,
             "width": "fill",
             "custom_width": 100,
             "width_mobile": "fill",
@@ -1412,109 +779,36 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "image_LyBwkg": {
-              "type": "image",
-              "name": "t:names.image",
+            "button_ieProjects": {
+              "type": "button",
+              "name": "t:names.button",
               "settings": {
-                "image": "shopify://shop_images/00062.webp",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
+                "label": "Ver proyectos",
+                "link": "shopify://pages/wood-project-gallery",
+                "open_in_new_tab": true,
+                "style_class": "button-secondary",
+                "width": "fit-content",
                 "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
+                "width_mobile": "fit-content",
+                "custom_width_mobile": 100
               },
               "blocks": {}
             }
           },
           "block_order": [
-            "image_LyBwkg"
-          ]
-        },
-        "group_cWgeMM": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_jLWggm": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/00068.webp",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "image_jLWggm"
+            "button_ieProjects"
           ]
         }
       },
       "block_order": [
-        "group_j3Y7eH",
-        "group_P3aLjR",
-        "group_cWgeMM"
+        "text_ieProjTitle",
+        "text_ieProjText",
+        "group_ieProjImages",
+        "group_ieProjActions"
       ],
       "name": "t:names.icons_with_text",
       "settings": {
-        "content_direction": "row",
+        "content_direction": "column",
         "vertical_on_mobile": true,
         "horizontal_alignment": "center",
         "vertical_alignment": "center",
@@ -1586,7 +880,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p><strong>Madera, diseño y ejecución con criterio</strong></p>",
+                "text": "<h2>Cuéntanos tu proyecto</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1611,7 +905,7 @@
             "text_JfGQpF": {
               "type": "text",
               "settings": {
-                "text": "<p><strong>Diseño configurable</strong><br/>Modelos definidos y opciones seleccionadas para adaptar la solución al uso, al espacio y al nivel de acabado.</p><p><strong>Sistema adecuado</strong><br/>Sistema europeo, entramado ligero o panel SIP según la tipología, las prestaciones y el proceso de montaje.</p><p><strong>Ejecución controlada</strong><br/>Materiales, detalles y alcance de suministro y montaje definidos desde el presupuesto para ejecutar con claridad.</p>",
+                "text": "<p>Indícanos el uso previsto, la ubicación de la parcela y el modelo que te interesa. Con esos datos preparamos una propuesta con el alcance definido: suministro, base, transporte y montaje.</p>",
                 "width": "100%",
                 "max_width": "none",
                 "alignment": "left",
@@ -1676,7 +970,7 @@
                   "type": "button",
                   "name": "t:names.button",
                   "settings": {
-                    "label": "SOLICITA PRESUPUESTO",
+                    "label": "Solicitar presupuesto",
                     "link": "shopify://pages/contact-ideas-exteriores",
                     "open_in_new_tab": true,
                     "style_class": "button",
@@ -1691,8 +985,8 @@
                   "type": "button",
                   "name": "t:names.button",
                   "settings": {
-                    "label": "VER TRABAJOS REALIZADOS",
-                    "link": "shopify://pages/wood-project-gallery",
+                    "label": "Ver servicios",
+                    "link": "shopify://pages/services",
                     "open_in_new_tab": true,
                     "style_class": "button-secondary",
                     "width": "fit-content",
@@ -1771,242 +1065,6 @@
         "padding-block-end": 40
       }
     },
-    "section_qFjN9T": {
-      "type": "section",
-      "blocks": {
-        "group_QGVqXQ": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_9jUgMD": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/00027.webp",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "image_9jUgMD"
-          ]
-        },
-        "group_BKPaRi": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_BCr464": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/00167.webp",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "image_BCr464"
-          ]
-        },
-        "group_7bMi8t": {
-          "type": "group",
-          "settings": {
-            "link": "",
-            "open_in_new_tab": false,
-            "content_direction": "column",
-            "vertical_on_mobile": true,
-            "horizontal_alignment": "flex-start",
-            "vertical_alignment": "center",
-            "align_baseline": false,
-            "horizontal_alignment_flex_direction_column": "center",
-            "vertical_alignment_flex_direction_column": "center",
-            "gap": 16,
-            "width": "fill",
-            "custom_width": 100,
-            "width_mobile": "fill",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "custom_height": 100,
-            "inherit_color_scheme": true,
-            "color_scheme": "",
-            "background_media": "none",
-            "video_position": "cover",
-            "background_image_position": "cover",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_radius": 0,
-            "toggle_overlay": false,
-            "overlay_color": "#00000026",
-            "overlay_style": "solid",
-            "gradient_direction": "to top",
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {
-            "image_fKKpTC": {
-              "type": "image",
-              "name": "t:names.image",
-              "settings": {
-                "image": "shopify://shop_images/CANVA_00187.webp",
-                "link": "",
-                "image_ratio": "adapt",
-                "width": "fill",
-                "custom_width": 100,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fit",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "image_fKKpTC"
-          ]
-        }
-      },
-      "block_order": [
-        "group_QGVqXQ",
-        "group_BKPaRi",
-        "group_7bMi8t"
-      ],
-      "name": "t:names.icons_with_text",
-      "settings": {
-        "content_direction": "row",
-        "vertical_on_mobile": true,
-        "horizontal_alignment": "center",
-        "vertical_alignment": "center",
-        "align_baseline": false,
-        "horizontal_alignment_flex_direction_column": "flex-start",
-        "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
-        "section_width": "page-width",
-        "section_height": "",
-        "section_height_custom": 50,
-        "color_scheme": "",
-        "background_media": "none",
-        "video_position": "cover",
-        "background_image_position": "cover",
-        "border": "none",
-        "border_width": 1,
-        "border_opacity": 100,
-        "border_radius": 0,
-        "toggle_overlay": false,
-        "overlay_color": "#00000026",
-        "overlay_style": "solid",
-        "gradient_direction": "to top",
-        "padding-block-start": 20,
-        "padding-block-end": 20
-      }
-    },
     "product_list_BthVCC": {
       "type": "product-list",
       "blocks": {
@@ -2047,7 +1105,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h2>Tarima exterior de madera natural · Natura</h2>",
+                "text": "<h2>Tarima exterior · Madera natural Natura</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -2299,7 +1357,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h2>Tarima tecnológica y sintética · ProTech</h2>",
+                "text": "<h2>Tarima exterior · Composite WPC ProTech</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -2325,7 +1383,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<p>Compara diseños, perfiles y acabados WPC</p>",
+                "text": "<p>Compara diseños, perfiles y acabados</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -2553,9 +1611,9 @@
               "name": "t:names.collection_title",
               "settings": {
                 "text": "<h2>Cenadores de madera</h2>",
-                "width": "100%",
-                "max_width": "none",
-                "alignment": "center",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
                 "type_preset": "h5",
                 "font": "var(--font-body--family)",
                 "font_size": "1rem",
@@ -2578,18 +1636,18 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<p>Modelos de exterior para jardín y terraza</p>",
+                "text": "<p>Modelos para jardín y terraza</p>",
                 "width": "fit-content",
                 "max_width": "normal",
-                "alignment": "center",
+                "alignment": "left",
                 "type_preset": "h4",
-                "font": "var(--font-body--family)",
-                "font_size": "1rem",
+                "font": "var(--font-tertiary--family)",
+                "font_size": "var(--font-size--heading-md)",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "color": "var(--color-foreground)",
+                "color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -2820,18 +1878,18 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h2>Casas de entramado ligero</h2>",
+                "text": "<h2>Casetas · Sistema SIP SmartFit</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
                 "type_preset": "h5",
-                "font": "var(--font-secondary--family)",
-                "font_size": "var(--font-size--body-md)",
-                "line_height": "loose",
-                "letter_spacing": "loose",
-                "case": "uppercase",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
                 "wrap": "pretty",
-                "color": "",
+                "color": "var(--color-foreground)",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -2843,10 +1901,10 @@
               "blocks": {}
             },
             "text_ncFBNH": {
-              "type": "text",
-              "name": "t:names.text",
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
               "settings": {
-                "text": "<p>Explora modelos y superficies disponibles</p>",
+                "text": "<p>Casetas y espacios de jardín con medidas definidas</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -2857,7 +1915,7 @@
                 "letter_spacing": "normal",
                 "case": "none",
                 "wrap": "pretty",
-                "color": "var(--color-foreground-heading)",
+                "color": "",
                 "background": false,
                 "background_color": "#00000026",
                 "corner_radius": 0,
@@ -3014,7 +2072,7 @@
       },
       "name": "t:names.products_carousel",
       "settings": {
-        "collection": "light-frame-houses",
+        "collection": "sip-smartfit-sheds",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 4,
@@ -3072,7 +2130,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<h2>Casas con panel SIP</h2>",
+                "text": "<h2>Casas de madera · Sistema SIP</h2>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3098,7 +2156,7 @@
               "type": "_product-list-text",
               "name": "t:names.collection_title",
               "settings": {
-                "text": "<p>Compara modelos y configuraciones</p>",
+                "text": "<p>Modelos de vivienda con superficie y precio de referencia</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -3288,16 +2346,13 @@
   "order": [
     "hero_irjTFL",
     "ie_home_discovery",
-    "section_gcxq38",
-    "ie_home_systems",
-    "section_g3xbzL",
-    "section_paBGRU",
-    "section_aAqjjb",
-    "section_qFjN9T",
+    "product_list_nQbyNK",
+    "product_list_x9Yaab",
+    "product_list_wcJxUp",
     "product_list_BthVCC",
     "product_list_UxqtqJ",
-    "product_list_wcJxUp",
-    "product_list_x9Yaab",
-    "product_list_nQbyNK"
+    "ie_home_systems",
+    "section_paBGRU",
+    "section_aAqjjb"
   ]
 }
