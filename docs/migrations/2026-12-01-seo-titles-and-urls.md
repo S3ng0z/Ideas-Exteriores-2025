@@ -21,3 +21,7 @@ Fecha: 2026-12-01 · Base: doc 04 (keyword map). URL siempre en inglés (decisi�
 
 ## Títulos aplicados (18 páginas)
 Productos · Viviendas · Casas Sistema Europeo · Casas entramado ligero · Casas SIP · MaxSpace · Casetas · Minicasas · SmartFit · CompactKit · Poolhouse · Casetas a medida · Estructuras de jardín · Pérgolas · Porches · Cenadores · Tarima natural · Tarima WPC. Detalle en la conversación del 2026-12-01.
+
+## Excepciones de SEO en el tema
+`snippets/meta-tags.liquid` sobrescribía título y descripción de 4 páginas del alcance (timber-products, wooden-gazebos, light-frame-houses, sip-panel-houses), ignorando Admin. Eliminadas: el SEO de esas páginas vuelve a gobernarse desde Shopify Admin.
+Quedan excepciones por handle para la home y para páginas de sistemas y servicios (fuera de este alcance); recomendación: migrarlas a Admin y vaciar el snippet de excepciones.
