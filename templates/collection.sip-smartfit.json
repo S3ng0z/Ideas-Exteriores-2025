@@ -1,0 +1,299 @@
+/* /collections/sip-smartfit-sheds · Casetas · Sistema SIP SmartFit. Sección ie-model-collection (sin quick-add: modelos bajo presupuesto). */
+{
+  "sections": {
+    "main": {
+      "type": "ie-model-collection",
+      "blocks": {
+        "level_01": {
+          "type": "level_row",
+          "settings": {
+            "label": "Panel SIP exterior",
+            "value_1": "124 mm: OSB-3 12 mm + EPS 100 mm + OSB-3 12 mm",
+            "value_2": "Igual que BASIC"
+          }
+        },
+        "level_02": {
+          "type": "level_row",
+          "settings": {
+            "label": "Aislamiento interior de muros",
+            "value_1": "No incluido",
+            "value_2": "Lana mineral de 72 mm sobre subestructura"
+          }
+        },
+        "level_03": {
+          "type": "level_row",
+          "settings": {
+            "label": "Espesor total de muro",
+            "value_1": "124 mm",
+            "value_2": "196 mm"
+          }
+        },
+        "level_04": {
+          "type": "level_row",
+          "settings": {
+            "label": "Barrera de vapor",
+            "value_1": "No incluida",
+            "value_2": "Incluida"
+          }
+        },
+        "level_05": {
+          "type": "level_row",
+          "settings": {
+            "label": "Aislamiento de cubierta",
+            "value_1": "No incluido",
+            "value_2": "Lana mineral con tablero OSB-3 interior de 12 mm"
+          }
+        },
+        "level_06": {
+          "type": "level_row",
+          "settings": {
+            "label": "Friso interior de cubierta",
+            "value_1": "Opcional",
+            "value_2": "Incluido"
+          }
+        },
+        "level_07": {
+          "type": "level_row",
+          "settings": {
+            "label": "Cubierta exterior",
+            "value_1": "Tégola asfáltica",
+            "value_2": "Tégola asfáltica"
+          }
+        },
+        "level_08": {
+          "type": "level_row",
+          "settings": {
+            "label": "Ventanas y puertas",
+            "value_1": "PVC blanco",
+            "value_2": "PVC blanco"
+          }
+        },
+        "in_01": {
+          "type": "scope_included",
+          "settings": {
+            "text": "Panel SIP de muros y estructura de cubierta con vigas y correas"
+          }
+        },
+        "in_02": {
+          "type": "scope_included",
+          "settings": {
+            "text": "Interior con placa de yeso y pintura"
+          }
+        },
+        "in_03": {
+          "type": "scope_included",
+          "settings": {
+            "text": "Tarima exterior maciza tratada de 22 mm con lasur"
+          }
+        },
+        "in_04": {
+          "type": "scope_included",
+          "settings": {
+            "text": "Ventanas y puertas de PVC blanco"
+          }
+        },
+        "in_05": {
+          "type": "scope_included",
+          "settings": {
+            "text": "Cubierta exterior de tégola asfáltica"
+          }
+        },
+        "out_01": {
+          "type": "scope_excluded",
+          "settings": {
+            "text": "Montaje completo de la estructura en obra"
+          }
+        },
+        "out_02": {
+          "type": "scope_excluded",
+          "settings": {
+            "text": "Solera o cimentación"
+          }
+        },
+        "out_03": {
+          "type": "scope_excluded",
+          "settings": {
+            "text": "Instalación eléctrica"
+          }
+        },
+        "out_04": {
+          "type": "scope_excluded",
+          "settings": {
+            "text": "Instalación de fontanería"
+          }
+        },
+        "out_05": {
+          "type": "scope_excluded",
+          "settings": {
+            "text": "Transporte, proyecto y licencias, salvo que la propuesta los incluya"
+          }
+        },
+        "criterion_01": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso previsto",
+            "text": "Para almacenaje basta con BASIC. Si vas a usarla como taller o estudio, valora STANDARD: añade aislamiento interior en muros y cubierta."
+          }
+        },
+        "criterion_02": {
+          "type": "criterion",
+          "settings": {
+            "title": "Base y montaje",
+            "text": "La solera o cimentación y el montaje completo no están incluidos. Defínelos antes de comparar precios."
+          }
+        },
+        "criterion_03": {
+          "type": "criterion",
+          "settings": {
+            "title": "Luz y agua",
+            "text": "Electricidad y fontanería no se incluyen. Prevé acometidas y recorrido de instalaciones desde la vivienda."
+          }
+        },
+        "criterion_04": {
+          "type": "criterion",
+          "settings": {
+            "title": "Licencia",
+            "text": "El trámite depende del municipio, de la posición en la parcela y del uso. Consulta la ordenanza antes de decidir."
+          }
+        },
+        "alternative_01": {
+          "type": "alternative",
+          "settings": {
+            "index": "01 · Más compacto",
+            "title": "Casetas · Sistema SIP CompactKit",
+            "text": "Kits de 3,5 × 3 m y 4 × 3 m para almacenaje o un espacio auxiliar pequeño.",
+            "link": "/collections/sip-compactkit-sheds",
+            "label": "Ver casetas CompactKit"
+          }
+        },
+        "alternative_02": {
+          "type": "alternative",
+          "settings": {
+            "index": "02 · Más amplio",
+            "title": "Estudios y oficinas · Sistema SIP MaxSpace",
+            "text": "Módulos de 6 × 4 m pensados para teletrabajo o despacho de uso diario.",
+            "link": "/collections/sip-maxspace-studios-and-offices",
+            "label": "Ver estudios y oficinas"
+          }
+        },
+        "alternative_03": {
+          "type": "alternative",
+          "settings": {
+            "index": "03 · Madera maciza",
+            "title": "Minicasas y cabañas · Sistema Europeo",
+            "text": "Cabañas en kit de perfiles de madera maciza para ocio o uso estacional.",
+            "link": "/collections/european-timber-mini-houses-and-cabins",
+            "label": "Ver minicasas y cabañas"
+          }
+        },
+        "faq_01": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre BASIC y STANDARD?",
+            "answer": "Comparten panel SIP, cubierta, carpinterías y acabados. STANDARD añade lana mineral en el interior de los muros (de 124 a 196 mm de espesor total), barrera de vapor, aislamiento de cubierta y friso interior."
+          }
+        },
+        "faq_02": {
+          "type": "faq",
+          "settings": {
+            "question": "¿El precio incluye el montaje?",
+            "answer": "No. Según las fichas, el montaje completo de la estructura, la solera o cimentación, la electricidad y la fontanería no están incluidos. Pueden presupuestarse aparte."
+          }
+        },
+        "faq_03": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre SmartFit, CompactKit y MaxSpace?",
+            "answer": "Las tres gamas usan Sistema SIP y cambian de tamaño: CompactKit de 3,5 × 3 m y 4 × 3 m, SmartFit de 4,5 × 3,5 m y MaxSpace de 6 × 4 m, pensado para estudio u oficina."
+          }
+        },
+        "faq_04": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia para instalar una caseta?",
+            "answer": "Depende del municipio, de las dimensiones, de la posición en la parcela y del uso. Consulta la ordenanza municipal antes de comprar."
+          }
+        },
+        "faq_05": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Se puede comprar directamente online?",
+            "answer": "No. Son modelos bajo presupuesto: el importe final depende del nivel, la ubicación, la base y el montaje. Solicita presupuesto indicando el modelo elegido."
+          }
+        }
+      },
+      "block_order": [
+        "level_01",
+        "level_02",
+        "level_03",
+        "level_04",
+        "level_05",
+        "level_06",
+        "level_07",
+        "level_08",
+        "in_01",
+        "in_02",
+        "in_03",
+        "in_04",
+        "in_05",
+        "out_01",
+        "out_02",
+        "out_03",
+        "out_04",
+        "out_05",
+        "criterion_01",
+        "criterion_02",
+        "criterion_03",
+        "criterion_04",
+        "alternative_01",
+        "alternative_02",
+        "alternative_03",
+        "faq_01",
+        "faq_02",
+        "faq_03",
+        "faq_04",
+        "faq_05"
+      ],
+      "settings": {
+        "eyebrow": "Casetas de madera · Casetas modulares de jardín",
+        "heading": "Casetas · Sistema SIP SmartFit",
+        "lead": "<p>Casetas SIP SmartFit de 4,5 × 3,5 m como espacio auxiliar de jardín: taller, almacenaje o un pequeño estudio. Seis diseños sobre la misma huella y dos niveles de acabado, BASIC y STANDARD, para comparar con el mismo alcance.</p>",
+        "primary_label": "Ver modelos",
+        "secondary_label": "Pedir presupuesto",
+        "contact_link": "/pages/contact-ideas-exteriores",
+        "footprint_label": "Huella",
+        "footprint_value": "4,5 × 3,5 m",
+        "models_eyebrow": "Modelos",
+        "models_heading": "Seis diseños, una misma huella",
+        "models_intro": "Los seis modelos comparten dimensiones, sistema y niveles de acabado. Cambia el diseño de cada caseta: revisa imágenes y detalle en su ficha.",
+        "card_kicker": "SIP SmartFit",
+        "card_cta": "Ver el modelo",
+        "level_1_label": "BASIC",
+        "level_2_label": "STANDARD",
+        "price_note": "Precios de referencia con IVA según las fichas. No incluyen montaje completo de la estructura, solera o cimentación, instalación eléctrica ni fontanería. Pueden variar con el coste de las materias primas; la propuesta final se confirma por escrito.",
+        "levels_eyebrow": "Niveles de acabado",
+        "levels_heading": "BASIC o STANDARD: qué cambia",
+        "levels_intro": "Los dos niveles comparten panel SIP, cubierta, carpinterías y acabados. STANDARD añade aislamiento interior en muros y cubierta.",
+        "levels_note": "Composiciones según las fichas de producto. Las prestaciones finales dependen de la configuración y de la ubicación.",
+        "scope_eyebrow": "Alcance",
+        "scope_heading": "Qué incluye y qué no",
+        "scope_intro": "Lo que no está incluido debe presupuestarse aparte o resolverse en obra antes de comparar precios.",
+        "guide_eyebrow": "Antes de elegir",
+        "guide_heading": "Lo que conviene revisar primero",
+        "guide_intro": "Una caseta modular puede servir para guardar o para trabajar: el uso decide el nivel de aislamiento, la base y las instalaciones.",
+        "alternatives_eyebrow": "Otras opciones",
+        "alternatives_heading": "¿Buscas otro tamaño?",
+        "alternatives_intro": "Si necesitas una caseta más pequeña o un estudio para uso diario, estas familias encajan mejor.",
+        "faq_eyebrow": "Preguntas frecuentes",
+        "faq_heading": "Dudas habituales antes de presupuestar",
+        "cta_eyebrow": "Siguiente paso",
+        "cta_heading": "Elige el modelo. Después, el nivel.",
+        "cta_text": "Indícanos el modelo, el nivel que te interesa y la ubicación. Te enviaremos una propuesta con el alcance por escrito.",
+        "cta_label": "Pedir presupuesto"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

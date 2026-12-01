@@ -75,7 +75,7 @@
               assign p_name = p.title | split: ' (' | first
               assign p_sub = blank
               if p.title contains ' ('
-                assign p_sub = p.title | split: ' (' | last | remove: ')' | replace: ' x ', ' × '
+                assign p_sub = p.title | split: ' (' | last | remove: ')' | replace: 'M x', ' m x' | replace: ' x ', ' × ' | replace: '.', ','
               endif
               assign pr1 = p.metafields.custom.price_basic.value
               assign pr2 = p.metafields.custom.price_standard.value
