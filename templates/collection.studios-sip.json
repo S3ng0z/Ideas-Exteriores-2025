@@ -1,4 +1,4 @@
-/* /collections/sip-offices-and-studios · Estudios y oficinas · Sistema SIP. Sección ie-model-collection (sin quick-add: modelos bajo presupuesto). */
+/* /collections/sip-maxspace-studios-and-offices · Estudios y oficinas · Sistema SIP MaxSpace. Sección ie-model-collection (sin quick-add: modelos bajo presupuesto). */
 {
   "sections": {
     "main": {
@@ -256,7 +256,7 @@
       ],
       "settings": {
         "eyebrow": "Habitables · Estudios y oficinas de jardín",
-        "heading": "Estudios y oficinas · Sistema SIP",
+        "heading": "Estudios y oficinas · Sistema SIP MaxSpace",
         "lead": "<p>Módulos SIP MaxSpace de 6 × 4 m para teletrabajo, estudio o despacho en el jardín. Tres diseños sobre la misma huella y dos niveles de acabado, BASIC y STANDARD, para comparar con el mismo alcance.</p>",
         "primary_label": "Ver modelos",
         "secondary_label": "Pedir presupuesto",

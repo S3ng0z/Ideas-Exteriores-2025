@@ -30,3 +30,15 @@ Sección nueva: `sections/ie-model-collection.liquid` · CSS: `assets/ie-model-c
 - Sin `main-collection`: la colección no necesita filtros con 3 modelos. Si crece por encima de ~8 modelos, valorar reintroducirla sin quick-add.
 
 Rollback: restaurar la copia de `docs/backups`.
+
+## 2026-12-01 · Nombres, URL y SEO de las colecciones SIP
+
+| Colección | Título en Admin | Handle | Título SEO |
+|---|---|---|---|
+| Estudios y oficinas | ESTUDIOS Y OFICINAS · SISTEMA SIP MAXSPACE | `sip-offices-and-studios` → **`sip-maxspace-studios-and-offices`** (301 automática) | Estudios y oficinas SIP MaxSpace de 6 × 4 m \| IDEAS EXTERIORES |
+| SmartFit | CASETAS · SISTEMA SIP SMARTFIT | `sip-smartfit-sheds` (sin cambio: ya es la traducción del nombre) | Casetas SIP SmartFit de 4,5 × 3,5 m \| IDEAS EXTERIORES |
+| CompactKit | CASETAS · SISTEMA SIP COMPACTKIT | `sip-compactkit-sheds` (sin cambio) | Casetas SIP CompactKit de 3,5 × 3 y 4 × 3 m \| IDEAS EXTERIORES |
+
+Patrón de handle: `sistema-gama-familia`, en inglés (como `sip-panel-houses`, `european-timber-houses`).
+Referencias del tema actualizadas a la nueva URL y nombre visible «Estudios y oficinas · Sistema SIP MaxSpace» en Viviendas, Casetas, Productos y la propia colección.
+Menús: enlaces HTTP de las tres colecciones sustituidos por enlaces de tipo colección (siguen cualquier cambio futuro de handle).
