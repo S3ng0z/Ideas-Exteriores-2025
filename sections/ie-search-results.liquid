@@ -1,110 +1,257 @@
 {{ 'ie-search-results.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign query = search.terms | strip
+  assign type_param = ''
+  for p in search.types
+    assign type_param = type_param | append: p | append: ','
+  endfor
+  assign only_products = false
+  assign only_pages = false
+  if search.types.size == 1 and search.types contains 'product'
+    assign only_products = true
+  elsif search.types.size == 1 and search.types contains 'page'
+    assign only_pages = true
+  endif
+  assign q_param = query | url_encode
+  assign per_page = section.settings.per_page
+-%}
+
 <section class="ie-search-results" aria-labelledby="ie-search-heading">
   <div class="ie-search-results__inner">
-    {% assign query = search.terms | strip %}
     <header class="ie-search-results__header">
-      <p class="ie-search-results__eyebrow">IDEAS EXTERIORES · CATÁLOGO Y SOLUCIONES</p>
-      {% if search.performed and query != blank %}
+      {%- if section.settings.eyebrow != blank -%}
+        <p class="ie-search-results__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      {%- endif -%}
+      {%- if search.performed and query != blank -%}
         <h1 id="ie-search-heading">Resultados para «{{ query | escape }}»</h1>
-        <p class="ie-search-results__lead">Encuentra un modelo para comparar o consulta una solución a medida. Precios, configuraciones y servicios se confirman en la ficha o presupuesto correspondiente.</p>
-      {% else %}
-        <h1 id="ie-search-heading">Buscar soluciones en madera</h1>
-        <p class="ie-search-results__lead">Busca casas, casetas, pérgolas, porches, cenadores, tarimas o sistemas constructivos.</p>
-      {% endif %}
+      {%- else -%}
+        <h1 id="ie-search-heading">{{ section.settings.heading_idle | escape }}</h1>
+        {%- if section.settings.lead_idle != blank -%}
+          <p class="ie-search-results__lead">{{ section.settings.lead_idle | escape }}</p>
+        {%- endif -%}
+      {%- endif -%}
+
+      <form class="ie-search-results__form" action="{{ routes.search_url }}" method="get" role="search">
+        <label class="visually-hidden" for="ie-search-q">Buscar en Ideas Exteriores</label>
+        <input
+          id="ie-search-q"
+          class="ie-search-results__input"
+          type="search"
+          name="q"
+          value="{{ query | escape }}"
+          placeholder="{{ section.settings.placeholder | escape }}"
+          autocomplete="off"
+          enterkeyhint="search"
+        >
+        {%- if only_products -%}<input type="hidden" name="type" value="product">{%- elsif only_pages -%}<input type="hidden" name="type" value="page">{%- endif -%}
+        <button class="ie-search-results__submit" type="submit">Buscar</button>
+      </form>
     </header>
-    {% if search.performed %}
-      {% paginate search.results by 24 %}
-        {% assign product_count = 0 %}
-        {% assign page_count = 0 %}
-        {% for result in search.results %}
-          {% case result.object_type %}
-            {% when 'product' %}{% assign product_count = product_count | plus: 1 %}
-            {% when 'page' %}{% assign page_count = page_count | plus: 1 %}
-          {% endcase %}
-        {% endfor %}
-        <p class="ie-search-results__summary" role="status">{{ search.results_count }} resultados en total{% if paginate.pages > 1 %} · Página {{ paginate.current_page }} de {{ paginate.pages }}{% endif %}</p>
-        {% if search.results_count == 0 %}
+
+    {%- if search.performed -%}
+      {%- paginate search.results by per_page -%}
+        {%- liquid
+          assign product_count = 0
+          assign page_count = 0
+          for result in search.results
+            case result.object_type
+              when 'product'
+                assign product_count = product_count | plus: 1
+              when 'page'
+                assign page_count = page_count | plus: 1
+            endcase
+          endfor
+        -%}
+
+        <div class="ie-search-results__toolbar">
+          <nav class="ie-search-results__tabs" aria-label="Tipo de resultado">
+            <a href="{{ routes.search_url }}?q={{ q_param }}&type=product,page"{% unless only_products or only_pages %} aria-current="page"{% endunless %}>Todo</a>
+            <a href="{{ routes.search_url }}?q={{ q_param }}&type=product"{% if only_products %} aria-current="page"{% endif %}>Productos</a>
+            <a href="{{ routes.search_url }}?q={{ q_param }}&type=page"{% if only_pages %} aria-current="page"{% endif %}>Información y servicios</a>
+          </nav>
+
+          <p class="ie-search-results__summary" role="status">
+            {%- if search.results_count == 1 -%}1 resultado{%- else -%}{{ search.results_count }} resultados{%- endif -%}
+            {%- if paginate.pages > 1 %} · página {{ paginate.current_page }} de {{ paginate.pages }}{% endif -%}
+          </p>
+
+          {%- if product_count > 1 and search.sort_options.size > 0 -%}
+            <form class="ie-search-results__sort" action="{{ routes.search_url }}" method="get">
+              <input type="hidden" name="q" value="{{ query | escape }}">
+              {%- if type_param != blank -%}<input type="hidden" name="type" value="{{ type_param | remove_last: ',' }}">{%- endif -%}
+              <label for="ie-search-sort">Ordenar</label>
+              <select id="ie-search-sort" name="sort_by" onchange="this.form.submit()">
+                {%- assign sort_current = search.sort_by | default: search.default_sort_by -%}
+                {%- for option in search.sort_options -%}
+                  <option value="{{ option.value }}"{% if option.value == sort_current %} selected{% endif %}>{{ option.name }}</option>
+                {%- endfor -%}
+              </select>
+              <noscript><button type="submit">Aplicar</button></noscript>
+            </form>
+          {%- endif -%}
+        </div>
+
+        {%- if search.results_count == 0 or product_count == 0 and page_count == 0 -%}
           <div class="ie-search-results__empty">
-            <h2>No encontramos resultados para «{{ query | escape }}»</h2>
-            <p>Prueba con un término más general o explora todas nuestras soluciones de madera.</p>
-            <a href="/collections">Explorar productos <span aria-hidden="true">→</span></a>
+            <h2>{{ section.settings.empty_heading | replace: '[q]', query | escape }}</h2>
+            {%- if section.settings.empty_text != blank -%}<p>{{ section.settings.empty_text | escape }}</p>{%- endif -%}
+
+            {%- assign suggestions = section.settings.suggestions | split: ',' -%}
+            {%- if suggestions.size > 0 -%}
+              <div class="ie-search-results__suggest">
+                <h3>{{ section.settings.suggestions_label | escape }}</h3>
+                <ul role="list">
+                  {%- for s in suggestions -%}
+                    {%- assign term = s | strip -%}
+                    {%- if term != blank -%}
+                      <li><a href="{{ routes.search_url }}?q={{ term | url_encode }}&type=product,page">{{ term | escape }}</a></li>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </ul>
+              </div>
+            {%- endif -%}
           </div>
-        {% else %}
-          {% if product_count > 0 %}
-            <section class="ie-search-results__group" aria-labelledby="ie-search-products">
-              <div class="ie-search-results__group-head">
-                <h2 id="ie-search-products">Productos y modelos</h2>
-                <span>{{ product_count }} en esta página</span>
-              </div>
-              <ul class="ie-search-results__grid" role="list">
-                {% for result in search.results %}
-                  {% if result.object_type == 'product' %}
-                    <li class="ie-search-results__item">
-                      <a href="{{ result.url }}" class="ie-search-results__product">
-                        <span class="ie-search-results__media">
-                          {% if result.featured_image %}
-                            {{ result.featured_image | image_url: width: 480 | image_tag: loading: 'lazy', widths: '160,240,360,480', sizes: '(min-width: 1200px) 150px, (min-width: 750px) 120px, 96px', alt: result.title }}
-                          {% else %}
-                            <span class="ie-search-results__placeholder" aria-hidden="true">IE</span>
-                          {% endif %}
+        {%- endif -%}
+
+        {%- if product_count > 0 -%}
+          <section class="ie-search-results__group" aria-labelledby="ie-search-products">
+            <h2 id="ie-search-products" class="ie-search-results__group-title">Productos y modelos</h2>
+            <ul class="ie-search-results__grid" role="list">
+              {%- for result in search.results -%}
+                {%- if result.object_type == 'product' -%}
+                  {%- liquid
+                    assign family = result.metafields.custom.n3.value | default: result.metafields.custom.n3
+                    assign seo_line = result.metafields.global.title_tag.value | default: result.metafields.global.title_tag | split: ' | ' | first | strip
+                    assign title_down = result.title | downcase
+                    assign seo_down = seo_line | downcase
+                    if seo_down == title_down
+                      assign seo_line = blank
+                    endif
+                  -%}
+                  <li class="ie-search-results__item">
+                    <a href="{{ result.url }}" class="ie-search-results__card">
+                      <span class="ie-search-results__media">
+                        {%- if result.featured_image -%}
+                          {{ result.featured_image | image_url: width: 720 | image_tag: loading: 'lazy', widths: '320,480,640,720', sizes: '(min-width: 1200px) 330px, (min-width: 750px) 45vw, 92vw', alt: result.featured_image.alt | default: result.title }}
+                        {%- else -%}
+                          <span class="ie-search-results__placeholder" aria-hidden="true">IE</span>
+                        {%- endif -%}
+                      </span>
+                      <span class="ie-search-results__body">
+                        {%- if family != blank -%}<span class="ie-search-results__family">{{ family | escape }}</span>{%- endif -%}
+                        <span class="ie-search-results__name">{{ result.title | escape }}</span>
+                        {%- if seo_line != blank -%}<span class="ie-search-results__desc">{{ seo_line | escape }}</span>{%- endif -%}
+                        <span class="ie-search-results__foot">
+                          <span class="ie-search-results__price">
+                            {%- if result.price_min > 0 -%}
+                              {%- if result.price_varies -%}Desde {% endif -%}
+                              {{- result.price_min | money | remove: '€' | strip | append: ' €' -}}
+                            {%- else -%}
+                              Precio bajo presupuesto
+                            {%- endif -%}
+                          </span>
+                          <span class="ie-search-results__action">Ver modelo <span aria-hidden="true">→</span></span>
                         </span>
-                        <span class="ie-search-results__details">
-                          <span class="ie-search-results__name">{{ result.title | escape }}</span>
-                          <span class="ie-search-results__price">{{ result.price | money | remove: '€' | strip | append: ' €' }}</span>
-                          <span class="ie-search-results__action">Ver producto <span aria-hidden="true">→</span></span>
-                        </span>
-                      </a>
-                    </li>
-                  {% endif %}
-                {% endfor %}
-              </ul>
-            </section>
-          {% endif %}
-          {% if page_count > 0 %}
-            <section class="ie-search-results__group" aria-labelledby="ie-search-pages">
-              <div class="ie-search-results__group-head">
-                <h2 id="ie-search-pages">Servicios y páginas relacionadas</h2>
-                <span>{{ page_count }} en esta página</span>
-              </div>
-              <ul class="ie-search-results__pages" role="list">
-                {% for result in search.results %}
-                  {% if result.object_type == 'page' %}
-                    <li>
-                      <a href="{{ result.url }}" class="ie-search-results__page">
-                        <span class="ie-search-results__page-symbol" aria-hidden="true">↗</span>
-                        <span class="ie-search-results__page-copy">
-                          <strong>{{ result.title | escape }}</strong>
-                          {% assign excerpt = result.content | strip_html | strip %}
-                          {% if excerpt != blank %}<small>{{ excerpt | truncate: 130 | escape }}</small>{% endif %}
-                        </span>
-                        <span class="ie-search-results__page-arrow" aria-hidden="true">→</span>
-                      </a>
-                    </li>
-                  {% endif %}
-                {% endfor %}
-              </ul>
-            </section>
-          {% endif %}
-          {% if product_count == 0 and page_count == 0 %}
-            <div class="ie-search-results__empty">
-              <h2>Explora el catálogo</h2>
-              <p>Los resultados encontrados no pertenecen a los tipos de contenido incluidos en esta vista.</p>
-              <a href="/collections">Ver catálogo <span aria-hidden="true">→</span></a>
-            </div>
-          {% endif %}
-          {% if paginate.pages > 1 %}
-            <nav class="ie-search-results__pagination" aria-label="Páginas de resultados">{{ paginate | default_pagination }}</nav>
-          {% endif %}
-        {% endif %}
-      {% endpaginate %}
-    {% endif %}
+                      </span>
+                    </a>
+                  </li>
+                {%- endif -%}
+              {%- endfor -%}
+            </ul>
+          </section>
+        {%- endif -%}
+
+        {%- if page_count > 0 -%}
+          <section class="ie-search-results__group" aria-labelledby="ie-search-pages">
+            <h2 id="ie-search-pages" class="ie-search-results__group-title">Información y servicios</h2>
+            <ul class="ie-search-results__pages" role="list">
+              {%- for result in search.results -%}
+                {%- if result.object_type == 'page' -%}
+                  <li>
+                    <a href="{{ result.url }}" class="ie-search-results__page">
+                      <span class="ie-search-results__page-copy">
+                        <strong>{{ result.title | escape }}</strong>
+                        {%- assign excerpt = result.content | strip_html | strip -%}
+                        {%- if excerpt != blank -%}<small>{{ excerpt | truncate: 140 | escape }}</small>{%- endif -%}
+                      </span>
+                      <span class="ie-search-results__page-arrow" aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                {%- endif -%}
+              {%- endfor -%}
+            </ul>
+          </section>
+        {%- endif -%}
+
+        {%- if paginate.pages > 1 -%}
+          <nav class="ie-search-results__pagination" aria-label="Páginas de resultados">
+            {%- if paginate.previous -%}<a href="{{ paginate.previous.url }}" rel="prev">← Anterior</a>{%- endif -%}
+            {%- for part in paginate.parts -%}
+              {%- if part.is_link -%}<a href="{{ part.url }}">{{ part.title }}</a>
+              {%- elsif part.title == paginate.current_page -%}<span aria-current="page">{{ part.title }}</span>
+              {%- else -%}<span class="ie-search-results__gap">{{ part.title }}</span>{%- endif -%}
+            {%- endfor -%}
+            {%- if paginate.next -%}<a href="{{ paginate.next.url }}" rel="next">Siguiente →</a>{%- endif -%}
+          </nav>
+        {%- endif -%}
+      {%- endpaginate -%}
+    {%- endif -%}
+
+    {%- if section.blocks.size > 0 -%}
+      <aside class="ie-search-results__explore" aria-labelledby="ie-search-explore">
+        <h2 id="ie-search-explore" class="ie-search-results__group-title">{{ section.settings.explore_heading | escape }}</h2>
+        <ul class="ie-search-results__shortcuts" role="list">
+          {%- for block in section.blocks -%}
+            <li {{ block.shopify_attributes }}>
+              <a href="{{ block.settings.link | default: '#' }}">
+                <strong>{{ block.settings.title | escape }}</strong>
+                {%- if block.settings.text != blank -%}<small>{{ block.settings.text | escape }}</small>{%- endif -%}
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          {%- endfor -%}
+        </ul>
+        {%- if section.settings.contact_label != blank and section.settings.contact_link != blank -%}
+          <p class="ie-search-results__contact">{{ section.settings.contact_text | escape }} <a href="{{ section.settings.contact_link }}">{{ section.settings.contact_label | escape }}</a></p>
+        {%- endif -%}
+      </aside>
+    {%- endif -%}
   </div>
 </section>
+
 {% schema %}
 {
   "name": "IE · Resultados búsqueda",
-  "settings": [],
-  "presets": [{"name": "IE · Resultados búsqueda"}]
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Buscador" },
+    { "type": "text", "id": "heading_idle", "label": "Título sin búsqueda", "default": "Buscar en Ideas Exteriores" },
+    { "type": "text", "id": "lead_idle", "label": "Texto sin búsqueda", "default": "Busca casas, casetas, pérgolas, porches, cenadores, tarimas o sistemas constructivos." },
+    { "type": "text", "id": "placeholder", "label": "Texto del buscador", "default": "Modelo, familia o medida" },
+    { "type": "range", "id": "per_page", "label": "Resultados por página", "min": 12, "max": 48, "step": 12, "default": 24 },
+    { "type": "header", "content": "Sin resultados" },
+    { "type": "text", "id": "empty_heading", "label": "Título", "info": "[q] se sustituye por el término buscado", "default": "No hay resultados para «[q]»" },
+    { "type": "text", "id": "empty_text", "label": "Texto", "default": "Revisa la ortografía o prueba con un término más general, como el tipo de producto o el sistema constructivo." },
+    { "type": "text", "id": "suggestions_label", "label": "Título de sugerencias", "default": "Búsquedas habituales" },
+    { "type": "text", "id": "suggestions", "label": "Sugerencias (separadas por comas)", "default": "casa de madera, caseta, cenador, pérgola, porche, tarima, panel SIP" },
+    { "type": "header", "content": "Explorar" },
+    { "type": "text", "id": "explore_heading", "label": "Título", "default": "Explorar por tipo de producto" },
+    { "type": "text", "id": "contact_text", "label": "Texto de contacto", "default": "¿No encuentras lo que buscas?" },
+    { "type": "text", "id": "contact_label", "label": "Enlace de contacto · texto", "default": "Cuéntanos tu proyecto" },
+    { "type": "url", "id": "contact_link", "label": "Enlace de contacto · URL" }
+  ],
+  "blocks": [
+    {
+      "type": "shortcut",
+      "name": "Acceso",
+      "limit": 4,
+      "settings": [
+        { "type": "text", "id": "title", "label": "Título" },
+        { "type": "text", "id": "text", "label": "Texto" },
+        { "type": "url", "id": "link", "label": "Enlace" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "IE · Resultados búsqueda" }]
 }
 {% endschema %}
-

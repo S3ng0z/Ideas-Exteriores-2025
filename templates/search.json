@@ -1,57 +1,65 @@
 {
   "sections": {
-    "search": {
-      "type": "search-header",
-      "blocks": {
-        "heading": {
-          "type": "_heading",
-          "static": true,
-          "settings": {
-            "type_preset": "h2",
-            "font": "var(--font-primary--family)",
-            "font_size": "",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "color": "",
-            "text": "",
-            "read_only": true,
-            "alignment": "left",
-            "show_alignment": true,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
-        },
-        "search": {
-          "type": "_search-input",
-          "static": true,
-          "settings": {
-            "width": "custom",
-            "custom_width": 50,
-            "inherit_color_scheme": true,
-            "color_scheme": ""
-          },
-          "blocks": {}
-        }
-      },
-      "settings": {
-        "alignment": "flex-start",
-        "color_scheme": "scheme-1",
-        "padding-block-start": 24,
-        "padding-block-end": 0
-      }
-    },
     "results": {
       "type": "ie-search-results",
-      "settings": {}
+      "blocks": {
+        "shortcut_homes": {
+          "type": "shortcut",
+          "settings": {
+            "title": "Viviendas de madera",
+            "text": "Sistema Europeo, Entramado Ligero y Sistema SIP",
+            "link": "shopify://pages/timber-homes"
+          }
+        },
+        "shortcut_sheds": {
+          "type": "shortcut",
+          "settings": {
+            "title": "Casetas de madera",
+            "text": "Minicasas, SmartFit, CompactKit y Poolhouse",
+            "link": "shopify://pages/wooden-sheds-and-outbuildings"
+          }
+        },
+        "shortcut_garden": {
+          "type": "shortcut",
+          "settings": {
+            "title": "Estructuras de jardín",
+            "text": "Pérgolas, porches, cenadores y tarimas",
+            "link": "shopify://pages/garden-structures-in-wood"
+          }
+        },
+        "shortcut_systems": {
+          "type": "shortcut",
+          "settings": {
+            "title": "Sistemas constructivos",
+            "text": "Cómo se construye cada familia",
+            "link": "shopify://pages/timber-building-systems"
+          }
+        }
+      },
+      "block_order": [
+        "shortcut_homes",
+        "shortcut_sheds",
+        "shortcut_garden",
+        "shortcut_systems"
+      ],
+      "settings": {
+        "eyebrow": "Buscador",
+        "heading_idle": "Buscar en Ideas Exteriores",
+        "lead_idle": "Busca casas, casetas, pérgolas, porches, cenadores, tarimas o sistemas constructivos.",
+        "placeholder": "Modelo, familia o medida",
+        "per_page": 24,
+        "empty_heading": "No hay resultados para «[q]»",
+        "empty_text": "Revisa la ortografía o prueba con un término más general, como el tipo de producto o el sistema constructivo.",
+        "suggestions_label": "Búsquedas habituales",
+        "suggestions": "casa de madera, caseta, cenador, pérgola, porche, tarima, panel SIP",
+        "explore_heading": "Explorar por tipo de producto",
+        "contact_text": "¿No encuentras lo que buscas?",
+        "contact_label": "Cuéntanos tu proyecto",
+        "contact_link": "shopify://pages/contact-ideas-exteriores"
+      }
     }
   },
   "order": [
-    "search",
     "results"
   ]
 }
