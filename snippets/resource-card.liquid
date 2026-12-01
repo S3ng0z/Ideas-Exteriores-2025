@@ -100,9 +100,10 @@
   </div>
 
   <div class="resource-card__content">
-    <h4 class="resource-card__title{% if style == 'overlay' %} h5{%else %} paragraph{% endif %}">
+    {%- comment -%} Título de tarjeta (menú, búsqueda): no es un encabezado del documento. {%- endcomment -%}
+    <p class="resource-card__title{% if style == 'overlay' %} h5{%else %} paragraph{% endif %}">
       {{- resource.title -}}
-    </h4>
+    </p>
 
     {% if resource_type == 'product' %}
       {% render 'price', product_resource: resource, show_unit_price: true %}
@@ -179,6 +180,18 @@
     aspect-ratio: var(--resource-card-aspect-ratio, auto);
     border-radius: var(--resource-card-corner-radius);
     color: var(--color-foreground);
+  }
+
+  /* Misma tipografía que tenía como <h4> (especificidad 0: las clases .paragraph/.h5 siguen mandando). */
+  :where(.resource-card__title) {
+    font-family: var(--font-h4--family);
+    font-style: var(--font-h4--style);
+    font-weight: var(--font-h4--weight);
+    font-size: var(--font-h4--size);
+    letter-spacing: var(--font-h4--letter-spacing);
+    text-transform: var(--font-h4--case);
+    color: var(--color, var(--font-h4-color));
+    overflow-wrap: break-word;
   }
 
   .resource-card__title {

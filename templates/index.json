@@ -2341,6 +2341,111 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "ie_home_guide": {
+      "type": "ie-home-guide",
+      "blocks": {
+        "criterion_1": {
+          "type": "criterion",
+          "settings": {
+            "title": "Uso previsto",
+            "text": "Vivir todo el año, trabajar, guardar o disfrutar del exterior. El uso condiciona el aislamiento, las instalaciones y la documentación técnica necesaria."
+          }
+        },
+        "criterion_2": {
+          "type": "criterion",
+          "settings": {
+            "title": "Parcela y normativa",
+            "text": "Clasificación del suelo, distancias a linderos, accesos y ordenanza municipal. Conviene verificarlos con el ayuntamiento antes de elegir modelo."
+          }
+        },
+        "criterion_3": {
+          "type": "criterion",
+          "settings": {
+            "title": "Alcance del precio",
+            "text": "Kit, suministro con montaje o terminación completa no son precios equivalentes. Para comparar propuestas, comprueba que incluyen las mismas partidas."
+          }
+        },
+        "criterion_4": {
+          "type": "criterion",
+          "settings": {
+            "title": "Base, transporte y montaje",
+            "text": "La base de apoyo, el acceso del vehículo, la descarga y el montaje forman parte del coste final de cualquier casa, caseta o estructura de jardín."
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué diferencia hay entre una vivienda y una caseta de madera?",
+            "answer": "<p>El uso. Una vivienda debe cumplir los requisitos de habitabilidad y, con carácter general, requiere proyecto y licencia. Una caseta o un estudio de jardín no equivale por defecto a una vivienda: su uso depende de la normativa urbanística, del proyecto y de las prestaciones justificadas.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué sistema constructivo es mejor?",
+            "answer": "<p>No hay un sistema universalmente mejor. Sistema Europeo, Entramado Ligero y Sistema SIP se eligen según el uso, la ubicación, la envolvente, el montaje y el presupuesto. Las prestaciones se verifican para cada modelo concreto.</p>",
+            "link_label": "Comparar sistemas",
+            "link": "/pages/timber-building-systems"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Qué incluye el precio «desde»?",
+            "answer": "<p>Es el precio de partida del modelo en su configuración de referencia. Base, transporte, montaje, proyecto, licencias e instalaciones solo están incluidos cuando la ficha o la propuesta lo indican.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Necesito licencia?",
+            "answer": "<p>Depende del producto, del municipio, de las dimensiones y del uso. Una vivienda requiere, con carácter general, proyecto y licencia; para casetas, pérgolas, porches y cenadores hay que consultar la ordenanza municipal.</p>",
+            "link_label": "Proyectos y licencias",
+            "link": "/pages/project-management-permits"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Os encargáis del montaje?",
+            "answer": "<p>Podemos coordinar la base, el transporte y el montaje según el producto y la ubicación. El alcance concreto se define en cada propuesta.</p>",
+            "link_label": "Ver servicios",
+            "link": "/pages/services"
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Tarima de madera natural o composite WPC?",
+            "answer": "<p>Depende del uso, del aspecto que buscas y del mantenimiento que quieres asumir. Compara especies y perfiles de la tarima natural Natura con los diseños y acabados de la tarima composite WPC ProTech.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "criterion_1",
+        "criterion_2",
+        "criterion_3",
+        "criterion_4",
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6"
+      ],
+      "settings": {
+        "eyebrow": "Antes de pedir presupuesto",
+        "heading": "Cómo elegir con criterio",
+        "intro": "Cuatro aspectos que conviene revisar antes de comparar modelos y propuestas, sea una vivienda, una caseta o una estructura de jardín.",
+        "faq_heading": "Preguntas frecuentes"
+      }
     }
   },
   "order": [
@@ -2352,6 +2457,7 @@
     "product_list_BthVCC",
     "product_list_UxqtqJ",
     "ie_home_systems",
+    "ie_home_guide",
     "section_paBGRU",
     "section_aAqjjb"
   ]

@@ -1,0 +1,18 @@
+/* Home · Cómo elegir: criterios y preguntas visibles. Hereda intro y tipografía de ie-home-systems.css. */
+.ie-home-guide { background:#f6f6f2; }
+.ie-home-guide__criteria { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px,1.8vw,24px); margin:0; padding:0; list-style:none; }
+.ie-home-guide__criterion { padding:clamp(20px,2vw,26px); border:1px solid #dfe5d9; border-radius:16px; background:#fff; }
+.ie-home-guide__criterion h3 { margin:0 0 10px; font-family:"Source Serif 4",Georgia,serif; font-size:clamp(1.3rem,1.5vw,1.5rem); font-weight:500; letter-spacing:-.02em; line-height:1.2; color:#243129; }
+.ie-home-guide__criterion p { margin:0; font-size:.94rem; line-height:1.65; color:#536055; }
+.ie-home-guide__faq { display:grid; grid-template-columns:.32fr .68fr; gap:clamp(20px,3vw,48px); margin-top:clamp(36px,4vw,56px); padding-top:clamp(28px,3vw,40px); border-top:1px solid #dfe5d9; }
+.ie-home-guide__faq-title { margin:0; font-family:"Source Serif 4",Georgia,serif; font-size:clamp(1.6rem,2vw,2rem); font-weight:500; letter-spacing:-.02em; line-height:1.15; color:#243129; }
+.ie-home-guide__faq-list { display:grid; gap:0; margin:0; }
+.ie-home-guide__faq-item { padding:18px 0; border-bottom:1px solid #e3e8dd; }
+.ie-home-guide__faq-item:first-child { padding-top:0; }
+.ie-home-guide__faq-item dt { margin:0 0 6px; font-weight:700; font-size:1rem; line-height:1.45; color:#243129; }
+.ie-home-guide__faq-item dd { margin:0; font-size:.95rem; line-height:1.68; color:#536055; }
+.ie-home-guide__faq-item dd p { margin:0; }
+.ie-home-guide__faq-item dd a { display:inline-flex; gap:6px; margin-top:8px; font-weight:700; color:#365f39; text-decoration:none; }
+.ie-home-guide__faq-item dd a:hover { text-decoration:underline; text-underline-offset:4px; }
+@media (max-width:980px) { .ie-home-guide__criteria { grid-template-columns:repeat(2,minmax(0,1fr)); } .ie-home-guide__faq { grid-template-columns:1fr; } }
+@media (max-width:600px) { .ie-home-guide__criteria { grid-template-columns:1fr; } }

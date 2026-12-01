@@ -1,6 +1,3 @@
-{%- if request.page_type == 'index' and block.id == 'text_MggaYr' -%}
-  {%- capture ie_home_hero_text -%}<p><strong>IDEAS EXTERIORES · CASAS, TARIMAS Y CONSTRUCCIÓN EN MADERA</strong></p><h1>Casas de madera prefabricadas, tarimas y soluciones para exterior</h1><p>Compara casas y casetas prefabricadas, pérgolas, porches, cenadores y tarima exterior de madera natural o WPC. Trabajamos con sistema europeo, entramado ligero y panel SIP, con modelos, acabados y alcance de suministro o montaje definidos antes del presupuesto.</p>{%- endcapture -%}
-{%- endif -%}
 {%- doc -%}
   Intended for use in a block similar to the text block.
 
@@ -11,7 +8,7 @@
 {%- enddoc -%}
 
 {% liquid
-  assign ie_visible_text = ie_home_hero_text | default: block.settings.text
+  assign ie_visible_text = block.settings.text
   assign plain_text = ie_visible_text | strip_newlines | strip_html | strip
   assign text_width = width | default: block.settings.width
 

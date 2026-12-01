@@ -1,0 +1,105 @@
+{{ 'ie-home-systems.css' | asset_url | stylesheet_tag }}
+{{ 'ie-home-guide.css' | asset_url | stylesheet_tag }}
+
+{%- assign ie_criteria = section.blocks | where: 'type', 'criterion' -%}
+{%- assign ie_faqs = section.blocks | where: 'type', 'faq' -%}
+
+<section class="ie-home-systems ie-home-guide" id="como-elegir" aria-labelledby="ie-home-guide-title-{{ section.id }}">
+  <div class="page-width">
+    <div class="ie-home-systems__intro">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="ie-home-systems__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        <h2 id="ie-home-guide-title-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+      </div>
+      {%- if section.settings.intro != blank -%}
+        <p>{{ section.settings.intro | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    {%- if ie_criteria.size > 0 -%}
+      <ul class="ie-home-guide__criteria" role="list">
+        {%- for block in ie_criteria -%}
+          <li class="ie-home-guide__criterion" {{ block.shopify_attributes }}>
+            <h3>{{ block.settings.title | escape }}</h3>
+            <p>{{ block.settings.text | escape }}</p>
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+
+    {%- if ie_faqs.size > 0 -%}
+      <div class="ie-home-guide__faq">
+        {%- if section.settings.faq_heading != blank -%}
+          <h3 class="ie-home-guide__faq-title">{{ section.settings.faq_heading | escape }}</h3>
+        {%- endif -%}
+        <dl class="ie-home-guide__faq-list">
+          {%- for block in ie_faqs -%}
+            <div class="ie-home-guide__faq-item" {{ block.shopify_attributes }}>
+              <dt>{{ block.settings.question | escape }}</dt>
+              <dd>
+                {{ block.settings.answer }}
+                {%- if block.settings.link_label != blank and block.settings.link != blank -%}
+                  <a href="{{ block.settings.link }}">{{ block.settings.link_label | escape }} <span aria-hidden="true">↗</span></a>
+                {%- endif -%}
+              </dd>
+            </div>
+          {%- endfor -%}
+        </dl>
+      </div>
+
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {%- for block in ie_faqs -%}
+              {
+                "@type": "Question",
+                "name": {{ block.settings.question | json }},
+                "acceptedAnswer": { "@type": "Answer", "text": {{ block.settings.answer | strip_html | strip | json }} }
+              }{% unless forloop.last %},{% endunless %}
+            {%- endfor -%}
+          ]
+        }
+      </script>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "IE · Home · Cómo elegir",
+  "tag": "div",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Antes de pedir presupuesto" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Cómo elegir con criterio" },
+    { "type": "textarea", "id": "intro", "label": "Introducción" },
+    { "type": "text", "id": "faq_heading", "label": "Título de preguntas", "default": "Preguntas frecuentes" }
+  ],
+  "blocks": [
+    {
+      "type": "criterion",
+      "name": "Criterio",
+      "limit": 6,
+      "settings": [
+        { "type": "text", "id": "title", "label": "Título" },
+        { "type": "textarea", "id": "text", "label": "Texto" }
+      ]
+    },
+    {
+      "type": "faq",
+      "name": "Pregunta",
+      "limit": 8,
+      "settings": [
+        { "type": "text", "id": "question", "label": "Pregunta" },
+        { "type": "richtext", "id": "answer", "label": "Respuesta" },
+        { "type": "text", "id": "link_label", "label": "Enlace · texto" },
+        { "type": "url", "id": "link", "label": "Enlace · URL" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "IE · Home · Cómo elegir" }]
+}
+{% endschema %}
