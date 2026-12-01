@@ -73,6 +73,9 @@
           {%- for p in collection.products -%}
             {%- liquid
               assign p_name = p.title | split: ' (' | first
+              if section.settings.card_kicker != blank and p_name contains section.settings.card_kicker
+                assign p_name = p_name | remove_first: section.settings.card_kicker | strip
+              endif
               assign p_sub = blank
               if p.title contains ' ('
                 assign p_sub = p.title | split: ' (' | last | remove: ')' | replace: 'M x', ' m x' | replace: ' x ', ' × ' | replace: '.', ','
@@ -309,7 +312,7 @@
     {"type": "text", "id": "models_eyebrow", "label": "Antetítulo", "default": "Modelos"},
     {"type": "text", "id": "models_heading", "label": "Título", "default": "Elige el modelo"},
     {"type": "textarea", "id": "models_intro", "label": "Introducción"},
-    {"type": "text", "id": "card_kicker", "label": "Antetítulo de tarjeta"},
+    {"type": "text", "id": "card_kicker", "label": "Antetítulo de tarjeta", "info": "Si el nombre del producto empieza por este texto, se omite en el nombre para no repetirlo."},
     {"type": "text", "id": "card_cta", "label": "Texto de tarjeta", "default": "Ver el modelo"},
     {"type": "text", "id": "level_1_label", "label": "Nivel 1 (price_basic)", "default": "BASIC"},
     {"type": "text", "id": "level_2_label", "label": "Nivel 2 (price_standard)", "default": "STANDARD"},

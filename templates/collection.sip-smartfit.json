@@ -1,4 +1,4 @@
-/* /collections/sip-smartfit-sheds · Casetas · Sistema SIP SmartFit. Sección ie-model-collection (sin quick-add: modelos bajo presupuesto). */
+/* /collections/sip-smartfit-sheds · Casetas · Sistema SIP SmartFit. Generado por scripts/build-sip-range-collections.py: editar allí, no aquí. */
 {
   "sections": {
     "main": {
@@ -132,7 +132,7 @@
           "type": "criterion",
           "settings": {
             "title": "Uso previsto",
-            "text": "Para almacenaje basta con BASIC. Si vas a usarla como taller o estudio, valora STANDARD: añade aislamiento interior en muros y cubierta."
+            "text": "Para almacenaje o uso ocasional basta con BASIC. Si vas a trabajar o pasar tiempo dentro, valora STANDARD: añade aislamiento interior en muros y cubierta."
           }
         },
         "criterion_02": {
@@ -159,31 +159,31 @@
         "alternative_01": {
           "type": "alternative",
           "settings": {
-            "index": "01 · Más compacto",
+            "index": "01 · Gama compacta",
             "title": "Casetas · Sistema SIP CompactKit",
             "text": "Kits de 3,5 × 3 m y 4 × 3 m para almacenaje o un espacio auxiliar pequeño.",
             "link": "/collections/sip-compactkit-sheds",
-            "label": "Ver casetas CompactKit"
+            "label": "Ver CompactKit"
           }
         },
         "alternative_02": {
           "type": "alternative",
           "settings": {
-            "index": "02 · Más amplio",
+            "index": "02 · Gama amplia",
             "title": "Estudios y oficinas · Sistema SIP MaxSpace",
-            "text": "Módulos de 6 × 4 m pensados para teletrabajo o despacho de uso diario.",
+            "text": "Módulos de 6 × 4 m para teletrabajo o despacho de uso diario.",
             "link": "/collections/sip-maxspace-studios-and-offices",
-            "label": "Ver estudios y oficinas"
+            "label": "Ver MaxSpace"
           }
         },
         "alternative_03": {
           "type": "alternative",
           "settings": {
-            "index": "03 · Madera maciza",
-            "title": "Minicasas y cabañas · Sistema Europeo",
-            "text": "Cabañas en kit de perfiles de madera maciza para ocio o uso estacional.",
-            "link": "/collections/european-timber-mini-houses-and-cabins",
-            "label": "Ver minicasas y cabañas"
+            "index": "03 · Técnica",
+            "title": "Sistema SIP",
+            "text": "Cómo funciona el panel SIP y cuándo encaja.",
+            "link": "/pages/sip-panels-system",
+            "label": "Ver el sistema"
           }
         },
         "faq_01": {
@@ -203,14 +203,14 @@
         "faq_03": {
           "type": "faq",
           "settings": {
-            "question": "¿Qué diferencia hay entre SmartFit, CompactKit y MaxSpace?",
-            "answer": "Las tres gamas usan Sistema SIP y cambian de tamaño: CompactKit de 3,5 × 3 m y 4 × 3 m, SmartFit de 4,5 × 3,5 m y MaxSpace de 6 × 4 m, pensado para estudio u oficina."
+            "question": "¿Qué diferencia hay entre CompactKit, SmartFit y MaxSpace?",
+            "answer": "Las tres gamas usan Sistema SIP y los mismos niveles de acabado; cambia el tamaño: CompactKit de 3,5 × 3 m y 4 × 3 m, SmartFit de 4,5 × 3,5 m y MaxSpace de 6 × 4 m, pensado para estudio u oficina."
           }
         },
         "faq_04": {
           "type": "faq",
           "settings": {
-            "question": "¿Necesito licencia para instalar una caseta?",
+            "question": "¿Necesito licencia para instalarlo?",
             "answer": "Depende del municipio, de las dimensiones, de la posición en la parcela y del uso. Consulta la ordenanza municipal antes de comprar."
           }
         },
@@ -219,6 +219,13 @@
           "settings": {
             "question": "¿Se puede comprar directamente online?",
             "answer": "No. Son modelos bajo presupuesto: el importe final depende del nivel, la ubicación, la base y el montaje. Solicita presupuesto indicando el modelo elegido."
+          }
+        },
+        "faq_06": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Puedo usarlo como vivienda?",
+            "answer": "No automáticamente. Una caseta o un estudio de jardín no equivale a una vivienda: el uso residencial depende de la normativa urbanística, del proyecto y de las prestaciones justificadas."
           }
         }
       },
@@ -252,20 +259,21 @@
         "faq_02",
         "faq_03",
         "faq_04",
-        "faq_05"
+        "faq_05",
+        "faq_06"
       ],
       "settings": {
-        "eyebrow": "Casetas de madera · Casetas modulares de jardín",
+        "eyebrow": "Gamas SIP de jardín · Gama media",
         "heading": "Casetas · Sistema SIP SmartFit",
-        "lead": "<p>Casetas SIP SmartFit de 4,5 × 3,5 m como espacio auxiliar de jardín: taller, almacenaje o un pequeño estudio. Seis diseños sobre la misma huella y dos niveles de acabado, BASIC y STANDARD, para comparar con el mismo alcance.</p>",
+        "lead": "<p>Casetas SIP SmartFit de 4,5 × 3,5 m para taller, almacenaje o un estudio ocasional en el jardín. Seis diseños y dos niveles de acabado, BASIC y STANDARD, con el mismo alcance para compararlos.</p>",
         "primary_label": "Ver modelos",
         "secondary_label": "Pedir presupuesto",
         "contact_link": "/pages/contact-ideas-exteriores",
-        "footprint_label": "Huella",
+        "footprint_label": "Medidas",
         "footprint_value": "4,5 × 3,5 m",
         "models_eyebrow": "Modelos",
-        "models_heading": "Seis diseños, una misma huella",
-        "models_intro": "Los seis modelos comparten dimensiones, sistema y niveles de acabado. Cambia el diseño de cada caseta: revisa imágenes y detalle en su ficha.",
+        "models_heading": "Seis diseños de 4,5 × 3,5 m",
+        "models_intro": "Todos comparten Sistema SIP y niveles de acabado; cambia el diseño de cada modelo. Revisa imágenes y detalle en su ficha.",
         "card_kicker": "SIP SmartFit",
         "card_cta": "Ver el modelo",
         "level_1_label": "BASIC",
@@ -280,10 +288,10 @@
         "scope_intro": "Lo que no está incluido debe presupuestarse aparte o resolverse en obra antes de comparar precios.",
         "guide_eyebrow": "Antes de elegir",
         "guide_heading": "Lo que conviene revisar primero",
-        "guide_intro": "Una caseta modular puede servir para guardar o para trabajar: el uso decide el nivel de aislamiento, la base y las instalaciones.",
-        "alternatives_eyebrow": "Otras opciones",
-        "alternatives_heading": "¿Buscas otro tamaño?",
-        "alternatives_intro": "Si necesitas una caseta más pequeña o un estudio para uso diario, estas familias encajan mejor.",
+        "guide_intro": "El uso previsto decide el nivel de acabado, la base y las instalaciones. Revisa estos puntos antes de comparar precios.",
+        "alternatives_eyebrow": "Otras gamas",
+        "alternatives_heading": "Otras gamas SIP de jardín",
+        "alternatives_intro": "Las tres gamas comparten sistema y niveles de acabado; cambian el tamaño y el uso al que se orientan.",
         "faq_eyebrow": "Preguntas frecuentes",
         "faq_heading": "Dudas habituales antes de presupuestar",
         "cta_eyebrow": "Siguiente paso",
