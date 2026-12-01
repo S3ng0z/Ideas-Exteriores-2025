@@ -15,7 +15,7 @@
         "family_01": {
           "type": "page_family",
           "settings": {
-            "link": "/pages/timber-homes-and-modules",
+            "link": "/pages/timber-homes",
             "image": "shopify://shop_images/BURGAS_1.png",
             "kicker": "01 · Habitar",
             "title": "Viviendas de madera",
@@ -82,7 +82,7 @@
             "index": "01 · Vivir",
             "title": "Una casa para vivir o descansar",
             "text": "Vivienda habitual o segunda residencia en Sistema Europeo, Entramado Ligero o Sistema SIP.",
-            "link_1": "/pages/timber-homes-and-modules",
+            "link_1": "/pages/timber-homes",
             "label_1": "Viviendas de madera"
           }
         },
@@ -94,7 +94,7 @@
             "text": "Almacenaje, taller, estudio, una cabaña de temporada o un espacio para la zona de piscina.",
             "link_1": "/pages/wooden-sheds-and-outbuildings",
             "label_1": "Casetas de madera",
-            "link_2": "/pages/timber-homes-and-modules",
+            "link_2": "/pages/timber-homes",
             "label_2": "Viviendas de madera (estudios y oficinas)"
           }
         },

@@ -7,7 +7,7 @@
         "family_01": {
           "type": "page_family",
           "settings": {
-            "link": "/pages/bespoke-wooden-pergolas",
+            "link": "/pages/wooden-pergolas",
             "image": "shopify://shop_images/pergola_003.png",
             "kicker": "01 · Sombra",
             "title": "Pérgolas · Madera a medida",
@@ -24,7 +24,7 @@
         "family_02": {
           "type": "page_family",
           "settings": {
-            "link": "/pages/bespoke-wooden-porches",
+            "link": "/pages/wooden-porches",
             "image": "shopify://shop_images/porche_001.png",
             "kicker": "02 · Vivienda",
             "title": "Porches · Madera a medida",
@@ -85,9 +85,9 @@
             "index": "01 · Sombra",
             "title": "Sombra y refugio junto a la casa",
             "text": "Una pérgola da sombra; un porche prolonga la vivienda con una cubierta estanca. Si quieres protegerte de la lluvia, la cubierta debe diseñarse como tal.",
-            "link_1": "/pages/bespoke-wooden-pergolas",
+            "link_1": "/pages/wooden-pergolas",
             "label_1": "Pérgolas · Madera a medida",
-            "link_2": "/pages/bespoke-wooden-porches",
+            "link_2": "/pages/wooden-porches",
             "label_2": "Porches · Madera a medida"
           }
         },
@@ -99,7 +99,7 @@
             "text": "Un cenador exento crea una estancia independiente sin apoyarse en la fachada. Revisa medidas, base de apoyo y anclajes.",
             "family_1": "wooden-gazebos",
             "label_1": "Cenadores · Madera",
-            "link_2": "/pages/bespoke-wooden-pergolas",
+            "link_2": "/pages/wooden-pergolas",
             "label_2": "Pérgolas · Madera a medida"
           }
         },
