@@ -1,4 +1,12 @@
-/* Hub exclusivo de /pages/timber-homes-and-modules (Viviendas en madera). Fuentes: colecciones Shopify. */
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -43,7 +51,7 @@
         "family_04": {
           "type": "family",
           "settings": {
-            "family": "sip-offices-and-studios",
+            "family": "sip-maxspace-studios-and-offices",
             "kicker": "04 · Trabajo y estudio",
             "title": "Estudios y oficinas · Sistema SIP",
             "description": "Módulos SIP MaxSpace de 6 × 4 m para teletrabajo, estudio o despacho en el jardín. Tres distribuciones sobre una misma huella.",
@@ -83,7 +91,7 @@
             "index": "03 · Trabajo en casa",
             "title": "Oficina o estudio en el jardín",
             "text": "Un módulo independiente para teletrabajo, estudio o consulta. Revisa la base de apoyo, las instalaciones necesarias y el trámite municipal aplicable.",
-            "family_1": "sip-offices-and-studios",
+            "family_1": "sip-maxspace-studios-and-offices",
             "label_1": "Estudios y oficinas · Sistema SIP"
           }
         },

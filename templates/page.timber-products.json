@@ -1,4 +1,12 @@
-/* Hub raíz /pages/timber-products (Productos). Sección ie-timber-homes-hub, compartida con Viviendas, Casetas y Estructuras de jardín. */
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -18,7 +26,7 @@
               "european-timber-houses",
               "light-frame-houses",
               "sip-panel-houses",
-              "sip-offices-and-studios"
+              "sip-maxspace-studios-and-offices"
             ],
             "fact_label": "Familias",
             "surface_override": "4",
@@ -62,9 +70,9 @@
               "wpc-decking"
             ],
             "models_suffix": "+ a medida",
-            "price_label": "Según solución",
             "fact_label": "Familias",
             "surface_override": "5",
+            "price_label": "Según solución",
             "cta_label": "Ver estructuras"
           }
         },
@@ -276,9 +284,9 @@
         "compare_eyebrow": "Comparativa rápida",
         "compare_heading": "Los tipos de producto, lado a lado",
         "compare_intro": "Una vista rápida para orientarte. Dentro de cada tipo encontrarás la comparativa detallada de sus familias.",
+        "compare_note": "¿Quieres entender cómo se construye cada producto?",
         "system_heading": "Materiales y sistemas",
         "fact_heading": "Familias",
-        "compare_note": "¿Quieres entender cómo se construye cada producto?",
         "systems_link": "/pages/timber-building-systems",
         "systems_link_label": "Ver sistemas constructivos",
         "alternatives_eyebrow": "Más información",
