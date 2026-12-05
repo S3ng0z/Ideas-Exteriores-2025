@@ -1,0 +1,32 @@
+/* IE · Panel SIP · ficha de modelo (product.panel-sip-enhance)
+   Extiende ie-eu-model.css: mismos tokens "Natural Precision", sin redefinir el sistema. */
+
+/* Datos clave */
+.ie-sip .ie-sip-metric__detail{display:block;margin-top:2px;font-size:.78rem;line-height:1.35;color:var(--eu-muted)}
+.ie-sip .ie-sip-metric--wide{grid-column:1/-1}
+
+/* Configuraciones */
+.ie-sip-tiers{display:grid;grid-template-columns:repeat(var(--sip-tiers,3),minmax(0,1fr));gap:24px}
+.ie-sip-tier{display:flex;flex-direction:column}
+.ie-sip-tier.is-entry{border-color:var(--eu-forest)}
+.ie-sip-tier__price{margin-top:16px!important;padding-top:16px;border-top:1px solid var(--eu-border);color:var(--eu-muted)!important;font-size:.9rem}
+.ie-sip-tier__price strong{display:block;margin-top:2px;color:var(--eu-ink);font-family:var(--eu-serif);font-weight:500;font-size:1.9rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.ie-sip-tier__summary{font-size:.95rem;line-height:1.55}
+
+/* Comparativa de alcance */
+.ie-sip-matrix{margin-top:56px}
+.ie-sip-matrix__scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.ie-sip-matrix__scroll:focus-visible{outline:2px solid var(--eu-forest);outline-offset:3px}
+.ie-sip-matrix__table{min-width:640px;background:var(--eu-white)}
+.ie-sip-matrix__table th[scope="row"]{font-weight:600}
+.ie-sip-matrix__table .is-tier{width:19%;text-align:center}
+.ie-sip-matrix__table thead .is-tier{font-size:.84rem}
+.ie-sip-matrix__none{color:var(--eu-muted)}
+
+@media (max-width:989px){
+  .ie-sip-tiers{grid-template-columns:1fr}
+}
+@media (max-width:749px){
+  .ie-sip-matrix{margin-top:40px}
+  .ie-sip-tier__price strong{font-size:1.6rem}
+}

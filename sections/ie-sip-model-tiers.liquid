@@ -1,0 +1,135 @@
+{% comment %}
+  IE · Panel SIP · configuraciones del modelo y comparativa de alcance (product.panel-sip-enhance).
+  Tarjetas: una por variante del producto (precio = precio de la variante, única fuente de verdad).
+    custom.sip_tiers (json, opcional) enriquece cada tarjeta por título de variante:
+    {"tiers":[{"variant":"Kit estructural","kicker":"Configuración 1","summary":"…"}],"note":"…"}
+  Comparativa: partidas comunes a la línea SIP, editables por bloques (situación por configuración 1·2·3).
+{% endcomment %}
+{% liquid
+  assign tiers_data = product.metafields.custom.sip_tiers.value
+  assign has_variants = false
+  if product.variants.size > 1
+    assign has_variants = true
+  endif
+  assign tier_count = product.variants.size | at_most: 3
+  assign labels = 'included:Incluido|service:Presupuestable|none:—' | split: '|'
+%}
+{% if has_variants or section.blocks.size > 0 %}
+{{ 'ie-eu-model.css' | asset_url | stylesheet_tag }}
+{{ 'ie-sip-model.css' | asset_url | stylesheet_tag }}
+<section class="ie-eu ie-sip ie-eu--bone ie-eu__section" id="configuraciones" aria-labelledby="ie-sip-tiers-{{ section.id }}">
+  <div class="ie-eu__wrap">
+    <header class="ie-eu__head">
+      <div>
+        <p class="ie-eu__eyebrow">{{ section.settings.eyebrow }}</p>
+        <h2 id="ie-sip-tiers-{{ section.id }}">{{ section.settings.heading | replace: '[modelo]', product.title }}</h2>
+      </div>
+      {% if section.settings.intro != blank %}<p class="ie-eu__lead">{{ section.settings.intro }}</p>{% endif %}
+    </header>
+
+    {% if has_variants %}
+      <div class="ie-sip-tiers" style="--sip-tiers: {{ tier_count }}">
+        {% for variant in product.variants limit: 3 %}
+          {%- liquid
+            assign tier = nil
+            for t in tiers_data.tiers
+              if t.variant == variant.title
+                assign tier = t
+              endif
+            endfor
+            assign kicker = 'Configuración ' | append: forloop.index
+            if tier.kicker != blank
+              assign kicker = tier.kicker
+            endif
+          -%}
+          <article class="ie-eu-card ie-sip-tier{% if forloop.first %} is-entry{% endif %}">
+            <p class="ie-eu-card__kicker">{{ kicker | escape }}</p>
+            <h3>{{ variant.title | escape }}</h3>
+            <p class="ie-sip-tier__price">{% if forloop.first %}Desde {% endif %}<strong>{{ variant.price | money | remove: '€' | strip }} €</strong></p>
+            {% if tier.summary != blank %}<p class="ie-sip-tier__summary">{{ tier.summary | escape }}</p>{% endif %}
+          </article>
+        {% endfor %}
+      </div>
+      {% assign tiers_note = tiers_data.note | default: section.settings.price_note %}
+      {% if tiers_note != blank %}<p class="ie-eu__note">{{ tiers_note | escape }}</p>{% endif %}
+    {% endif %}
+
+    {% if section.blocks.size > 0 %}
+      <div class="ie-sip-matrix">
+        <div class="ie-eu-legend" aria-label="Leyenda">
+          <span><span class="ie-eu__chip ie-eu__chip--included">Incluido</span> Forma parte de la configuración</span>
+          <span><span class="ie-eu__chip ie-eu__chip--service">Presupuestable</span> Se valora aparte en el presupuesto</span>
+        </div>
+        <div class="ie-sip-matrix__scroll" tabindex="0" role="region" aria-label="{{ section.settings.matrix_caption | escape }}">
+          <table class="ie-eu-table ie-sip-matrix__table">
+            <caption>{{ section.settings.matrix_caption }}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Partida</th>
+                {% if has_variants %}
+                  {% for variant in product.variants limit: 3 %}<th scope="col" class="is-tier">{{ variant.title | escape }}</th>{% endfor %}
+                {% else %}
+                  <th scope="col" class="is-tier">1</th><th scope="col" class="is-tier">2</th><th scope="col" class="is-tier">3</th>
+                {% endif %}
+              </tr>
+            </thead>
+            <tbody>
+              {% for block in section.blocks %}
+                <tr {{ block.shopify_attributes }}>
+                  <th scope="row">{{ block.settings.title }}{% if block.settings.text != blank %}<span class="ie-eu-specs__detail">{{ block.settings.text }}</span>{% endif %}</th>
+                  {% assign statuses = block.settings.tier_1 | append: ',' | append: block.settings.tier_2 | append: ',' | append: block.settings.tier_3 | split: ',' %}
+                  {% for st in statuses limit: tier_count %}
+                    <td class="is-tier">
+                      {% for pair in labels %}
+                        {%- assign kv = pair | split: ':' -%}
+                        {% if st == kv[0] %}
+                          {% if st == 'none' %}<span class="ie-sip-matrix__none" aria-label="No aplica">—</span>{% else %}<span class="ie-eu__chip ie-eu__chip--{{ st }}">{{ kv[1] }}</span>{% endif %}
+                        {% endif %}
+                      {% endfor %}
+                    </td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% if section.settings.matrix_note != blank %}<p class="ie-eu__note">{{ section.settings.matrix_note }}</p>{% endif %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "SIP · configuraciones",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Configuraciones" },
+    { "type": "text", "id": "heading", "label": "Título", "info": "[modelo] se sustituye por el nombre del producto.", "default": "Tres formas de construir [modelo]" },
+    { "type": "textarea", "id": "intro", "label": "Introducción", "default": "Cada configuración amplía el alcance de la anterior. Compara qué partidas incluye cada una antes de pedir presupuesto." },
+    { "type": "textarea", "id": "price_note", "label": "Nota de precios", "info": "Se sustituye por la nota de custom.sip_tiers si existe.", "default": "Importes orientativos. Impuestos, alcance contractual y plazos se confirman en el presupuesto." },
+    { "type": "text", "id": "matrix_caption", "label": "Título de la comparativa", "default": "Qué incluye cada configuración" },
+    { "type": "textarea", "id": "matrix_note", "label": "Nota de la comparativa", "default": "Solo forma parte del pedido lo que figura en el presupuesto aceptado. Proyecto técnico, licencias, acometidas y ejecución de terraza se valoran según la parcela." }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Partida",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Partida" },
+        { "type": "text", "id": "text", "label": "Detalle (opcional)" },
+        { "type": "select", "id": "tier_1", "label": "Configuración 1", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        ], "default": "included" },
+        { "type": "select", "id": "tier_2", "label": "Configuración 2", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        ], "default": "included" },
+        { "type": "select", "id": "tier_3", "label": "Configuración 3", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        ], "default": "included" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "SIP · configuraciones" }]
+}
+{% endschema %}

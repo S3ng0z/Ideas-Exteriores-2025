@@ -1,0 +1,173 @@
+{% comment %}
+  IE · Panel SIP · planta y distribución de referencia (product.panel-sip-enhance).
+  Vistas (file_reference, imagen), se muestran las que existan, con selector si hay más de una:
+    custom.sip_plan_image (planta baja acotada) · custom.sip_loft_image (altillo / planta alta) · custom.sip_layout_image (distribución amueblada)
+  custom.sip_plan_views (json, opcional): {"plan_label","loft_label","layout_label","plan_caption","loft_caption","layout_caption"}
+  custom.sip_rooms (json): {"rooms":[{"group":"Planta baja"},{"n":"1","name":"Salón-comedor-cocina","area":"48,20"},{"name":"Suma","area":"91,40","subtotal":true}],"exterior":[{"n":"T1","name":"Terraza","area":"59,00"}]}
+    Un recinto sin "area" muestra «—». "total" opcional pinta el pie de tabla.
+  custom.sip_plan_heading / custom.sip_plan_intro / custom.sip_plan_note sustituyen a los textos comunes.
+{% endcomment %}
+{% liquid
+  assign mf = product.metafields.custom
+  assign rooms = mf.sip_rooms.value
+  assign plan_img = mf.sip_plan_image.value
+  assign loft_img = mf.sip_loft_image.value
+  assign layout_img = mf.sip_layout_image.value
+  assign views = mf.sip_plan_views.value
+  assign plan_heading = mf.sip_plan_heading.value | default: section.settings.heading
+  assign plan_intro = mf.sip_plan_intro.value | default: section.settings.intro
+  assign plan_note = mf.sip_plan_note.value | default: section.settings.note
+  assign plan_label = views.plan_label | default: 'Planta baja'
+  assign loft_label = views.loft_label | default: 'Altillo'
+  assign layout_label = views.layout_label | default: 'Distribución amueblada'
+  assign plan_caption = views.plan_caption | default: section.settings.plan_caption
+  assign loft_caption = views.loft_caption | default: section.settings.plan_caption
+  assign layout_caption = views.layout_caption | default: section.settings.layout_caption
+  assign view_count = 0
+  assign first_view = ''
+  if plan_img != blank
+    assign view_count = view_count | plus: 1
+    assign first_view = 'plan'
+  endif
+  if loft_img != blank
+    assign view_count = view_count | plus: 1
+    if first_view == blank
+      assign first_view = 'loft'
+    endif
+  endif
+  if layout_img != blank
+    assign view_count = view_count | plus: 1
+    if first_view == blank
+      assign first_view = 'layout'
+    endif
+  endif
+  assign show_idx = false
+  for r in rooms.rooms
+    if r.n != blank
+      assign show_idx = true
+    endif
+  endfor
+  assign col_count = 2
+  if show_idx
+    assign col_count = 3
+  endif
+%}
+{% if rooms != blank or view_count > 0 %}
+{{ 'ie-eu-model.css' | asset_url | stylesheet_tag }}
+{{ 'ie-sip-model.css' | asset_url | stylesheet_tag }}
+<section class="ie-eu ie-sip ie-eu__section" id="planta" aria-labelledby="ie-sip-plan-{{ section.id }}">
+  <div class="ie-eu__wrap">
+    <header class="ie-eu__head">
+      <div>
+        <p class="ie-eu__eyebrow">{{ section.settings.eyebrow }}</p>
+        <h2 id="ie-sip-plan-{{ section.id }}">{{ plan_heading | escape }}</h2>
+      </div>
+      {% if plan_intro != blank %}<p class="ie-eu__lead">{{ plan_intro | escape }}</p>{% endif %}
+    </header>
+
+    <div class="ie-eu-plan__grid">
+      {% if view_count > 0 %}
+        <figure class="ie-eu-plan__figure" data-sip-plan>
+          {% if section.settings.figure_label != blank %}<p class="ie-eu-plan__label">{{ section.settings.figure_label | escape }}</p>{% endif %}
+          {% if view_count > 1 %}
+            <div class="ie-eu-plan__switch" role="group" aria-label="Vista del plano">
+              {% if plan_img != blank %}<button type="button" aria-pressed="{% if first_view == 'plan' %}true{% else %}false{% endif %}" data-sip-view="plan">{{ plan_label | escape }}</button>{% endif %}
+              {% if loft_img != blank %}<button type="button" aria-pressed="{% if first_view == 'loft' %}true{% else %}false{% endif %}" data-sip-view="loft">{{ loft_label | escape }}</button>{% endif %}
+              {% if layout_img != blank %}<button type="button" aria-pressed="{% if first_view == 'layout' %}true{% else %}false{% endif %}" data-sip-view="layout">{{ layout_label | escape }}</button>{% endif %}
+            </div>
+          {% endif %}
+          <div class="ie-eu-plan__media">
+            {% if plan_img != blank %}
+              {%- capture cls -%}{% if first_view != 'plan' %}is-hidden{% endif %}{%- endcapture -%}
+              {{ plan_img | image_url: width: 1800 | image_tag: loading: 'lazy', widths: '700, 1000, 1300, 1600, 1800', sizes: '(min-width: 990px) 56vw, 100vw', alt: plan_img.alt, data-sip-panel: 'plan', class: cls }}
+            {% endif %}
+            {% if loft_img != blank %}
+              {%- capture cls -%}{% if first_view != 'loft' %}is-hidden{% endif %}{%- endcapture -%}
+              {{ loft_img | image_url: width: 1800 | image_tag: loading: 'lazy', widths: '700, 1000, 1300, 1600, 1800', sizes: '(min-width: 990px) 56vw, 100vw', alt: loft_img.alt, data-sip-panel: 'loft', class: cls }}
+            {% endif %}
+            {% if layout_img != blank %}
+              {%- capture cls -%}{% if first_view != 'layout' %}is-hidden{% endif %}{%- endcapture -%}
+              {{ layout_img | image_url: width: 1800 | image_tag: loading: 'lazy', widths: '700, 1000, 1300, 1600, 1800', sizes: '(min-width: 990px) 56vw, 100vw', alt: layout_img.alt, data-sip-panel: 'layout', class: cls }}
+            {% endif %}
+          </div>
+          <figcaption data-sip-caption data-plan="{{ plan_caption | escape }}" data-loft="{{ loft_caption | escape }}" data-layout="{{ layout_caption | escape }}">
+            {%- case first_view -%}
+              {%- when 'plan' -%}{{ plan_caption | escape }}
+              {%- when 'loft' -%}{{ loft_caption | escape }}
+              {%- else -%}{{ layout_caption | escape }}
+            {%- endcase -%}
+          </figcaption>
+        </figure>
+      {% endif %}
+
+      {% if rooms != blank %}
+        <div>
+          <table class="ie-eu-table">
+            <caption>Recintos de {{ product.title | escape }}</caption>
+            <thead>
+              <tr>{% if show_idx %}<th scope="col" class="is-idx">Nº</th>{% endif %}<th scope="col">Espacio</th><th scope="col" class="is-num">Superficie</th></tr>
+            </thead>
+            <tbody>
+              {% for room in rooms.rooms %}
+                {% if room.group != blank %}
+                  <tr class="is-group"><th scope="colgroup" colspan="{{ col_count }}">{{ room.group }}</th></tr>
+                {% elsif room.subtotal %}
+                  <tr class="is-subtotal">{% if show_idx %}<td></td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                {% else %}
+                  <tr>{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{% if room.area != blank %}{{ room.area }} m²{% else %}—{% endif %}</td></tr>
+                {% endif %}
+              {% endfor %}
+            </tbody>
+            {% if rooms.total != blank %}
+              <tfoot>
+                <tr>{% if show_idx %}<td></td>{% endif %}<th scope="row">{{ rooms.total_label | default: 'Suma de recintos interiores' }}</th><td class="is-num">{{ rooms.total }} m²</td></tr>
+              </tfoot>
+            {% endif %}
+          </table>
+          {% if rooms.exterior.size > 0 %}
+            <table class="ie-eu-table ie-eu-table--follow">
+              <tbody>
+                {% for room in rooms.exterior %}
+                  <tr class="is-exterior">{% if show_idx %}<td class="is-idx">{{ room.n }}</td>{% endif %}<th scope="row">{{ room.name }}</th><td class="is-num">{{ room.area }} m²</td></tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          {% endif %}
+          {% if plan_note != blank %}<p class="ie-eu__note">{{ plan_note | escape }}</p>{% endif %}
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<script>
+  (() => {
+    const fig = document.querySelector('#shopify-section-{{ section.id }} [data-sip-plan]');
+    if (!fig) return;
+    const buttons = fig.querySelectorAll('[data-sip-view]');
+    const caption = fig.querySelector('[data-sip-caption]');
+    buttons.forEach((btn) => btn.addEventListener('click', () => {
+      const view = btn.dataset.sipView;
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      fig.querySelectorAll('[data-sip-panel]').forEach((img) => img.classList.toggle('is-hidden', img.dataset.sipPanel !== view));
+      if (caption) caption.textContent = caption.dataset[view];
+    }));
+  })();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "SIP · planta",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Planta y distribución" },
+    { "type": "text", "id": "heading", "label": "Título", "default": "Planta y distribución del modelo" },
+    { "type": "textarea", "id": "intro", "label": "Introducción", "default": "El plano muestra cómo se organizan los espacios de este modelo. Las modificaciones se estudian antes de fabricar y deben respetar los paneles y elementos estructurales." },
+    { "type": "text", "id": "figure_label", "label": "Etiqueta del plano", "default": "Plano de referencia" },
+    { "type": "text", "id": "plan_caption", "label": "Pie de los planos acotados", "default": "Plano de referencia. Cotas en milímetros, sin escala gráfica." },
+    { "type": "text", "id": "layout_caption", "label": "Pie de la distribución amueblada", "default": "Representación ilustrativa: mobiliario y equipamiento no incluidos." },
+    { "type": "textarea", "id": "note", "label": "Nota de superficies", "default": "Superficies rotuladas en el plano de referencia. No equivalen automáticamente a superficie útil o construida; la medición contractual se fija en el proyecto." }
+  ],
+  "presets": [{ "name": "SIP · planta" }]
+}
+{% endschema %}
