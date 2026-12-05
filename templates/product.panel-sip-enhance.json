@@ -302,7 +302,12 @@
     "docs": {
       "type": "ie-sip-model-docs",
       "settings": {
-        "intro": "Consulta la ficha de este modelo y los documentos comunes del sistema de panel SIP. Te ayudarán a conocer sus características, comprobar el alcance de cada configuración y preparar tu solicitud."
+        "intro": "Consulta la ficha de este modelo y los documentos comunes del sistema de panel SIP. Te ayudarán a conocer sus características, comprobar el alcance de cada configuración y preparar tu solicitud.",
+        "quality_url": "https://cdn.shopify.com/s/files/1/0921/0796/4760/files/Memoria_Calidades_Sistema_SIP.pdf?v=1796468375",
+        "guide_url": "https://cdn.shopify.com/s/files/1/0921/0796/4760/files/Guia_Compra_Suministro_Instalacion_Sistema_SIP.pdf?v=1796468375",
+        "sheet_text": "Distribución, superficies, volumen, fachadas y especificación del modelo.",
+        "quality_text": "Sistema constructivo, materiales, niveles BASIC, STANDARD y PASSIVE, cubiertas y mantenimiento.",
+        "guide_text": "Qué incluye el precio, modalidades de compra, entrega, montaje, responsabilidades y garantías."
       }
     },
     "faq": {
