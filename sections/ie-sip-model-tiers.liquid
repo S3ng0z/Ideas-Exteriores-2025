@@ -12,7 +12,7 @@
     assign has_variants = true
   endif
   assign tier_count = product.variants.size | at_most: 3
-  assign labels = 'included:Incluido|service:Presupuestable|none:—' | split: '|'
+  assign labels = 'included:Incluido|model:Según modelo|optional:Opcional|service:Según presupuesto|excluded:No incluido|none:—' | split: '|'
 %}
 {% if has_variants or section.blocks.size > 0 %}
 {{ 'ie-eu-model.css' | asset_url | stylesheet_tag }}
@@ -37,7 +37,7 @@
                 assign tier = t
               endif
             endfor
-            assign kicker = 'Configuración ' | append: forloop.index
+            assign kicker = section.settings.kicker_prefix | append: ' ' | append: forloop.index
             if tier.kicker != blank
               assign kicker = tier.kicker
             endif
@@ -57,8 +57,11 @@
     {% if section.blocks.size > 0 %}
       <div class="ie-sip-matrix">
         <div class="ie-eu-legend" aria-label="Leyenda">
-          <span><span class="ie-eu__chip ie-eu__chip--included">Incluido</span> Forma parte de la configuración</span>
-          <span><span class="ie-eu__chip ie-eu__chip--service">Presupuestable</span> Se valora aparte en el presupuesto</span>
+          <span><span class="ie-eu__chip ie-eu__chip--included">Incluido</span> Forma parte del nivel</span>
+          <span><span class="ie-eu__chip ie-eu__chip--model">Según modelo</span> Lo indica la ficha del modelo</span>
+          <span><span class="ie-eu__chip ie-eu__chip--optional">Opcional</span> Con coste adicional</span>
+          <span><span class="ie-eu__chip ie-eu__chip--service">Según presupuesto</span> Se concreta en el presupuesto</span>
+          <span><span class="ie-eu__chip ie-eu__chip--excluded">No incluido</span> No forma parte del suministro</span>
         </div>
         <div class="ie-sip-matrix__scroll" tabindex="0" role="region" aria-label="{{ section.settings.matrix_caption | escape }}">
           <table class="ie-eu-table ie-sip-matrix__table">
@@ -104,7 +107,8 @@
 {
   "name": "SIP · configuraciones",
   "settings": [
-    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Configuraciones" },
+    { "type": "text", "id": "eyebrow", "label": "Antetítulo", "default": "Niveles de equipamiento" },
+    { "type": "text", "id": "kicker_prefix", "label": "Prefijo de cada tarjeta", "default": "Nivel" },
     { "type": "text", "id": "heading", "label": "Título", "info": "[modelo] se sustituye por el nombre del producto.", "default": "Tres formas de construir [modelo]" },
     { "type": "textarea", "id": "intro", "label": "Introducción", "default": "Cada configuración amplía el alcance de la anterior. Compara qué partidas incluye cada una antes de pedir presupuesto." },
     { "type": "textarea", "id": "price_note", "label": "Nota de precios", "info": "Se sustituye por la nota de custom.sip_tiers si existe.", "default": "Importes orientativos. Impuestos, alcance contractual y plazos se confirman en el presupuesto." },
@@ -118,14 +122,14 @@
       "settings": [
         { "type": "text", "id": "title", "label": "Partida" },
         { "type": "text", "id": "text", "label": "Detalle (opcional)" },
-        { "type": "select", "id": "tier_1", "label": "Configuración 1", "options": [
-          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        { "type": "select", "id": "tier_1", "label": "Nivel 1", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "model", "label": "Según modelo" }, { "value": "optional", "label": "Opcional" }, { "value": "service", "label": "Según presupuesto" }, { "value": "excluded", "label": "No incluido" }, { "value": "none", "label": "No aplica (—)" }
         ], "default": "included" },
-        { "type": "select", "id": "tier_2", "label": "Configuración 2", "options": [
-          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        { "type": "select", "id": "tier_2", "label": "Nivel 2", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "model", "label": "Según modelo" }, { "value": "optional", "label": "Opcional" }, { "value": "service", "label": "Según presupuesto" }, { "value": "excluded", "label": "No incluido" }, { "value": "none", "label": "No aplica (—)" }
         ], "default": "included" },
-        { "type": "select", "id": "tier_3", "label": "Configuración 3", "options": [
-          { "value": "included", "label": "Incluido" }, { "value": "service", "label": "Presupuestable" }, { "value": "none", "label": "No aplica" }
+        { "type": "select", "id": "tier_3", "label": "Nivel 3", "options": [
+          { "value": "included", "label": "Incluido" }, { "value": "model", "label": "Según modelo" }, { "value": "optional", "label": "Opcional" }, { "value": "service", "label": "Según presupuesto" }, { "value": "excluded", "label": "No incluido" }, { "value": "none", "label": "No aplica (—)" }
         ], "default": "included" }
       ]
     }

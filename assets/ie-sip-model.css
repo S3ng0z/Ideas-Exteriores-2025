@@ -5,6 +5,10 @@
 .ie-sip .ie-sip-metric__detail{display:block;margin-top:2px;font-size:.78rem;line-height:1.35;color:var(--eu-muted)}
 .ie-sip .ie-sip-metric--wide{grid-column:1/-1}
 
+/* Chips propios de la comparativa SIP */
+.ie-sip .ie-eu__chip--model{background:var(--eu-bone);color:var(--eu-ink);border-color:var(--eu-border)}
+.ie-sip .ie-eu__chip--excluded{background:var(--eu-white);color:var(--eu-muted);border-color:var(--eu-border);border-style:dashed}
+
 /* Configuraciones */
 .ie-sip-tiers{display:grid;grid-template-columns:repeat(var(--sip-tiers,3),minmax(0,1fr));gap:24px}
 .ie-sip-tier{display:flex;flex-direction:column}

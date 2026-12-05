@@ -15,7 +15,7 @@
           "type": "summary",
           "settings": {
             "number": "02",
-            "label": "Configuraciones y alcance",
+            "label": "Niveles de equipamiento",
             "anchor": "configuraciones"
           }
         },
@@ -55,7 +55,9 @@
       "type": "ie-sip-model-showcase",
       "settings": {
         "quote_link": "/pages/contact-ideas-exteriores",
-        "thumb_limit": 4
+        "thumb_limit": 4,
+        "price_note": "Nivel BASIC en suministro de kit. Transporte, descarga, montaje y base se presupuestan aparte.",
+        "tiers_link_label": "Comparar BASIC, STANDARD y PASSIVE"
       }
     },
     "plan": {
@@ -68,8 +70,8 @@
         "r01": {
           "type": "row",
           "settings": {
-            "title": "Kit estructural SIP",
-            "text": "Paneles exteriores y tabiques SIP, madera estructural, vigas y correas",
+            "title": "Panel SIP de muro",
+            "text": "124 mm: OSB/3 + EPS 100 mm + OSB/3",
             "tier_1": "included",
             "tier_2": "included",
             "tier_3": "included"
@@ -78,8 +80,8 @@
         "r02": {
           "type": "row",
           "settings": {
-            "title": "Carpinterías",
-            "text": "PVC multicámara con doble vidrio y puerta de entrada de seguridad",
+            "title": "Madera estructural, uniones y estructura de cubierta",
+            "text": "",
             "tier_1": "included",
             "tier_2": "included",
             "tier_3": "included"
@@ -88,7 +90,7 @@
         "r03": {
           "type": "row",
           "settings": {
-            "title": "Planos de distribución",
+            "title": "Puertas y ventanas",
             "text": "",
             "tier_1": "included",
             "tier_2": "included",
@@ -98,7 +100,7 @@
         "r04": {
           "type": "row",
           "settings": {
-            "title": "Transporte peninsular y descarga",
+            "title": "Planos de despiece e instrucciones",
             "text": "",
             "tier_1": "included",
             "tier_2": "included",
@@ -108,8 +110,8 @@
         "r05": {
           "type": "row",
           "settings": {
-            "title": "Revestimiento exterior de fachada",
-            "text": "",
+            "title": "Aislamiento interior añadido",
+            "text": "Lana mineral",
             "tier_1": "none",
             "tier_2": "included",
             "tier_3": "included"
@@ -118,19 +120,19 @@
         "r06": {
           "type": "row",
           "settings": {
-            "title": "Aislamiento adicional",
-            "text": "",
+            "title": "Aislamiento exterior añadido",
+            "text": "Lana mineral en fachada ventilada",
             "tier_1": "none",
-            "tier_2": "included",
+            "tier_2": "none",
             "tier_3": "included"
           }
         },
         "r07": {
           "type": "row",
           "settings": {
-            "title": "Cubierta acabada",
+            "title": "Aislamiento de cubierta",
             "text": "",
-            "tier_1": "none",
+            "tier_1": "model",
             "tier_2": "included",
             "tier_3": "included"
           }
@@ -138,47 +140,47 @@
         "r08": {
           "type": "row",
           "settings": {
-            "title": "Montaje",
+            "title": "Control de vapor",
             "text": "",
-            "tier_1": "service",
-            "tier_2": "service",
+            "tier_1": "model",
+            "tier_2": "included",
             "tier_3": "included"
           }
         },
         "r09": {
           "type": "row",
           "settings": {
-            "title": "Cimentación",
-            "text": "",
-            "tier_1": "service",
-            "tier_2": "service",
+            "title": "Revestimiento exterior",
+            "text": "Madera tratada",
+            "tier_1": "model",
+            "tier_2": "included",
             "tier_3": "included"
           }
         },
         "r10": {
           "type": "row",
           "settings": {
-            "title": "Instalaciones",
+            "title": "Montaje",
             "text": "",
-            "tier_1": "service",
-            "tier_2": "service",
-            "tier_3": "included"
+            "tier_1": "optional",
+            "tier_2": "optional",
+            "tier_3": "service"
           }
         },
         "r11": {
           "type": "row",
           "settings": {
-            "title": "Acabados interiores",
-            "text": "Según memoria de calidades",
-            "tier_1": "service",
-            "tier_2": "service",
-            "tier_3": "included"
+            "title": "Base, instalaciones y acabados",
+            "text": "",
+            "tier_1": "excluded",
+            "tier_2": "excluded",
+            "tier_3": "service"
           }
         },
         "r12": {
           "type": "row",
           "settings": {
-            "title": "Equipamiento de cocina y sanitarios",
+            "title": "Transporte y descarga",
             "text": "",
             "tier_1": "service",
             "tier_2": "service",
@@ -200,12 +202,19 @@
         "r11",
         "r12"
       ],
-      "settings": {}
+      "settings": {
+        "heading": "Tres niveles de equipamiento para [modelo]",
+        "intro": "Los tres niveles parten del mismo panel. Cambian el aislamiento que se le añade, los acabados y el alcance de los trabajos.",
+        "matrix_caption": "Qué incluye cada nivel",
+        "matrix_note": "BASIC, STANDARD y PASSIVE son niveles de equipamiento, no certificaciones: PASSIVE no es una certificación Passivhaus ni implica una vivienda terminada. Solo forma parte del pedido lo que figura en el presupuesto aceptado."
+      }
     },
     "specs": {
       "type": "ie-sip-model-specs",
       "settings": {
-        "system_link": "/pages/sip-panels-system"
+        "system_link": "/pages/sip-panels-system",
+        "callout_title": "Vivir todo el año",
+        "callout_text": "Para un uso permanente conviene un nivel con aislamiento añadido en muros y cubierta, y un suelo aislado. El espesor necesario y el cumplimiento del Código Técnico se comprueban en el proyecto según la zona climática."
       }
     },
     "purchase": {
@@ -279,15 +288,15 @@
         "s08"
       ],
       "settings": {
-        "heading": "Del modelo a la vivienda",
-        "intro": "Antes de confirmar el pedido concretamos la configuración, la parcela, los accesos y los servicios. El presupuesto identifica el suministro y, si procede, los trabajos de montaje y sus responsables.",
-        "mode_a_title": "Suministro de kit",
-        "mode_a_text": "Kit estructural SIP con carpinterías y planos, transportado y descargado en parcela. El montaje lo organiza el cliente, por sus medios o con terceros, o puede presupuestarse aparte.",
-        "mode_b_title": "Vivienda montada",
-        "mode_b_text": "Cimentación, montaje, instalaciones y acabados según memoria, en la configuración que los incluye. Se confirma por escrito antes del pedido según ubicación, accesos y disponibilidad.",
-        "price_text": "Corresponde a la primera configuración del modelo. Las configuraciones superiores, las opciones y los servicios se valoran en el presupuesto, cuando se conocen la parcela y los accesos.",
-        "cost_items": "Proyecto técnico, licencias y tasas\nAcometidas de agua, saneamiento y electricidad\nEjecución de la terraza\nEquipamiento de cocina y sanitarios\nImpuestos aplicables",
-        "steps_note": "Para un presupuesto ajustado, indícanos el modelo, la configuración, el código postal y el municipio, las condiciones de acceso y, si es posible, fotografías de la parcela."
+        "heading": "Del modelo al pedido",
+        "intro": "Al comprar eliges el nivel de equipamiento, la modalidad y los servicios. Antes de firmar te decimos con claridad qué incluye el precio y qué queda fuera.",
+        "mode_a_title": "Kit",
+        "mode_a_text": "Paneles SIP, madera estructural, piezas de unión y carpinterías del nivel elegido, mecanizados y numerados, con planos de despiece e instrucciones. El montaje lo organizas tú, por tu cuenta o con terceros.",
+        "mode_b_title": "Kit con montaje",
+        "mode_b_text": "El kit más los trabajos de montaje descritos en el presupuesto. Depende del modelo, la ubicación, los accesos y la disponibilidad de equipos, y se confirma por escrito antes del pedido.",
+        "price_text": "Corresponde al nivel BASIC del modelo en suministro de kit. El presupuesto detalla el nivel elegido, los servicios contratados y el IVA aplicable a cada partida.",
+        "cost_items": "Transporte, descarga y medios auxiliares\nBase o cimentación\nInstalaciones y acometidas\nProyecto técnico, licencias y tasas\nImpuestos aplicables",
+        "steps_note": "Para un presupuesto ajustado, cuéntanos el modelo, el nivel, el uso previsto, el municipio y el código postal y cómo es el acceso. Si puedes, envíanos fotos del acceso y de la parcela."
       }
     },
     "docs": {
@@ -302,43 +311,50 @@
         "f01": {
           "type": "faq",
           "settings": {
-            "question": "¿Qué es un panel SIP?",
-            "answer": "<p>Es un panel estructural aislante: dos tableros de OSB unidos a un núcleo aislante rígido. El mismo elemento resuelve la estructura y el aislamiento del cerramiento, lo que permite fabricar en taller y montar en pocos días.</p>"
+            "question": "¿El precio publicado incluye transporte y montaje?",
+            "answer": "<p>Solo si la ficha o el presupuesto lo indican expresamente. Transporte, descarga, acopio y montaje son servicios distintos: que uno esté incluido no significa que lo estén los demás.</p>"
           }
         },
         "f02": {
           "type": "faq",
           "settings": {
-            "question": "¿Qué incluye el precio «desde»?",
-            "answer": "<p>Corresponde a la primera configuración del modelo. El alcance de cada configuración figura en la comparativa de esta página; solo se incluye lo que aparece en el presupuesto aceptado.</p>"
+            "question": "¿Qué diferencia hay entre los niveles?",
+            "answer": "<p>El panel es el mismo; cambian el aislamiento añadido, los acabados y los trabajos incluidos. BASIC, STANDARD y PASSIVE son nombres comerciales, no certificaciones.</p>"
           }
         },
         "f03": {
           "type": "faq",
           "settings": {
-            "question": "¿La casa incluye cimentación?",
-            "answer": "<p>Solo en la configuración que la incluye expresamente. El tipo de cimentación lo define un técnico en función del terreno, del uso y del proyecto.</p>"
+            "question": "¿Incluye la cimentación?",
+            "answer": "<p>No, salvo que el presupuesto lo indique. No existe una cimentación universal: su tipo lo define un técnico según el terreno, las cargas y el uso.</p>"
           }
         },
         "f04": {
           "type": "faq",
           "settings": {
-            "question": "¿Necesito proyecto y licencia?",
-            "answer": "<p>Sí, para uso como vivienda. Una construcción prefabricada no está exenta de autorización urbanística: el proyecto técnico, las licencias y las acometidas se estudian según la parcela y el municipio antes del pedido.</p>"
+            "question": "¿Necesito licencia?",
+            "answer": "<p>Casi siempre. Depende del municipio, del suelo y del uso. Para vivir en la casa hace falta un proyecto técnico firmado por un técnico competente y la licencia correspondiente. Confírmalo antes del pedido.</p>"
           }
         },
         "f05": {
           "type": "faq",
           "settings": {
-            "question": "¿Puedo modificar la distribución?",
-            "answer": "<p>Sí, antes de fabricar y con valoración técnica. Los cambios de huecos, tabiques o superficies se revisan sobre los paneles y la estructura y se reflejan en un presupuesto actualizado.</p>"
+            "question": "¿Puedo cambiar huecos o distribución?",
+            "answer": "<p>Antes de fabricar, con valoración técnica y presupuesto actualizado. Después, cualquier corte en un panel necesita comprobación técnica.</p>"
           }
         },
         "f06": {
           "type": "faq",
           "settings": {
-            "question": "¿Qué mantenimiento necesita?",
-            "answer": "<p>El propio de una vivienda: revisión periódica de sellados, carpinterías y cubierta, y el mantenimiento que indique el fabricante del revestimiento exterior elegido.</p>"
+            "question": "¿Puedo vivir todo el año en una casa SIP?",
+            "answer": "<p>Sí, con el nivel y el proyecto adecuados a tu clima y con la licencia correspondiente.</p>"
+          }
+        },
+        "f07": {
+          "type": "faq",
+          "settings": {
+            "question": "¿Y si el acceso a mi parcela es complicado?",
+            "answer": "<p>Cuéntanoslo al pedir presupuesto: estudiamos el vehículo, la descarga y los medios necesarios antes de comprometer la entrega.</p>"
           }
         }
       },
@@ -348,13 +364,14 @@
         "f03",
         "f04",
         "f05",
-        "f06"
+        "f06",
+        "f07"
       ],
       "settings": {
         "quote_link": "/pages/contact-ideas-exteriores",
         "secondary_label": "Conocer el sistema SIP",
         "secondary_link": "/pages/sip-panels-system",
-        "cta_text": "Indícanos la ubicación de la parcela, la configuración que estás valorando y los servicios que necesitas. Revisaremos el modelo y el alcance para preparar una propuesta comparable.",
+        "cta_text": "Cuéntanos la ubicación de la parcela, el nivel que estás valorando y los servicios que necesitas. Preparamos un presupuesto con el alcance detallado para tu parcela y tu uso.",
         "disclaimer": "Imágenes ilustrativas. Esta página describe un modelo de catálogo: no sustituye al presupuesto, al proyecto técnico ni a la licencia, y no acredita la adecuación a una parcela concreta."
       }
     }
