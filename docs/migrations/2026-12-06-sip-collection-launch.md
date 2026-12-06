@@ -31,3 +31,13 @@
 - Menú principal: el enlace «CASAS DE MADERA · SISTEMA SIP» es de tipo URL
   (`/collections/sip-panel-houses`); funciona por la redirección 301, pero conviene
   re-enlazarlo a la colección en Tienda online → Navegación.
+
+## Revisión de diseño (márgenes)
+- Unificados los márgenes laterales: todo el contenido usa el margen del tema
+  (`--page-margin`: 16 px móvil / 40 px escritorio) y un ancho máximo común de 1.600 px,
+  también para la cuadrícula (antes 32/24 px en las secciones propias y 2.400 px en la cuadrícula).
+- Barra de filtros a «ancho de página» (`filter_width: centered`); antes iba a sangre y
+  sin margen interior, pegada al borde.
+- Cuadrícula en móvil con el mismo margen que el texto (`full_width_on_mobile: false`).
+- Título de tarjeta con tipografía propia sin mayúsculas forzadas (el preset H5 del tema
+  convertía «m²» en «M²»).

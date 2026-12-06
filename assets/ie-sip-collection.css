@@ -1,5 +1,11 @@
 /* IDEAS EXTERIORES · Casas prefabricadas con panel SIP (colección) */
 
+/* Un único sistema de márgenes: el del tema (--page-margin: 16px móvil / 40px escritorio)
+   y un ancho máximo común para el contenido editorial y la cuadrícula de productos. */
+.collection-tpl-sip-panel-houses{--ie-sipc-max:1600px}
+.collection-tpl-sip-panel-houses .ie-hc__inner{width:min(calc(100% - var(--page-margin,16px) * 2),var(--ie-sipc-max))}
+.collection-tpl-sip-panel-houses .product-grid-container{--page-content-width:var(--ie-sipc-max);--page-width:calc(var(--ie-sipc-max) + var(--page-margin,16px) * 2)}
+
 /* Cabecera */
 .ie-sipc-hero__grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);gap:clamp(36px,5vw,88px);align-items:end;padding-bottom:40px;border-bottom:1px solid var(--border)}
 .ie-sipc-hero .ie-hc__lead{max-width:640px}
