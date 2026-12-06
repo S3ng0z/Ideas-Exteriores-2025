@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Sin cambios de código: plantilla y secciones `ie-sip-model-*` dirigidas por metacampos.
 
-## Medios
-- Pendiente de subida por el equipo a Contenido › Archivos: 5 imágenes (ELISA_1…5) y `Ficha_Tecnico_Comercial_ELISA.pdf`.
-- Orden previsto de galería: render F1+F2 (portada), render F1, vista posterior y lateral, distribución amueblada, plano acotado.
+## Medios (vinculados)
+- Galería en orden: render F1+F2 (portada), render F1, vista posterior y lateral, distribución amueblada, plano acotado; todas con texto alternativo descriptivo.
+- `sip_plan_image` → plano acotado · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_ELISA.pdf`.
+- Archivos subidos por el equipo a Contenido › Archivos y referenciados sin copia (`fileUpdate`).
