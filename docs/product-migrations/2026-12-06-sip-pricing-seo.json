@@ -1,8 +1,8 @@
 {
  "rule_eur_m2_ex_vat": {
-  "BASIC": 460,
-  "STANDARD": 650,
-  "PASSIVE": 820
+  "BASIC": 475,
+  "STANDARD": 950,
+  "PASSIVE": 1475
  },
  "vat": 0.21,
  "rounding": 100,
@@ -26,12 +26,12 @@
    "title": "JÁVEA 45 m²",
    "handle": "javea-prefab-sip-house-45-m2",
    "seo_title": "JÁVEA 45 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP JÁVEA: 45 m², 1 dormitorio, baño y porche de 12 m². Kit desde 25.000 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 25.000 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP JÁVEA: 45 m², 1 dormitorio, baño y porche de 12 m². Kit desde 25.800 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 25.800 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 25000,
-    "STANDARD": 35300,
-    "PASSIVE": 44600
+    "BASIC": 25800,
+    "STANDARD": 51600,
+    "PASSIVE": 80200
    }
   },
   {
@@ -42,12 +42,12 @@
    "title": "MORAIRA 70 m²",
    "handle": "moraira-prefab-sip-house-70-m2",
    "seo_title": "MORAIRA 70 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP MORAIRA: 70 m², 3 dormitorios, baño y terraza frontal. Kit desde 39.000 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 39.000 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP MORAIRA: 70 m², 3 dormitorios, baño y terraza frontal. Kit desde 40.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 40.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 39000,
-    "STANDARD": 55100,
-    "PASSIVE": 69500
+    "BASIC": 40200,
+    "STANDARD": 80500,
+    "PASSIVE": 124900
    }
   },
   {
@@ -58,12 +58,12 @@
    "title": "DENIA 86 m²",
    "handle": "denia-prefab-sip-house-86-m2",
    "seo_title": "DENIA 86 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP DENIA: 86 m², 3 dormitorios, vestidor y porche de 12 m². Kit desde 48.100 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 48.100 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP DENIA: 86 m², 3 dormitorios, vestidor y porche de 12 m². Kit desde 49.700 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 49.700 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 48100,
-    "STANDARD": 68000,
-    "PASSIVE": 85800
+    "BASIC": 49700,
+    "STANDARD": 99400,
+    "PASSIVE": 154400
    }
   },
   {
@@ -74,12 +74,12 @@
    "title": "CALPE 44 m²",
    "handle": "calpe-prefab-sip-house-44-m2",
    "seo_title": "CALPE 44 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP CALPE: 44 m², 2 dormitorios, baño y cubierta a un agua. Kit desde 24.500 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 24.500 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP CALPE: 44 m², 2 dormitorios, baño y cubierta a un agua. Kit desde 25.300 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 25.300 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 24500,
-    "STANDARD": 34600,
-    "PASSIVE": 43700
+    "BASIC": 25300,
+    "STANDARD": 50600,
+    "PASSIVE": 78500
    }
   },
   {
@@ -90,12 +90,12 @@
    "title": "BEGUR 42 m²",
    "handle": "begur-prefab-sip-house-42-m2",
    "seo_title": "BEGUR 42 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP BEGUR: 42 m², 2 dormitorios, baño y dos terrazas. Kit desde 23.500 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 23.500 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP BEGUR: 42 m², 2 dormitorios, baño y dos terrazas. Kit desde 24.300 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 24.300 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 23500,
-    "STANDARD": 33200,
-    "PASSIVE": 41900
+    "BASIC": 24300,
+    "STANDARD": 48500,
+    "PASSIVE": 75400
    }
   },
   {
@@ -106,12 +106,12 @@
    "title": "NERJA 33 m²",
    "handle": "nerja-prefab-sip-house-33-m2",
    "seo_title": "NERJA 33 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP NERJA: 33 m², 1 dormitorio, baño y terraza opcional. Kit desde 18.400 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 18.400 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP NERJA: 33 m², 1 dormitorio, baño y terraza opcional. Kit desde 19.000 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 19.000 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 18400,
-    "STANDARD": 26000,
-    "PASSIVE": 32700
+    "BASIC": 19000,
+    "STANDARD": 37900,
+    "PASSIVE": 58900
    }
   },
   {
@@ -122,12 +122,12 @@
    "title": "SAARISEL 71 m²",
    "handle": "saarisel-prefab-sip-house-71-m2",
    "seo_title": "SAARISEL 71 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP SAARISEL: 71 m², 2 dormitorios, sauna y terraza cubierta. Kit desde 39.800 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 39.800 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, equipamiento de la sauna, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP SAARISEL: 71 m², 2 dormitorios, sauna y terraza cubierta. Kit desde 41.100 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 41.100 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, equipamiento de la sauna, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 39800,
-    "STANDARD": 56200,
-    "PASSIVE": 70900
+    "BASIC": 41100,
+    "STANDARD": 82200,
+    "PASSIVE": 127600
    }
   },
   {
@@ -138,12 +138,12 @@
    "title": "NORDVIK 56 m²",
    "handle": "nordvik-prefab-sip-house-56-m2",
    "seo_title": "NORDVIK 56 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP NORDVIK: 56 m², 2 dormitorios y porche cubierto de 17 m². Kit desde 31.200 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 31.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP NORDVIK: 56 m², 2 dormitorios y porche cubierto de 17 m². Kit desde 32.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 32.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 31200,
-    "STANDARD": 44000,
-    "PASSIVE": 55600
+    "BASIC": 32200,
+    "STANDARD": 64400,
+    "PASSIVE": 99900
    }
   },
   {
@@ -154,12 +154,12 @@
    "title": "ELISA 77 m²",
    "handle": "elisa-prefab-sip-house-77-m2",
    "seo_title": "ELISA 77 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP ELISA: 77 m², 3 dormitorios, baño y terraza en L de 34 m². Kit desde 42.900 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 42.900 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP ELISA: 77 m², 3 dormitorios, baño y terraza en L de 34 m². Kit desde 44.300 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 44.300 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 42900,
-    "STANDARD": 60600,
-    "PASSIVE": 76400
+    "BASIC": 44300,
+    "STANDARD": 88500,
+    "PASSIVE": 137400
    }
   },
   {
@@ -170,12 +170,12 @@
    "title": "NORA 89 m²",
    "handle": "nora-prefab-sip-house-89-m2",
    "seo_title": "NORA 89 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP NORA: 89 m², 2 dormitorios, altillo y terraza en L de 43 m². Kit desde 49.500 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 49.500 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP NORA: 89 m², 2 dormitorios, altillo y terraza en L de 43 m². Kit desde 51.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 51.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 49500,
-    "STANDARD": 70000,
-    "PASSIVE": 88300
+    "BASIC": 51200,
+    "STANDARD": 102300,
+    "PASSIVE": 158800
    }
   },
   {
@@ -186,12 +186,12 @@
    "title": "CADAQUÉS 65 m²",
    "handle": "cadaques-prefab-sip-house-65-m2",
    "seo_title": "CADAQUÉS 65 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP CADAQUÉS: 65 m², 2 dormitorios, bajo cubierta y terraza. Kit desde 36.000 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 36.000 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP CADAQUÉS: 65 m², 2 dormitorios, bajo cubierta y terraza. Kit desde 37.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 37.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 36000,
-    "STANDARD": 50900,
-    "PASSIVE": 64200
+    "BASIC": 37200,
+    "STANDARD": 74400,
+    "PASSIVE": 115500
    }
   },
   {
@@ -202,12 +202,12 @@
    "title": "ALTEA 84 m²",
    "handle": "altea-prefab-sip-house-84-m2",
    "seo_title": "ALTEA 84 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP ALTEA: 84 m², 2 dormitorios, vestidor y terraza de 24 m². Kit desde 46.900 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 46.900 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP ALTEA: 84 m², 2 dormitorios, vestidor y terraza de 24 m². Kit desde 48.400 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 48.400 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 46900,
-    "STANDARD": 66200,
-    "PASSIVE": 83500
+    "BASIC": 48400,
+    "STANDARD": 96800,
+    "PASSIVE": 150300
    }
   },
   {
@@ -218,12 +218,12 @@
    "title": "NAIARA 56 m²",
    "handle": "naiara-prefab-sip-house-56-m2",
    "seo_title": "NAIARA 56 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP NAIARA: 56 m², 2 dormitorios y terraza en L de 35,5 m². Kit desde 31.200 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 31.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP NAIARA: 56 m², 2 dormitorios y terraza en L de 35,5 m². Kit desde 32.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 32.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 31200,
-    "STANDARD": 44000,
-    "PASSIVE": 55600
+    "BASIC": 32200,
+    "STANDARD": 64400,
+    "PASSIVE": 99900
    }
   },
   {
@@ -234,12 +234,12 @@
    "title": "FORMENTERA 80 m²",
    "handle": "formentera-prefab-sip-house-80-m2",
    "seo_title": "FORMENTERA 80 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP FORMENTERA: 80 m², 3 dormitorios, 2 baños y terraza en L. Kit desde 44.600 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 44.600 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP FORMENTERA: 80 m², 3 dormitorios, 2 baños y terraza en L. Kit desde 46.100 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 46.100 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 44600,
-    "STANDARD": 63000,
-    "PASSIVE": 79500
+    "BASIC": 46100,
+    "STANDARD": 92100,
+    "PASSIVE": 143000
    }
   },
   {
@@ -250,13 +250,18 @@
    "title": "ALICE 117 m²",
    "handle": "alice-prefab-sip-house-117-m2",
    "seo_title": "ALICE 117 m² · Casa prefabricada SIP | IDEAS EXTERIORES",
-   "seo_desc": "Casa prefabricada de panel SIP ALICE: 117 m², 3 dormitorios, altillo y terraza en L de 59 m². Kit desde 65.100 €, IVA incluido. Planos, niveles y presupuesto.",
-   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 65.100 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+   "seo_desc": "Casa prefabricada de panel SIP ALICE: 117 m², 3 dormitorios, altillo y terraza en L de 59 m². Kit desde 67.200 €, IVA incluido. Planos, niveles y presupuesto.",
+   "p3": "<p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, desde 67.200 € IVA incluido en suministro de kit. Transporte, descarga, montaje, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
    "prices": {
-    "BASIC": 65100,
-    "STANDARD": 92000,
-    "PASSIVE": 116100
+    "BASIC": 67200,
+    "STANDARD": 134500,
+    "PASSIVE": 208800
    }
   }
- ]
+ ],
+ "superseded_proposal_eur_m2_ex_vat": {
+  "BASIC": 460,
+  "STANDARD": 650,
+  "PASSIVE": 820
+ }
 }
