@@ -159,9 +159,11 @@
   </div>
 </div>
 
-<script type="application/ld+json">
-  {{ product | structured_data }}
-</script>
+{% if sip_has_price %}
+  <script type="application/ld+json">
+    {{ product | structured_data }}
+  </script>
+{% endif %}
 
 <script>
   (() => {

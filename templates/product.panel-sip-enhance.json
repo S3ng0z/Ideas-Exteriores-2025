@@ -294,9 +294,10 @@
         "mode_a_text": "Paneles SIP, madera estructural, piezas de unión y carpinterías del nivel elegido, mecanizados y numerados, con planos de despiece e instrucciones. El montaje lo organizas tú, por tu cuenta o con terceros.",
         "mode_b_title": "Kit con montaje",
         "mode_b_text": "El kit más los trabajos de montaje descritos en el presupuesto. Depende del modelo, la ubicación, los accesos y la disponibilidad de equipos, y se confirma por escrito antes del pedido.",
-        "price_text": "Corresponde al nivel BASIC del modelo en suministro de kit. El presupuesto detalla el nivel elegido, los servicios contratados y el IVA aplicable a cada partida.",
+        "price_text": "Cuando el modelo tiene precio publicado, corresponde al nivel BASIC en suministro de kit. El presupuesto detalla el nivel elegido, los servicios contratados y el IVA aplicable a cada partida.",
         "cost_items": "Transporte, descarga y medios auxiliares\nBase o cimentación\nInstalaciones y acometidas\nProyecto técnico, licencias y tasas\nImpuestos aplicables",
-        "steps_note": "Para un presupuesto ajustado, cuéntanos el modelo, el nivel, el uso previsto, el municipio y el código postal y cómo es el acceso. Si puedes, envíanos fotos del acceso y de la parcela."
+        "steps_note": "Para un presupuesto ajustado, cuéntanos el modelo, el nivel, el uso previsto, el municipio y el código postal y cómo es el acceso. Si puedes, envíanos fotos del acceso y de la parcela.",
+        "price_title": "Del precio al coste total"
       }
     },
     "docs": {
