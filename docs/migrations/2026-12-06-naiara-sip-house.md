@@ -19,6 +19,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 - La plantilla y las secciones `ie-sip-model-*` son dirigidas por metacampos: NAIARA no requiere cambios de código.
 - Secciones vacías no se pintan (planta sin imagen, documentación sin ficha).
 
-## Pendiente de medios
-- Imágenes (renders F1+F2, F1, F3+F4, distribución amueblada, plano) y ficha PDF a subir a Archivos y vincular:
-  `sip_plan_image`, `sip_layout_image` (file_reference) y `sip_datasheet` (PDF).
+## Medios (vinculados)
+- Galería en orden: render F1+F2 (portada), render F1, render F3+F4, distribución amueblada, plano acotado; todas con texto alternativo descriptivo.
+- `sip_plan_image` → plano acotado · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_NAIARA.pdf`.
+- Archivos subidos por el equipo a Contenido › Archivos y referenciados sin copia (`fileUpdate`).
