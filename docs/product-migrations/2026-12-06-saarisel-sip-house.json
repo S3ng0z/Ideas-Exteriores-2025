@@ -1,0 +1,218 @@
+{
+  "input": {
+    "title": "SAARISEL 71,5 m²",
+    "handle": "saarisel-sip-house-71-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "vendor": "Ideas Exteriores",
+    "productType": "Casa prefabricada · Panel SIP",
+    "tags": [
+      "panel-sip",
+      "casa prefabricada",
+      "2 dormitorios",
+      "sauna",
+      "terraza cubierta",
+      "una planta",
+      "cubierta plana"
+    ],
+    "descriptionHtml": "<p>SAARISEL es una casa de madera de una planta, con sauna y terraza cubierta, construida con paneles estructurales aislantes (SIP).</p><p>Reúne dos dormitorios, un baño comunicado con un espacio para sauna, un recibidor y un salón-comedor-cocina que se abre a la terraza cubierta. 71,5 m² de recintos interiores y terraza cubierta de 24,0 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, equipamiento de la sauna, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "SAARISEL 71,5 m² | Casa prefabricada de panel SIP con sauna | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP SAARISEL: una planta con 2 dormitorios, baño, sauna y terraza cubierta de 24 m². Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con sauna y terraza cubierta."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Dos dormitorios, un baño y un espacio para sauna. El salón-comedor-cocina se abre a una amplia terraza cubierta, integrada en el volumen de la casa. Madera natural y grandes ventanales."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "71,5 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores del plano"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · baño y sauna"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "24,0 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Terraza cubierta"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "12,24 × 10,30 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Conjunto con terraza"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "Una casa pensada para descansar, con sauna y terraza cubierta"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día se abre a la terraza; los dormitorios ocupan el ala lateral y el baño se comunica con la sauna."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 71,5 m² son la suma de los recintos interiores del plano; la terraza se indica aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\": \"Planta\", \"layout_label\": \"Distribución amueblada\", \"plan_caption\": \"Planta. Cotas en centímetros, sin escala gráfica. Cotas generales con terraza: 12,24 × 10,30 m.\", \"layout_caption\": \"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\": [{\"n\": \"1\", \"name\": \"Salón, comedor y cocina\", \"area\": \"30,9\"}, {\"n\": \"2\", \"name\": \"Dormitorio\", \"area\": \"11,1\"}, {\"n\": \"3\", \"name\": \"Dormitorio principal\", \"area\": \"15,5\"}, {\"n\": \"4\", \"name\": \"Baño\", \"area\": \"4,9\"}, {\"n\": \"5\", \"name\": \"Sauna\", \"area\": \"3,8\"}, {\"n\": \"6\", \"name\": \"Recibidor\", \"area\": \"5,3\"}], \"total\": \"71,5\", \"total_label\": \"Suma de recintos interiores\", \"exterior\": [{\"n\": \"T1\", \"name\": \"Terraza cubierta (exterior)\", \"area\": \"24,0\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\": \"Sistema constructivo\", \"value\": \"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\", \"detail\": \"Madera estructural clasificada por resistencia, según cálculo.\"}, {\"label\": \"Muro exterior\", \"value\": \"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"}, {\"label\": \"Tabiques\", \"value\": \"Panel SIP de 74 mm.\"}, {\"label\": \"Estructura de cubierta\", \"value\": \"Vigas y correas de madera o panel SIP de cubierta, según cálculo.\"}, {\"label\": \"Dimensiones\", \"value\": \"12,24 × 10,30 m de cotas generales con terraza.\"}, {\"label\": \"Superficies\", \"value\": \"71,5 m² de recintos interiores. Terraza cubierta de 24,0 m² según plano.\", \"detail\": \"Suma de los recintos interiores del plano; la terraza se indica aparte.\"}, {\"label\": \"Distribución\", \"value\": \"Salón, comedor y cocina abiertos a la terraza, dos dormitorios en el ala lateral, recibidor, baño y sauna comunicados. Sin altillo.\"}, {\"label\": \"Sauna\", \"value\": \"Espacio para sauna de 3,8 m², comunicado con el baño.\", \"detail\": \"El equipamiento de la sauna no forma parte del kit.\"}, {\"label\": \"Cubierta\", \"value\": \"Plana no transitable, con peto perimetral. Lámina impermeable autoprotegida con remates en antracita.\", \"detail\": \"Pendiente de diseño del 2 % hacia desagües ocultos. Se confirma en el proyecto de cada obra.\"}, {\"label\": \"Alturas\", \"value\": \"3,25 m hasta la coronación del peto. Altura libre interior de 2,55 m en zonas habitables.\", \"detail\": \"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"}, {\"label\": \"Fachada\", \"value\": \"Madera tratada natural en vertical sobre rastrelado ventilado.\"}, {\"label\": \"Ventanas\", \"value\": \"PVC con doble acristalamiento, acabado antracita.\"}, {\"label\": \"Puerta de entrada\", \"value\": \"Puerta de seguridad con cierre multipunto.\"}, {\"label\": \"Aislamiento y acabados\", \"value\": \"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"}, {\"label\": \"Terraza\", \"value\": \"Terraza cubierta de 24,0 m², integrada en el volumen de la casa, con pilares de madera y tarima exterior antideslizante.\", \"detail\": \"La ejecución de la terraza no forma parte del kit.\"}, {\"label\": \"Alcance del kit\", \"value\": \"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\", \"detail\": \"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ejecución de la terraza ni equipamiento de la sauna.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\": [{\"variant\": \"BASIC\", \"summary\": \"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"}, {\"variant\": \"STANDARD\", \"summary\": \"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"}, {\"variant\": \"PASSIVE\", \"summary\": \"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}], \"note\": \"SAARISEL se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
