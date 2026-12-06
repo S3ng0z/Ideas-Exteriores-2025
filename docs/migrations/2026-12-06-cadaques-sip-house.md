@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Plantilla y secciones `ie-sip-model-*` dirigidas por metacampos: sin cambios de código. La vista «Bajo cubierta» usa `sip_loft_image`.
 
-## Medios (pendiente de vincular)
-- Galería: render F1+F2 (portada), F1, F3+F4, distribución amueblada, plano de planta baja, bajo cubierta.
-- `sip_plan_image`, `sip_loft_image`, `sip_layout_image`, `sip_datasheet`.
+## Medios (vinculados)
+- Galería en orden: render F1+F2 (portada), F1, F3+F4, distribución amueblada, plano de planta baja, plano esquemático bajo cubierta; todas con texto alternativo.
+- `sip_plan_image` → planta baja · `sip_loft_image` → bajo cubierta · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_CADAQUES.pdf`.
+- Asignación de planos verificada por tamaño de archivo frente a los originales. Archivos referenciados sin copia (`fileUpdate`).
