@@ -1,0 +1,216 @@
+{
+  "input": {
+    "title": "CADAQUÉS 64,71 m²",
+    "handle": "cadaques-sip-house-65-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "productType": "Casa prefabricada · Panel SIP",
+    "vendor": "Ideas Exteriores",
+    "tags": [
+      "2 dormitorios",
+      "bajo cubierta",
+      "casa prefabricada",
+      "panel-sip",
+      "una planta"
+    ],
+    "descriptionHtml": "<p>CADAQUÉS es una casa de madera de una planta, con espacio bajo cubierta y terraza, construida con paneles estructurales aislantes (SIP).</p><p>Reúne dos dormitorios, un baño completo y un salón-comedor-cocina abierto a la terraza frontal. Se entra por un pequeño vestíbulo en el volumen lateral, y una escalera sube al espacio diáfano bajo la cubierta a dos aguas. 64,71 m² de recintos en planta baja y terraza de 27,00 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "CADAQUÉS 64,71 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP CADAQUÉS: 64,71 m² en planta baja, 2 dormitorios, baño, bajo cubierta diáfano y terraza de 27 m². Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con espacio bajo cubierta y terraza."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Dos dormitorios, un baño completo y un salón-comedor-cocina abierto a la terraza frontal. Un vestíbulo lateral da acceso a la casa y una escalera sube al espacio diáfano bajo la cubierta a dos aguas. Madera natural, blanco y antracita."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "64,71 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Planta baja · suma de recintos"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "27,00 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Terraza frontal"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "8,40 × 9,00 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Cuerpo principal"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "La zona de día a la terraza, los dormitorios detrás"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día se abre a la terraza frontal; los dormitorios y el baño se sitúan detrás. Sobre la planta baja, un espacio diáfano bajo cubierta con acceso por escalera."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 64,71 m² son la suma de los recintos de la planta baja del plano. El espacio bajo cubierta y la terraza se indican aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\":\"Planta baja\",\"loft_label\":\"Bajo cubierta\",\"layout_label\":\"Distribución amueblada\",\"plan_caption\":\"Planta baja. Cotas en centímetros, sin escala gráfica. Cuerpo principal de 8,40 × 9,00 m; ancho máximo con vestíbulo de 10,40 m; terraza de 3,00 m de fondo.\",\"loft_caption\":\"Bajo cubierta: propuesta esquemática del espacio diáfano. Las zonas bajas son orientativas; altura libre y desembarco de la escalera se confirman en el proyecto.\",\"layout_caption\":\"Vista ilustrativa de la planta baja amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\":[{\"n\":\"1\",\"name\":\"Salón, comedor y cocina\",\"area\":\"30,42\"},{\"n\":\"2\",\"name\":\"Dormitorio\",\"area\":\"12,04\"},{\"n\":\"3\",\"name\":\"Dormitorio\",\"area\":\"12,04\"},{\"n\":\"4\",\"name\":\"Baño\",\"area\":\"4,32\"},{\"n\":\"5\",\"name\":\"Distribuidor\",\"area\":\"3,51\"},{\"n\":\"6\",\"name\":\"Vestíbulo de acceso\",\"area\":\"2,38\"}],\"total\":\"64,71\",\"total_label\":\"Suma de recintos interiores\",\"exterior\":[{\"n\":\"T1\",\"name\":\"Terraza frontal (exterior)\",\"area\":\"27,00\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\":\"Sistema constructivo\",\"value\":\"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\",\"detail\":\"Madera estructural clasificada por resistencia, según cálculo.\"},{\"label\":\"Muro exterior\",\"value\":\"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"},{\"label\":\"Tabiques\",\"value\":\"Panel SIP de 74 mm.\"},{\"label\":\"Dimensiones\",\"value\":\"Cuerpo principal de 8,40 × 9,00 m; ancho máximo con vestíbulo de 10,40 m.\",\"detail\":\"Terraza frontal de 3,00 m de fondo.\"},{\"label\":\"Superficies\",\"value\":\"64,71 m² de recintos en planta baja. Terraza frontal de 27,00 m² según plano.\",\"detail\":\"Suma de los recintos de la planta baja del plano; el espacio bajo cubierta y la terraza se indican aparte.\"},{\"label\":\"Distribución\",\"value\":\"Salón, comedor y cocina abiertos a la terraza frontal, dos dormitorios, un baño completo, distribuidor y vestíbulo de acceso en el volumen lateral.\"},{\"label\":\"Bajo cubierta\",\"value\":\"Espacio diáfano sobre la planta baja, con acceso por escalera.\",\"detail\":\"Forjado, escalera y barandillas según cálculo; no forman parte del kit.\"},{\"label\":\"Cubierta\",\"value\":\"A dos aguas, con cumbrera entre F1 y F3; vestíbulo con cubierta plana. Chapa de junta alzada en antracita; lámina en el vestíbulo.\",\"detail\":\"Estructura de vigas y correas de madera. Pendiente de diseño: 70 % (≈ 35°); 2 % en el vestíbulo. Se confirma en el proyecto de cada obra.\"},{\"label\":\"Alturas\",\"value\":\"3,10 m al alero y ≈ 6,04 m a la cumbrera. Altura libre interior de 2,55 m en planta baja.\",\"detail\":\"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"},{\"label\":\"Fachada\",\"value\":\"Testero de madera tratada en vertical, paños blancos y panel antracita.\"},{\"label\":\"Ventanas\",\"value\":\"PVC con doble acristalamiento, acabado antracita.\"},{\"label\":\"Puerta de entrada\",\"value\":\"Puerta de seguridad con cierre multipunto.\"},{\"label\":\"Aislamiento y acabados\",\"value\":\"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"},{\"label\":\"Terraza\",\"value\":\"Terraza frontal de 27,00 m² con tarima exterior antideslizante y cubierta parcial.\",\"detail\":\"La ejecución de la terraza no forma parte del kit.\"},{\"label\":\"Alcance del kit\",\"value\":\"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\",\"detail\":\"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ejecución de la terraza; ni forjado, escalera y barandillas del bajo cubierta.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\":[{\"variant\":\"BASIC\",\"summary\":\"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"},{\"variant\":\"STANDARD\",\"summary\":\"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"},{\"variant\":\"PASSIVE\",\"summary\":\"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}],\"note\":\"CADAQUÉS se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
