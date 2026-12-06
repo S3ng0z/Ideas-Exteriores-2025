@@ -17,6 +17,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Plantilla y secciones `ie-sip-model-*` dirigidas por metacampos: sin cambios de código.
 
-## Medios (pendiente de vincular)
-- Galería: render F1+F2 (portada), F1, F3+F4, distribución amueblada, plano.
-- `sip_plan_image`, `sip_layout_image`, `sip_datasheet`.
+## Medios (vinculados)
+- Galería en orden: CALPE_2 render F1+F2 (portada), CALPE_3 F1, CALPE_1 F3+F4, CALPE_4 distribución amueblada, CALPE_5 plano; todas con texto alternativo.
+- `sip_plan_image` → plano · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_CALPE.pdf`.
+- Archivos referenciados sin copia (`fileUpdate`).
