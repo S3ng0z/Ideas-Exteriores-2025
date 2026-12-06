@@ -1,0 +1,204 @@
+{
+  "input": {
+    "title": "CALPE 44 m²",
+    "handle": "calpe-sip-house-44-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "productType": "Casa prefabricada · Panel SIP",
+    "vendor": "Ideas Exteriores",
+    "tags": [
+      "2 dormitorios",
+      "casa prefabricada",
+      "cubierta a un agua",
+      "panel-sip",
+      "una planta"
+    ],
+    "descriptionHtml": "<p>CALPE es una casa de madera de una planta, con dos dormitorios y cubierta a un agua, construida con paneles estructurales aislantes (SIP).</p><p>Organiza en una sola planta un dormitorio principal, un dormitorio individual, un baño completo y un salón-comedor-cocina abierto junto al acceso. Su planta rectangular y su cubierta a un agua dibujan una casa compacta, de fachadas claras con una banda de madera oscura. 44,00 m² de recintos interiores en 10,00 × 5,00 m exteriores.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "CALPE 44 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP CALPE: 44 m² en una planta de 10 × 5 m, 2 dormitorios, baño completo y cubierta a un agua. Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con dos dormitorios y cubierta a un agua."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Un dormitorio principal, uno individual, un baño completo y un salón-comedor-cocina abierto junto al acceso. Planta rectangular, cubierta a un agua y fachadas claras con una banda de madera oscura."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "44,00 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores del plano"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "10,00 × 5,00 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Dimensiones exteriores"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "La zona de día junto al acceso, los dormitorios al fondo"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día se sitúa junto al acceso; los dormitorios se agrupan al fondo, con el baño junto al distribuidor."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 44,00 m² son la suma de los recintos interiores del plano. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\":\"Planta\",\"layout_label\":\"Distribución amueblada\",\"plan_caption\":\"Planta. Cotas en centímetros, sin escala gráfica. Exterior: 10,00 × 5,00 m.\",\"layout_caption\":\"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\":[{\"n\":\"1\",\"name\":\"Salón, comedor y cocina\",\"area\":\"21,00\"},{\"n\":\"2\",\"name\":\"Dormitorio principal\",\"area\":\"9,30\"},{\"n\":\"3\",\"name\":\"Dormitorio individual\",\"area\":\"7,50\"},{\"n\":\"4\",\"name\":\"Baño\",\"area\":\"3,60\"},{\"n\":\"5\",\"name\":\"Distribuidor\",\"area\":\"2,60\"}],\"total\":\"44,00\",\"total_label\":\"Suma de recintos interiores\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\":\"Sistema constructivo\",\"value\":\"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\",\"detail\":\"Madera estructural clasificada por resistencia, según cálculo.\"},{\"label\":\"Muro exterior\",\"value\":\"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"},{\"label\":\"Tabiques\",\"value\":\"Panel SIP de 74 mm.\"},{\"label\":\"Dimensiones\",\"value\":\"Exterior de 10,00 × 5,00 m.\"},{\"label\":\"Superficies\",\"value\":\"44,00 m² de recintos interiores.\",\"detail\":\"Suma de los recintos interiores del plano.\"},{\"label\":\"Distribución\",\"value\":\"Una planta con salón, comedor y cocina junto al acceso, dormitorio principal, dormitorio individual, baño completo y distribuidor. Sin altillo.\"},{\"label\":\"Cubierta\",\"value\":\"A un agua, con caída hacia F2. Lámina impermeable autoprotegida, con remate en antracita.\",\"detail\":\"Estructura de vigas y correas de madera o panel SIP de cubierta, según cálculo. Pendiente de diseño: 12 % (≈ 7°). Se confirma en el proyecto de cada obra.\"},{\"label\":\"Alturas\",\"value\":\"2,95 m en el lado bajo y 3,55 m en el lado alto. Altura libre interior de 2,55 m en las estancias principales.\",\"detail\":\"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"},{\"label\":\"Fachada\",\"value\":\"Paños en tono claro con banda horizontal de madera tratada oscura y remates en antracita.\"},{\"label\":\"Ventanas\",\"value\":\"PVC blanco con doble acristalamiento con cámara.\"},{\"label\":\"Puerta de entrada\",\"value\":\"Puerta de seguridad con cierre multipunto.\"},{\"label\":\"Aislamiento y acabados\",\"value\":\"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"},{\"label\":\"Alcance del kit\",\"value\":\"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\",\"detail\":\"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la marquesina y la plataforma exterior que muestran los renders.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\":[{\"variant\":\"BASIC\",\"summary\":\"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"},{\"variant\":\"STANDARD\",\"summary\":\"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"},{\"variant\":\"PASSIVE\",\"summary\":\"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}],\"note\":\"CALPE se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
