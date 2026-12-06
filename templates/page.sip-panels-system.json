@@ -52,7 +52,7 @@
         "heading": "Construcción con paneles SIP para casas, estudios y casetas",
         "lead": "<p>El sistema SIP combina dos caras estructurales con un núcleo aislante rígido en paneles prefabricados. Trabajamos con configuraciones basadas en tableros OSB y núcleos aislantes definidos por referencia técnica, para resolver muros y cubiertas de viviendas y construcciones auxiliares. Su buen resultado depende de uniones, apoyos, protección frente al agua y proyecto: aquí puedes entender la tecnología y descubrir qué modelos ofrecemos.</p>",
         "primary_label": "Ver casas con paneles SIP",
-        "primary_link": "/collections/sip-panel-houses",
+        "primary_link": "/collections/prefab-sip-panel-houses",
         "secondary_label": "Solicitar asesoría técnica",
         "secondary_link": "/pages/contact-ideas-exteriores",
         "summary_title": "Explora el sistema en 4 pasos"
@@ -125,7 +125,7 @@
             "link_1_label": "Aplicaciones y modelos compatibles",
             "link_1": "/pages/sip-panel-applications-compatible-models",
             "link_2_label": "Ver modelos SIP",
-            "link_2": "/collections/sip-panel-houses",
+            "link_2": "/collections/prefab-sip-panel-houses",
             "link_3_label": "",
             "link_3": ""
           }

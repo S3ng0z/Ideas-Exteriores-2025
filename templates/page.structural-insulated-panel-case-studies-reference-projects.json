@@ -52,7 +52,7 @@
         "heading": "Casas, estudios y casetas: dónde utilizar paneles SIP",
         "lead": "<p>Los paneles SIP permiten estudiar soluciones para viviendas, oficinas, estudios de jardín y construcciones auxiliares. Elegir el modelo depende del uso autorizado, la configuración disponible, la parcela y el nivel de suministro. Aquí encontrarás las familias de Ideas Exteriores y un método para comparar propuestas sin confundir aislamiento con habitabilidad.</p>",
         "primary_label": "Ver casas con paneles SIP",
-        "primary_link": "/collections/sip-panel-houses",
+        "primary_link": "/collections/prefab-sip-panel-houses",
         "secondary_label": "Volver al sistema SIP",
         "secondary_link": "/pages/sip-panels-system",
         "summary_title": "Usos y modelos del catálogo"
@@ -75,7 +75,7 @@
             "heading": "Casas con panel SIP",
             "text": "<p>Viviendas prefabricadas mediante un sistema estructural aislante. Requieren proyecto específico, cimentación, estudio de envolvente, instalaciones y justificación normativa para su ubicación y uso.</p>",
             "link_1_label": "Ver casas SIP",
-            "link_1": "/collections/sip-panel-houses",
+            "link_1": "/collections/prefab-sip-panel-houses",
             "link_2_label": "",
             "link_2": "",
             "link_3_label": "",

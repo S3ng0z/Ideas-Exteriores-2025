@@ -5,7 +5,7 @@
   assign ie_system_url = pages['sip-building-system-overview'].url | default: '/pages/panel-sip'
 %}
 
-{% if collection.handle == 'sip-panel-houses' %}
+{% if collection.template_suffix == 'sip-panel-houses' %}
   {{ 'ie-sip-panel-houses-collection.css' | asset_url | stylesheet_tag }}
 
   {% if section.settings.mode == 'intro' %}

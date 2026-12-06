@@ -1,7 +1,6 @@
 {% liquid
   assign ie_products_url = pages['timber-products'].url | default: '/pages/timber-products'
   assign ie_homes_url = pages['timber-homes'].url | default: '/pages/timber-homes'
-  assign ie_services_url = pages['services'].url | default: '/pages/services'
   assign ie_contact_url = pages['contact-ideas-exteriores'].url | default: '/pages/contact-ideas-exteriores'
   assign ie_system_url = pages['sip-panels-system'].url | default: '/pages/sip-panels-system'
   assign ie_guide_1_url = pages['what-are-sip-panels-how-they-work'].url | default: '/pages/what-are-sip-panels-how-they-work'
@@ -10,163 +9,244 @@
   assign ie_guide_4_url = pages['sip-panel-applications-compatible-models'].url | default: '/pages/sip-panel-applications-compatible-models'
 %}
 
-{% if collection.handle == 'sip-panel-houses' %}
+{% if collection %}
   {% if section.settings.mode == 'intro' %}
+    {% liquid
+      assign sip_min_price = 0
+      assign sip_min_area = 0
+      assign sip_max_area = 0
+      for p in collection.products limit: 50
+        if p.price_min > 0
+          if sip_min_price == 0 or p.price_min < sip_min_price
+            assign sip_min_price = p.price_min
+          endif
+        endif
+        assign sip_raw_area = p.metafields.custom.sip_area.value | split: ' ' | first | replace: ',', '.'
+        if sip_raw_area != blank
+          assign sip_area = sip_raw_area | times: 1.0
+          if sip_min_area == 0 or sip_area < sip_min_area
+            assign sip_min_area = sip_area
+          endif
+          if sip_area > sip_max_area
+            assign sip_max_area = sip_area
+          endif
+        endif
+      endfor
+    %}
     {{ 'ie-habitable-system-collection.css' | asset_url | stylesheet_tag }}
     {{ 'ie-sip-collection.css' | asset_url | stylesheet_tag }}
 
-    <section class="ie-hc ie-hc--hero" aria-labelledby="ie-sip-title-{{ section.id }}">
+    <section class="ie-hc ie-hc--hero ie-sipc-hero" aria-labelledby="ie-sip-title-{{ section.id }}">
       <div class="ie-hc__inner">
-        {% render 'ie-breadcrumb', breadcrumb_object: collection, current_title: 'Casas con panel SIP', class_name: 'ie-hc__breadcrumb', fallback_1_label: 'Productos', fallback_1_link: ie_products_url, fallback_2_label: 'Viviendas en madera', fallback_2_link: ie_homes_url %}
+        {% render 'ie-breadcrumb',
+          breadcrumb_object: collection,
+          current_title: 'Casas con panel SIP',
+          class_name: 'ie-hc__breadcrumb',
+          fallback_1_label: 'Productos',
+          fallback_1_link: ie_products_url,
+          fallback_2_label: 'Viviendas en madera',
+          fallback_2_link: ie_homes_url
+        %}
 
-        <div class="ie-hc__hero-grid">
-          <div>
+        <div class="ie-sipc-hero__grid">
+          <div class="ie-sipc-hero__copy">
             <p class="ie-hc__eyebrow">Viviendas en madera · Panel SIP</p>
-            <h1 id="ie-sip-title-{{ section.id }}">Casas con panel SIP</h1>
-            <div class="ie-hc__lead">
-              <p>Compara nuestros modelos de vivienda con panel SIP por superficie, distribución y precio de partida. Un SIP es un elemento prefabricado que combina caras resistentes y un núcleo aislante, pero el resultado del edificio depende del sistema completo: composición, uniones, huecos, apoyos, capas exteriores, instalaciones y montaje. Por eso el precio «desde» sirve para seleccionar un modelo, no para sustituir el estudio del proyecto. Antes de cerrar una propuesta validamos alcance, parcela, accesos, base, logística, acabados y las exigencias técnicas aplicables.</p>
-            </div>
+            <h1 id="ie-sip-title-{{ section.id }}">Casas prefabricadas con panel SIP</h1>
+            <p class="ie-hc__lead">
+              Casas de madera de una planta, construidas con paneles estructurales aislantes fabricados a medida.
+              Cada modelo se suministra en kit, con planos de despiece y tres niveles de equipamiento.
+            </p>
             <div class="ie-hc__actions">
-              <a class="ie-hc__button ie-hc__button--primary" href="#ResultsList">Ver {{ collection.products_count }} modelos</a>
-              <a class="ie-hc__button ie-hc__button--secondary" href="{{ ie_system_url }}">Entender el sistema SIP</a>
+              <a class="ie-hc__button ie-hc__button--primary" href="#ResultsList">Ver los modelos</a>
+              <a class="ie-hc__button ie-hc__button--secondary" href="{{ ie_contact_url }}">Solicitar presupuesto</a>
             </div>
           </div>
 
-          <aside class="ie-hc__summary" aria-label="Pasos antes de solicitar presupuesto de una casa SIP">
-            <p class="ie-hc__summary-title">Antes de pedir presupuesto</p>
-            <ol>
-              <li><span>01</span><strong>Elige un modelo base por superficie y distribución</strong></li>
-              <li><span>02</span><strong>Comprueba qué incluye el precio y la modalidad de suministro</strong></li>
-              <li><span>03</span><strong>Valida parcela, proyecto, logística, montaje y acabados</strong></li>
-            </ol>
-          </aside>
+          <dl class="ie-sipc-facts" aria-label="La colección en cifras">
+            <div>
+              <dt>Modelos</dt>
+              <dd>{{ collection.products_count }}</dd>
+            </div>
+            {% if sip_max_area > 0 %}
+              <div>
+                <dt>Superficie interior</dt>
+                <dd>{{ sip_min_area | round }}–{{ sip_max_area | round }} m²</dd>
+              </div>
+            {% endif %}
+            {% if sip_min_price > 0 %}
+              <div>
+                <dt>Kit desde</dt>
+                <dd>{{ sip_min_price | money_without_trailing_zeros }}<small>IVA incluido</small></dd>
+              </div>
+            {% endif %}
+            <div>
+              <dt>Niveles</dt>
+              <dd class="ie-sipc-facts__text">BASIC · STANDARD · PASSIVE</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <section class="ie-hc ie-hc--guide" aria-labelledby="ie-sip-guide-title-{{ section.id }}">
-      <div class="ie-hc__inner">
-        <div class="ie-hc__guide-head">
-          <div>
-            <p class="ie-hc__eyebrow">Elegir con criterio</p>
-            <h2 id="ie-sip-guide-title-{{ section.id }}">Del catálogo al estudio de tu vivienda</h2>
-          </div>
-          <div class="ie-hc__guide-copy">
-            <div class="rte">
-              <p>La colección sirve para reducir opciones y comparar modelos reconocibles. El sistema SIP define cómo se resuelve la envolvente y parte de la estructura; el presupuesto final depende además del alcance contratado y de las condiciones reales del proyecto.</p>
-            </div>
-            <p class="ie-hc__guide-link"><a href="{{ ie_system_url }}">Ver la guía general del sistema SIP <span aria-hidden="true">→</span></a></p>
-          </div>
-        </div>
-
-        <div class="ie-hc__guide-grid">
-          <article>
-            <p class="ie-hc__index">01 · MODELO</p>
-            <h3>Empieza por superficie y distribución</h3>
-            <p>Compara primero tamaño, organización interior y uso previsto. Es la forma más rápida de descartar modelos que no encajan antes de entrar en especificaciones.</p>
-          </article>
-          <article>
-            <p class="ie-hc__index">02 · ALCANCE</p>
-            <h3>Compara ofertas con el mismo perímetro</h3>
-            <p>Kit, estructura montada, cubierta, fachada, instalaciones y llave en mano no son precios equivalentes. Revisa siempre inclusiones, exclusiones, transporte e impuestos.</p>
-          </article>
-          <article>
-            <p class="ie-hc__index">03 · VALIDACIÓN</p>
-            <h3>Confirma el proyecto antes de cerrar</h3>
-            <p>Parcela, base, accesos, huecos, instalaciones, logística, acabados y requisitos técnicos deben coordinarse antes de fabricar y presupuestar de forma definitiva.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    {% if collection.products_count > 0 %}
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": {{ collection.seo_title | default: collection.title | json }},
+          "description": {{ collection.seo_description | default: collection.description | strip_html | json }},
+          "url": {{ shop.url | append: collection.url | json }},
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": {{ collection.products_count }},
+            "itemListElement": [
+              {%- for p in collection.products limit: 50 -%}
+                {
+                  "@type": "ListItem",
+                  "position": {{ forloop.index }},
+                  "url": {{ shop.url | append: p.url | json }},
+                  "name": {{ p.title | json }}
+                }{% unless forloop.last %},{% endunless %}
+              {%- endfor -%}
+            ]
+          }
+        }
+      </script>
+    {% endif %}
   {% else %}
-    <section class="ie-hc ie-hc--system" aria-labelledby="ie-sip-system-title-{{ section.id }}">
+    <section class="ie-hc ie-sipc" aria-labelledby="ie-sip-levels-title-{{ section.id }}">
       <div class="ie-hc__inner">
-        <div class="ie-hc__system-head">
-          <div>
-            <p class="ie-hc__eyebrow">Después del catálogo</p>
-            <h2 id="ie-sip-system-title-{{ section.id }}">Para comparar casas SIP, separa sistema, prestación y alcance</h2>
-          </div>
-          <div class="ie-hc__system-copy">
-            <p>Una vivienda no se define únicamente por el espesor del panel. Para tomar una decisión útil hay que revisar cómo trabaja el sistema, qué composición se propone, cómo se resuelven juntas y encuentros, qué prestaciones están documentadas y qué partidas incluye realmente cada oferta.</p>
-          </div>
-        </div>
+        <header class="ie-sipc__head">
+          <p class="ie-hc__eyebrow">Niveles de equipamiento</p>
+          <h2 id="ie-sip-levels-title-{{ section.id }}">Un mismo diseño, tres niveles</h2>
+          <p class="ie-sipc__intro">Todos los modelos se ofrecen en BASIC, STANDARD y PASSIVE. El nivel cambia el aislamiento y los acabados de la envolvente; la distribución se mantiene.</p>
+        </header>
 
-        <nav class="ie-hc__resource-grid" aria-label="Guías sobre construcción con paneles SIP">
-          <a class="ie-hc__resource-card" href="{{ ie_guide_1_url }}">
-            <span class="ie-hc__resource-index">01 · FUNCIONAMIENTO</span>
-            <strong>Qué es y cómo funciona</strong>
-            <span>Comportamiento del panel compuesto, caras, núcleo, uniones y papel dentro del sistema resistente.</span>
-            <span class="ie-hc__resource-link">Abrir guía <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="ie-hc__resource-card" href="{{ ie_guide_2_url }}">
-            <span class="ie-hc__resource-index">02 · ENVOLVENTE</span>
-            <strong>Estructura, capas y aislamiento</strong>
-            <span>Tableros, núcleo, espesores, capas complementarias, juntas, huecos y continuidad térmica.</span>
-            <span class="ie-hc__resource-link">Abrir guía <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="ie-hc__resource-card" href="{{ ie_guide_3_url }}">
-            <span class="ie-hc__resource-index">03 · EJECUCIÓN</span>
-            <strong>Montaje, durabilidad y sostenibilidad</strong>
-            <span>Fabricación, tolerancias, sellado, control del agua, protección en obra, mantenimiento y evidencia ambiental.</span>
-            <span class="ie-hc__resource-link">Abrir guía <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="ie-hc__resource-card" href="{{ ie_guide_4_url }}">
-            <span class="ie-hc__resource-index">04 · APLICACIÓN</span>
-            <strong>Aplicaciones y modelos compatibles</strong>
-            <span>Qué tipologías pueden resolverse con SIP y cómo relacionar compatibilidad técnica con modalidad comercial.</span>
-            <span class="ie-hc__resource-link">Abrir guía <span aria-hidden="true">→</span></span>
-          </a>
-        </nav>
-
-        <div class="ie-hc__proof" aria-labelledby="ie-sip-proof-title-{{ section.id }}">
-          <div class="ie-hc__proof-head">
-            <p class="ie-hc__eyebrow">Criterio técnico</p>
-            <h2 id="ie-sip-proof-title-{{ section.id }}">Qué debe demostrarse antes de convertir una ventaja en promesa</h2>
-          </div>
-          <div class="ie-hc__proof-grid">
-            <article>
-              <p class="ie-hc__index">01 · PRESTACIÓN</p>
-              <h3>El dato pertenece a una solución concreta</h3>
-              <p>Transmitancia, resistencia al fuego, acústica o capacidad estructural deben corresponder a la composición y a los detalles realmente proyectados. No se deben extrapolar automáticamente de otro panel o sistema.</p>
-            </article>
-            <article>
-              <p class="ie-hc__index">02 · ENCUENTROS</p>
-              <h3>Las juntas forman parte del rendimiento</h3>
-              <p>Sellados, huecos, apoyos, cubierta, fachada y control del agua condicionan hermeticidad, comportamiento higrotérmico y durabilidad. La instalación debe seguir el diseño y la documentación del sistema.</p>
-            </article>
-            <article>
-              <p class="ie-hc__index">03 · PROYECTO</p>
-              <h3>El SIP no sustituye la justificación del edificio</h3>
-              <p>En España, el proyecto debe justificar las exigencias que correspondan del CTE. Elegir SIP no reemplaza las comprobaciones de seguridad estructural, energía, incendio, salubridad o acústica aplicables.</p>
-            </article>
-          </div>
-          <p class="ie-hc__proof-note">Por eso evitamos presentar una cifra genérica de aislamiento, fuego, plazo o vida útil como si describiera todas las casas SIP. La referencia válida es la solución documentada para el modelo y el proyecto concretos.</p>
+        <div class="ie-sipc__cols">
+          <article>
+            <p class="ie-sipc__kicker">01 · BASIC</p>
+            <h3>La envolvente esencial</h3>
+            <p>Panel SIP de 124 mm, madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo.</p>
+          </article>
+          <article>
+            <p class="ie-sipc__kicker">02 · STANDARD</p>
+            <h3>Más aislamiento interior</h3>
+            <p>Añade lana mineral por el interior y revestimiento de madera tratada, con aislamiento de cubierta y control de vapor.</p>
+          </article>
+          <article>
+            <p class="ie-sipc__kicker">03 · PASSIVE</p>
+            <h3>Nuestro nivel de mayor aislamiento</h3>
+            <p>Añade lana mineral en fachada ventilada. Es un nivel de equipamiento, no una certificación Passivhaus.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="ie-hc ie-hc--faq" aria-labelledby="ie-sip-faq-title-{{ section.id }}">
+    <section class="ie-hc ie-sipc" aria-labelledby="ie-sip-scope-title-{{ section.id }}">
       <div class="ie-hc__inner">
-        <div class="ie-hc__faq-head">
-          <p class="ie-hc__eyebrow">FAQ de compra</p>
-          <h2 id="ie-sip-faq-title-{{ section.id }}">Antes de solicitar presupuesto</h2>
+        <header class="ie-sipc__head">
+          <p class="ie-hc__eyebrow">Alcance del precio</p>
+          <h2 id="ie-sip-scope-title-{{ section.id }}">Qué incluye el kit</h2>
+          <p class="ie-sipc__intro">Los precios publicados corresponden al suministro del kit, con IVA incluido. Lo que depende de la parcela y de la obra se presupuesta aparte, para que compares ofertas con el mismo alcance.</p>
+        </header>
+
+        <div class="ie-sipc__scope">
+          <div>
+            <h3>Incluido en el kit</h3>
+            <ul>
+              <li>Paneles SIP fabricados a medida, mecanizados y numerados</li>
+              <li>Madera estructural y uniones</li>
+              <li>Estructura de cubierta</li>
+              <li>Carpinterías exteriores</li>
+              <li>Materiales del nivel elegido</li>
+              <li>Planos de despiece e instrucciones de montaje</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Se presupuesta aparte</h3>
+            <ul class="ie-sipc__list--muted">
+              <li>Transporte, descarga y medios auxiliares</li>
+              <li>Montaje</li>
+              <li>Cimentación o base</li>
+              <li>Instalaciones y acometidas</li>
+              <li>Proyecto técnico, licencias y tasas</li>
+              <li>Acabados interiores y equipamiento</li>
+            </ul>
+          </div>
         </div>
-        <div class="ie-hc__faq-list">
+      </div>
+    </section>
+
+    <section class="ie-hc ie-sipc" aria-labelledby="ie-sip-steps-title-{{ section.id }}">
+      <div class="ie-hc__inner">
+        <header class="ie-sipc__head">
+          <p class="ie-hc__eyebrow">Cómo trabajamos</p>
+          <h2 id="ie-sip-steps-title-{{ section.id }}">Del modelo al presupuesto</h2>
+        </header>
+
+        <ol class="ie-sipc__cols ie-sipc__steps">
+          <li>
+            <p class="ie-sipc__kicker">01</p>
+            <h3>Elige modelo y nivel</h3>
+            <p>Compara superficie, distribución y planos. Cada ficha detalla recintos, dimensiones y especificaciones.</p>
+          </li>
+          <li>
+            <p class="ie-sipc__kicker">02</p>
+            <h3>Cuéntanos tu proyecto</h3>
+            <p>Ubicación de la parcela, accesos, base prevista y si necesitas montaje. Con esos datos definimos el alcance.</p>
+          </li>
+          <li>
+            <p class="ie-sipc__kicker">03</p>
+            <h3>Recibe una propuesta cerrada</h3>
+            <p>Kit, transporte y servicios opcionales en un único presupuesto. El presupuesto aceptado fija el pedido.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="ie-hc ie-sipc" aria-labelledby="ie-sip-guides-title-{{ section.id }}">
+      <div class="ie-hc__inner">
+        <header class="ie-sipc__head">
+          <p class="ie-hc__eyebrow">Sistema SIP</p>
+          <h2 id="ie-sip-guides-title-{{ section.id }}">Entiende el sistema antes de elegir</h2>
+        </header>
+
+        <nav class="ie-sipc__guides" aria-label="Guías sobre construcción con paneles SIP">
+          <a href="{{ ie_guide_1_url }}"><span>01</span><strong>Qué es y cómo funciona</strong><span aria-hidden="true">→</span></a>
+          <a href="{{ ie_guide_2_url }}"><span>02</span><strong>Estructura, capas y aislamiento</strong><span aria-hidden="true">→</span></a>
+          <a href="{{ ie_guide_3_url }}"><span>03</span><strong>Montaje, durabilidad y sostenibilidad</strong><span aria-hidden="true">→</span></a>
+          <a href="{{ ie_guide_4_url }}"><span>04</span><strong>Aplicaciones y modelos compatibles</strong><span aria-hidden="true">→</span></a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="ie-hc ie-sipc" aria-labelledby="ie-sip-faq-title-{{ section.id }}">
+      <div class="ie-hc__inner ie-sipc__faq-grid">
+        <header class="ie-sipc__head">
+          <p class="ie-hc__eyebrow">Preguntas frecuentes</p>
+          <h2 id="ie-sip-faq-title-{{ section.id }}">Antes de pedir presupuesto</h2>
+        </header>
+
+        <div class="ie-sipc__faq">
           <details>
-            <summary>¿Todos los paneles SIP son iguales?</summary>
-            <div><p>No. Cambian las caras, el núcleo, los adhesivos, los espesores, las uniones, la certificación y los detalles de ejecución. Compara siempre la solución concreta y su documentación, no solo la etiqueta “SIP”.</p></div>
+            <summary>¿Qué incluye el precio publicado?</summary>
+            <div><p>El suministro del kit en el nivel elegido: paneles SIP, madera estructural, cubierta, carpinterías y materiales del nivel, con planos de despiece. Transporte, montaje, cimentación, instalaciones, proyecto y licencias se presupuestan aparte.</p></div>
           </details>
           <details>
-            <summary>¿El precio mostrado es un precio llave en mano?</summary>
-            <div><p>No debe suponerse. El “desde” sirve como referencia comercial del modelo. La ficha y la propuesta deben aclarar qué incluye: estructura o kit, montaje, cubierta, fachada, carpinterías, instalaciones, base, transporte, proyecto y acabados.</p></div>
+            <summary>¿Los precios incluyen IVA?</summary>
+            <div><p>Sí, los precios se muestran con IVA incluido. El presupuesto aceptado detalla cada partida y el IVA aplicable.</p></div>
           </details>
           <details>
-            <summary>¿Una casa SIP garantiza por sí sola una determinada eficiencia energética?</summary>
-            <div><p>No. El comportamiento energético depende de la envolvente completa, las juntas, los huecos, los puentes térmicos, la orientación, las instalaciones y el uso, además de la composición del panel.</p></div>
+            <summary>¿Necesito proyecto técnico y licencia?</summary>
+            <div><p>Sí. Una vivienda necesita proyecto técnico y licencia municipal, que no forman parte del kit. Los planos del modelo sirven de base para preparar la documentación.</p></div>
           </details>
           <details>
-            <summary>¿Qué información ayuda a preparar un presupuesto útil?</summary>
-            <div><p>Modelo o superficie aproximada, ubicación de la parcela, estado del proyecto, accesos, necesidad de base o cimentación, nivel de acabado, modalidad de suministro y cualquier plano o condicionante conocido.</p></div>
+            <summary>¿PASSIVE significa que la casa es Passivhaus?</summary>
+            <div><p>No. PASSIVE es nuestro nivel de mayor aislamiento. Una certificación energética depende del proyecto completo, de la ejecución y de la verificación correspondiente.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué datos necesitáis para el presupuesto?</summary>
+            <div><p>Modelo y nivel, ubicación de la parcela, accesos para el transporte, base o cimentación prevista y si necesitas montaje. Cualquier plano o condicionante conocido ayuda.</p></div>
           </details>
         </div>
       </div>
@@ -177,16 +257,30 @@
         <div class="ie-hc__cta">
           <div>
             <p class="ie-hc__eyebrow">Siguiente paso</p>
-            <h2 id="ie-sip-cta-title-{{ section.id }}">¿Ya tienes un modelo SIP en mente?</h2>
-            <div class="ie-hc__cta-text"><p>Indícanos el modelo, la ubicación y el nivel de terminación que buscas. Revisaremos el alcance, los condicionantes del proyecto y la información necesaria para preparar una propuesta comparable.</p></div>
+            <h2 id="ie-sip-cta-title-{{ section.id }}">¿Ya tienes un modelo en mente?</h2>
+            <div class="ie-hc__cta-text"><p>Indícanos el modelo, el nivel y la ubicación. Te enviamos una propuesta con el alcance completo.</p></div>
           </div>
           <div class="ie-hc__actions">
-            <a class="ie-hc__button ie-hc__button--primary" href="{{ ie_contact_url }}">Solicitar estudio del modelo</a>
-            <a class="ie-hc__button ie-hc__button--secondary" href="{{ ie_services_url }}">Cómo trabajamos</a>
+            <a class="ie-hc__button ie-hc__button--primary" href="{{ ie_contact_url }}">Solicitar presupuesto</a>
+            <a class="ie-hc__button ie-hc__button--secondary" href="{{ ie_system_url }}">Conocer el sistema SIP</a>
           </div>
         </div>
       </div>
     </section>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "¿Qué incluye el precio publicado?", "acceptedAnswer": {"@type": "Answer", "text": "El suministro del kit en el nivel elegido: paneles SIP, madera estructural, cubierta, carpinterías y materiales del nivel, con planos de despiece. Transporte, montaje, cimentación, instalaciones, proyecto y licencias se presupuestan aparte."}},
+          {"@type": "Question", "name": "¿Los precios incluyen IVA?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, los precios se muestran con IVA incluido. El presupuesto aceptado detalla cada partida y el IVA aplicable."}},
+          {"@type": "Question", "name": "¿Necesito proyecto técnico y licencia?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Una vivienda necesita proyecto técnico y licencia municipal, que no forman parte del kit. Los planos del modelo sirven de base para preparar la documentación."}},
+          {"@type": "Question", "name": "¿PASSIVE significa que la casa es Passivhaus?", "acceptedAnswer": {"@type": "Answer", "text": "No. PASSIVE es nuestro nivel de mayor aislamiento. Una certificación energética depende del proyecto completo, de la ejecución y de la verificación correspondiente."}},
+          {"@type": "Question", "name": "¿Qué datos necesitáis para el presupuesto?", "acceptedAnswer": {"@type": "Answer", "text": "Modelo y nivel, ubicación de la parcela, accesos para el transporte, base o cimentación prevista y si necesitas montaje. Cualquier plano o condicionante conocido ayuda."}}
+        ]
+      }
+    </script>
   {% endif %}
 {% endif %}
 

@@ -2,7 +2,7 @@
 {% comment %}IE breadcrumb renderer synced{% endcomment %}
 
 {% liquid
-  assign ie_collection_url = collections['sip-panel-houses'].url | default: '/collections/sip-panel-houses'
+  assign ie_collection_url = collections['prefab-sip-panel-houses'].url | default: '/collections/prefab-sip-panel-houses'
   assign ie_system_url = pages['sip-panels-system'].url | default: '/pages/sip-panels-system'
   assign ie_display_title = product.title | split: '|' | first | strip
   assign ie_uppercase_breadcrumb = true

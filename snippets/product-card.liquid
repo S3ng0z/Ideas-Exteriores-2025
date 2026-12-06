@@ -20,7 +20,7 @@
 
 {% liquid
   assign has_quick_add = false
-  if settings.quick_add and product.available and collection.handle != 'light-frame-houses' and collection.handle != 'sip-panel-houses' and collection.handle != 'wooden-gazebos'
+  if settings.quick_add and product.available and collection.handle != 'light-frame-houses' and collection.template_suffix != 'sip-panel-houses' and collection.handle != 'wooden-gazebos'
     assign has_quick_add = true
   endif
 
@@ -90,7 +90,10 @@
     ref="productCardLink"
   >
     {{ children }}
-    {% if collection.handle == 'light-frame-houses' or collection.handle == 'sip-panel-houses' %}
+    {% if collection.template_suffix == 'sip-panel-houses' and product.metafields.custom.sip_layout != blank %}
+      <span class="ie-hc__card-meta">{{ product.metafields.custom.sip_layout.value | escape }}</span>
+    {% endif %}
+    {% if collection.handle == 'light-frame-houses' or collection.template_suffix == 'sip-panel-houses' %}
       <span class="ie-hc__card-cta" aria-hidden="true">Ver modelo <span>→</span></span>
     {% elsif collection.handle == 'wooden-gazebos' %}
       <span class="ie-gz__card-cta" aria-hidden="true">Ver modelo <span>→</span></span>

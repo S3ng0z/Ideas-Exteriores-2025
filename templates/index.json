@@ -255,7 +255,7 @@
           "type": "quick_link",
           "settings": {
             "label": "Casas · Sistema SIP",
-            "link": "/collections/sip-panel-houses"
+            "link": "/collections/prefab-sip-panel-houses"
           }
         },
         "quick_4": {
@@ -388,7 +388,7 @@
             "image_alt": "",
             "diagram": "sip",
             "primary_label": "Ver casas · Sistema SIP",
-            "primary_link": "/collections/sip-panel-houses",
+            "primary_link": "/collections/prefab-sip-panel-houses",
             "secondary_label": "Conocer el sistema",
             "secondary_link": "/pages/sip-panels-system"
           }
