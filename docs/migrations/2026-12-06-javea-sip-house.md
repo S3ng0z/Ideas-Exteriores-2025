@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Sin cambios de código: plantilla y secciones `ie-sip-model-*` dirigidas por metacampos.
 
-## Medios
-- Pendiente de subida por el equipo a Contenido › Archivos: 5 imágenes (JAVEA_1…5) y `Ficha_Tecnico_Comercial_JAVEA.pdf`.
-- Orden previsto de galería: render frontal y lateral (portada), vista frontal con porche y acceso lateral, vista posterior y lateral, distribución amueblada, plano acotado.
+## Medios (vinculados)
+- Galería en orden: render frontal y lateral (portada), vista frontal con porche y acceso lateral, vista posterior y lateral, distribución amueblada, plano acotado; todas con texto alternativo descriptivo.
+- `sip_plan_image` → plano acotado · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_JAVEA.pdf`.
+- Archivos subidos por el equipo a Contenido › Archivos y referenciados sin copia (`fileUpdate`).
