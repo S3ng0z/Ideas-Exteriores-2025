@@ -39,7 +39,7 @@
         "family_03": {
           "type": "family",
           "settings": {
-            "family": "sip-panel-houses",
+            "family": "prefab-sip-panel-houses",
             "kicker": "03 · Vivienda",
             "title": "Casas de madera · Sistema SIP",
             "description": "Viviendas con paneles SIP prefabricados de caras resistentes y núcleo aislante. Compara distribución, superficie y alcance.",
@@ -69,7 +69,7 @@
             "text": "Prioriza modelos con envolvente aislada y un nivel de terminación definido. La parcela, la normativa municipal y el proyecto condicionan la viabilidad.",
             "family_1": "light-frame-houses",
             "label_1": "Casas de madera · Entramado Ligero",
-            "family_2": "sip-panel-houses",
+            "family_2": "prefab-sip-panel-houses",
             "label_2": "Casas de madera · Sistema SIP"
           }
         },
@@ -81,7 +81,7 @@
             "text": "Las casas compactas en Sistema Europeo son un punto de partida ajustado. Comprueba si el modelo incluye aislamiento antes de compararlo con una vivienda de uso permanente.",
             "family_1": "european-timber-houses",
             "label_1": "Casas de madera · Sistema Europeo",
-            "family_2": "sip-panel-houses",
+            "family_2": "prefab-sip-panel-houses",
             "label_2": "Casas de madera · Sistema SIP"
           }
         },

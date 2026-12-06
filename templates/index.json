@@ -2324,7 +2324,7 @@
       },
       "name": "t:names.products_grid",
       "settings": {
-        "collection": "sip-panel-houses",
+        "collection": "prefab-sip-panel-houses",
         "layout_type": "carousel",
         "carousel_on_mobile": false,
         "max_products": 4,
@@ -2462,4 +2462,3 @@
     "section_aAqjjb"
   ]
 }
-

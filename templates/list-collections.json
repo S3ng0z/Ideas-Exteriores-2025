@@ -57,7 +57,7 @@
         "family_07": {
           "type": "family",
           "settings": {
-            "collection": "sip-panel-houses",
+            "collection": "prefab-sip-panel-houses",
             "territory": "habitables"
           }
         },
