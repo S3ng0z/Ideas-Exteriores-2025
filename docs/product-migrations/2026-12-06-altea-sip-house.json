@@ -1,0 +1,218 @@
+{
+  "input": {
+    "title": "ALTEA 84,2 m²",
+    "handle": "altea-sip-house-84-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "vendor": "Ideas Exteriores",
+    "productType": "Casa prefabricada · Panel SIP",
+    "tags": [
+      "panel-sip",
+      "casa prefabricada",
+      "2 dormitorios",
+      "terraza",
+      "porche",
+      "una planta",
+      "cubierta plana"
+    ],
+    "descriptionHtml": "<p>ALTEA es una casa de madera de una planta, con dos dormitorios y terraza, construida con paneles estructurales aislantes (SIP).</p><p>Reúne dos dormitorios, un baño completo y un salón-comedor-cocina abierto a la terraza posterior, con vestíbulo, vestidor y cuarto técnico. 84,2 m² de recintos interiores, terraza de 24,2 m² y porche de acceso de 4,3 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "ALTEA 84,2 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP ALTEA: una planta con 2 dormitorios, baño, vestidor, terraza de 24,2 m² y porche. Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con dos dormitorios y terraza."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Dos dormitorios, un baño y un salón-comedor-cocina abierto a la terraza posterior. Un vestíbulo, un vestidor y un cuarto técnico ordenan el día a día, y un porche protege la entrada. Líneas rectas, cubierta plana y madera natural."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "84,2 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores del plano"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "24,2 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Terraza posterior"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "12,46 × 10,73 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Dimensiones máximas"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "Una sola planta, con zona de día diáfana y espacios de servicio independientes"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día se abre a la terraza posterior; los dormitorios se agrupan en el lado opuesto. Vestíbulo, vestidor y cuarto técnico completan la planta."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 84,2 m² son la suma de los recintos interiores del plano; terraza y porche se indican aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\": \"Planta\", \"layout_label\": \"Distribución amueblada\", \"plan_caption\": \"Planta. Cotas en centímetros, sin escala gráfica. Dimensiones máximas del conjunto: 12,46 × 10,73 m.\", \"layout_caption\": \"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\": [{\"n\": \"1\", \"name\": \"Salón, comedor y cocina\", \"area\": \"33,6\"}, {\"n\": \"2\", \"name\": \"Dormitorio principal\", \"area\": \"12,8\"}, {\"n\": \"3\", \"name\": \"Dormitorio\", \"area\": \"10,8\"}, {\"n\": \"4\", \"name\": \"Baño\", \"area\": \"5,6\"}, {\"n\": \"5\", \"name\": \"Distribuidor\", \"area\": \"6,7\"}, {\"n\": \"6\", \"name\": \"Cuarto técnico y lavandería\", \"area\": \"5,4\"}, {\"n\": \"7\", \"name\": \"Vestidor\", \"area\": \"4,7\"}, {\"n\": \"8\", \"name\": \"Vestíbulo\", \"area\": \"4,6\"}], \"total\": \"84,2\", \"total_label\": \"Suma de recintos interiores\", \"exterior\": [{\"n\": \"T1\", \"name\": \"Terraza posterior (exterior)\", \"area\": \"24,2\"}, {\"n\": \"T2\", \"name\": \"Porche de acceso (exterior)\", \"area\": \"4,3\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\": \"Sistema constructivo\", \"value\": \"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\", \"detail\": \"Madera estructural clasificada por resistencia, según cálculo.\"}, {\"label\": \"Muro exterior\", \"value\": \"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"}, {\"label\": \"Tabiques\", \"value\": \"Panel SIP de 74 mm.\"}, {\"label\": \"Estructura de cubierta\", \"value\": \"Panel SIP de cubierta o vigas y correas de madera, según cálculo.\"}, {\"label\": \"Dimensiones\", \"value\": \"12,46 × 10,73 m de dimensiones máximas del conjunto.\"}, {\"label\": \"Superficies\", \"value\": \"84,2 m² de recintos interiores. Terraza posterior de 24,2 m² y porche de acceso de 4,3 m² según plano.\", \"detail\": \"Suma de los recintos interiores del plano; terraza y porche se indican aparte.\"}, {\"label\": \"Distribución\", \"value\": \"Salón, comedor y cocina abiertos a la terraza posterior, dos dormitorios, baño completo, vestidor, cuarto técnico y lavandería, vestíbulo y distribuidor. Sin altillo.\"}, {\"label\": \"Cubierta\", \"value\": \"Plana no transitable, con peto perimetral. Lámina impermeable con remates metálicos en antracita.\", \"detail\": \"Pendiente de diseño del 2 % hacia la evacuación. Se confirma en el proyecto de cada obra.\"}, {\"label\": \"Alturas\", \"value\": \"3,30 m hasta la coronación. Altura libre interior de 2,60 m en las estancias principales.\", \"detail\": \"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"}, {\"label\": \"Fachada\", \"value\": \"Acabado blanco y lamas de madera tratada, con remates en antracita.\"}, {\"label\": \"Ventanas\", \"value\": \"PVC con doble acristalamiento, acabado antracita.\"}, {\"label\": \"Puerta de entrada\", \"value\": \"Puerta de seguridad con cierre multipunto.\"}, {\"label\": \"Aislamiento y acabados\", \"value\": \"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"}, {\"label\": \"Terraza y porche\", \"value\": \"Terraza posterior de 24,2 m² y porche de acceso de 4,3 m², con tarima exterior antideslizante.\", \"detail\": \"La ejecución de la terraza y el porche no forma parte del kit.\"}, {\"label\": \"Alcance del kit\", \"value\": \"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\", \"detail\": \"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la ejecución de la terraza y el porche.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\": [{\"variant\": \"BASIC\", \"summary\": \"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"}, {\"variant\": \"STANDARD\", \"summary\": \"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"}, {\"variant\": \"PASSIVE\", \"summary\": \"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}], \"note\": \"ALTEA se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
