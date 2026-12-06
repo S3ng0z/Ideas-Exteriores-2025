@@ -1,0 +1,217 @@
+{
+  "input": {
+    "title": "JÁVEA 44,93 m²",
+    "handle": "javea-sip-house-45-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "vendor": "Ideas Exteriores",
+    "productType": "Casa prefabricada · Panel SIP",
+    "tags": [
+      "panel-sip",
+      "casa prefabricada",
+      "1 dormitorio",
+      "porche",
+      "una planta",
+      "cubierta a dos aguas"
+    ],
+    "descriptionHtml": "<p>JÁVEA es una casa de madera de una planta, con porche y acceso lateral, construida con paneles estructurales aislantes (SIP).</p><p>Reúne un dormitorio doble, un baño completo y un salón-comedor-cocina abierto al porche frontal, con un vestíbulo lateral que protege la entrada. 44,93 m² de recintos interiores y porche frontal de 12,11 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "JÁVEA 44,93 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP JÁVEA: una planta con dormitorio doble, baño, vestíbulo lateral y porche frontal de 12,11 m². Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con porche y acceso lateral."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Un dormitorio doble, un baño y un salón-comedor-cocina en una sola planta. El porche frontal prolonga la zona de día y un vestíbulo lateral protege la entrada. Cubierta a dos aguas, madera, blanco y antracita."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "44,93 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores del plano"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "1 dormitorio doble · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "12,11 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Porche frontal"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "7,50 × 11,60 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Máximas con porche"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "Una casa para dos, con la zona de día volcada al porche"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día se abre al porche frontal; el dormitorio queda al fondo y se entra por un vestíbulo lateral."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 44,93 m² son la suma de los recintos interiores del plano; el porche se indica aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\": \"Planta\", \"layout_label\": \"Distribución amueblada\", \"plan_caption\": \"Planta. Cotas en centímetros, sin escala gráfica. Dimensiones máximas con el porche: 7,50 × 11,60 m.\", \"layout_caption\": \"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\": [{\"n\": \"1\", \"name\": \"Salón, comedor y cocina\", \"area\": \"24,30\"}, {\"n\": \"2\", \"name\": \"Dormitorio doble\", \"area\": \"13,72\"}, {\"n\": \"3\", \"name\": \"Baño\", \"area\": \"4,32\"}, {\"n\": \"4\", \"name\": \"Vestíbulo de acceso\", \"area\": \"2,59\"}], \"total\": \"44,93\", \"total_label\": \"Suma de recintos interiores\", \"exterior\": [{\"n\": \"T1\", \"name\": \"Porche frontal (exterior)\", \"area\": \"12,11\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\": \"Sistema constructivo\", \"value\": \"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\", \"detail\": \"Madera estructural clasificada por resistencia, según cálculo.\"}, {\"label\": \"Muro exterior\", \"value\": \"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"}, {\"label\": \"Tabiques\", \"value\": \"Panel SIP de 74 mm.\"}, {\"label\": \"Estructura de cubierta\", \"value\": \"Vigas y correas de madera o panel SIP de cubierta, según cálculo.\"}, {\"label\": \"Dimensiones\", \"value\": \"7,50 × 11,60 m de dimensiones máximas con el porche.\"}, {\"label\": \"Superficies\", \"value\": \"44,93 m² de recintos interiores. Porche frontal de 12,11 m² según plano.\", \"detail\": \"Suma de los recintos interiores del plano; el porche se indica aparte.\"}, {\"label\": \"Distribución\", \"value\": \"Salón, comedor y cocina abiertos al porche frontal, dormitorio doble al fondo, baño completo y vestíbulo de acceso lateral. Sin altillo.\"}, {\"label\": \"Cubierta\", \"value\": \"A dos aguas, con cumbrera longitudinal y chapa de junta alzada en antracita. Vestíbulo con cubierta plana y lámina autoprotegida.\", \"detail\": \"Pendiente de diseño: 70 % (≈ 35°) en la cubierta principal y 2 % en el vestíbulo. Se confirma en el proyecto de cada obra.\"}, {\"label\": \"Alturas\", \"value\": \"2,95 m al alero, ≈ 4,84 m a la cumbrera y ≈ 3,05 m en el vestíbulo. Altura libre interior de 2,55 m en zonas habitables.\", \"detail\": \"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"}, {\"label\": \"Fachada\", \"value\": \"Madera tratada ventilada, con testero de madera y paños en blanco y antracita.\"}, {\"label\": \"Ventanas\", \"value\": \"PVC con doble acristalamiento, acabado antracita.\"}, {\"label\": \"Puerta de entrada\", \"value\": \"Puerta de seguridad con cierre multipunto.\"}, {\"label\": \"Aislamiento y acabados\", \"value\": \"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"}, {\"label\": \"Porche\", \"value\": \"Porche frontal de 12,11 m² con tarima exterior antideslizante.\", \"detail\": \"La ejecución del porche y la plataforma de acceso no forma parte del kit.\"}, {\"label\": \"Alcance del kit\", \"value\": \"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\", \"detail\": \"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la ejecución del porche y la plataforma de acceso.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\": [{\"variant\": \"BASIC\", \"summary\": \"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"}, {\"variant\": \"STANDARD\", \"summary\": \"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"}, {\"variant\": \"PASSIVE\", \"summary\": \"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}], \"note\": \"JÁVEA se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
