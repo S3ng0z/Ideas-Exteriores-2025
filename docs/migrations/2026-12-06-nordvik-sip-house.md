@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Plantilla y secciones `ie-sip-model-*` dirigidas por metacampos: sin cambios de código. La etiqueta de terraza se sustituye por «Porche cubierto» vía `sip_terrace_label`.
 
-## Medios (pendiente de vincular)
-- Galería: render F2+F1 (portada), F1, F4+F3, distribución amueblada, plano.
-- `sip_plan_image`, `sip_layout_image`, `sip_datasheet`.
+## Medios (vinculados)
+- Galería en orden: NORDVIK_3 render F2+F1 (portada), NORDVIK_2 F1, NORDVIK_1 F4+F3, NORDVIK_4 distribución amueblada, NORDVIK_5 plano; todas con texto alternativo.
+- `sip_plan_image` → plano · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_NORDVIK.pdf`.
+- Archivos referenciados sin copia (`fileUpdate`).
