@@ -1,0 +1,217 @@
+{
+  "input": {
+    "title": "DENIA 86,50 m²",
+    "handle": "denia-sip-house-86-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "vendor": "Ideas Exteriores",
+    "productType": "Casa prefabricada · Panel SIP",
+    "tags": [
+      "panel-sip",
+      "casa prefabricada",
+      "3 dormitorios",
+      "porche",
+      "una planta",
+      "cubierta a dos aguas"
+    ],
+    "descriptionHtml": "<p>DENIA es una casa de madera de una planta, con tres dormitorios y porche, construida con paneles estructurales aislantes (SIP).</p><p>Reúne tres dormitorios —el principal con vestidor—, un baño completo y un amplio salón-comedor-cocina con espacio de almacenaje. 86,50 m² de recintos interiores y porche lateral de 4,00 × 3,00 m según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "DENIA 86,50 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP DENIA: una planta con 3 dormitorios, vestidor, baño y porche lateral de 4 × 3 m. Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con tres dormitorios y porche."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Tres dormitorios, un baño y un amplio salón-comedor-cocina. El dormitorio principal tiene vestidor, la zona de día suma un espacio de almacenaje y un porche lateral alarga la casa hacia el exterior."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "86,50 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores · 37,00 m² de zona de día"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "3 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "4,00 × 3,00 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Porche lateral"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "11,00 × 10,00 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Cuerpo (máximos)"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "Tres dormitorios, una gran zona de día y un porche para estar fuera"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día ocupa el centro; los tres dormitorios se reparten en los extremos."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 86,50 m² son la suma de los recintos interiores del plano; el porche se indica aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\": \"Planta\", \"layout_label\": \"Distribución amueblada\", \"plan_caption\": \"Planta. Cotas en centímetros, sin escala gráfica. Cuerpo: 11,00 × 10,00 m (máximos); porche: 4,00 × 3,00 m.\", \"layout_caption\": \"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\": [{\"n\": \"1\", \"name\": \"Salón, comedor y cocina\", \"area\": \"37,00\"}, {\"n\": \"2\", \"name\": \"Dormitorio principal\", \"area\": \"13,00\"}, {\"n\": \"3\", \"name\": \"Dormitorio\", \"area\": \"11,00\"}, {\"n\": \"4\", \"name\": \"Dormitorio\", \"area\": \"10,00\"}, {\"n\": \"5\", \"name\": \"Baño\", \"area\": \"5,50\"}, {\"n\": \"6\", \"name\": \"Vestidor\", \"area\": \"3,50\"}, {\"n\": \"7\", \"name\": \"Distribuidor\", \"area\": \"3,50\"}, {\"n\": \"8\", \"name\": \"Almacenaje\", \"area\": \"3,00\"}], \"total\": \"86,50\", \"total_label\": \"Suma de recintos interiores\", \"exterior\": [{\"n\": \"T1\", \"name\": \"Porche lateral, 4,00 × 3,00 m (exterior)\", \"area\": \"12,00\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\": \"Sistema constructivo\", \"value\": \"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\", \"detail\": \"Madera estructural clasificada por resistencia, según cálculo.\"}, {\"label\": \"Muro exterior\", \"value\": \"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"}, {\"label\": \"Tabiques\", \"value\": \"Panel SIP de 74 mm.\"}, {\"label\": \"Estructura de cubierta\", \"value\": \"Vigas y correas de madera, según cálculo.\"}, {\"label\": \"Dimensiones\", \"value\": \"Cuerpo de 11,00 × 10,00 m (máximos) y porche lateral de 4,00 × 3,00 m.\"}, {\"label\": \"Superficies\", \"value\": \"86,50 m² de recintos interiores, de los que 37,00 m² son zona de día. Porche lateral de 4,00 × 3,00 m.\", \"detail\": \"Suma de los recintos interiores del plano; el porche se indica aparte.\"}, {\"label\": \"Distribución\", \"value\": \"Salón, comedor y cocina en el centro, tres dormitorios en los extremos —el principal con vestidor—, un baño completo, distribuidor y espacio de almacenaje. Sin altillo.\"}, {\"label\": \"Cubierta\", \"value\": \"A dos aguas, con la cumbrera en dirección F1–F3. Teja mixta cerámica gris o marrón.\", \"detail\": \"Pendiente de diseño: 32 % (≈ 18°). Se confirma en el proyecto de cada obra.\"}, {\"label\": \"Alturas\", \"value\": \"3,05 m al alero y 4,81 m a la cumbrera. Altura libre interior de 2,60 m en las estancias principales.\", \"detail\": \"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"}, {\"label\": \"Fachada\", \"value\": \"Acabado claro con banda horizontal de madera tratada ventilada y remates oscuros.\"}, {\"label\": \"Ventanas\", \"value\": \"PVC con doble acristalamiento.\"}, {\"label\": \"Puerta de entrada\", \"value\": \"Puerta de seguridad con cierre multipunto.\"}, {\"label\": \"Aislamiento y acabados\", \"value\": \"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"}, {\"label\": \"Porche\", \"value\": \"Porche lateral de 4,00 × 3,00 m con tarima exterior antideslizante.\", \"detail\": \"La ejecución del porche no forma parte del kit.\"}, {\"label\": \"Alcance del kit\", \"value\": \"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\", \"detail\": \"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la ejecución del porche.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\": [{\"variant\": \"BASIC\", \"summary\": \"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"}, {\"variant\": \"STANDARD\", \"summary\": \"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"}, {\"variant\": \"PASSIVE\", \"summary\": \"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}], \"note\": \"DENIA se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
