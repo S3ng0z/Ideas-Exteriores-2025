@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Plantilla y secciones `ie-sip-model-*` dirigidas por metacampos: sin cambios de código. Planta baja, altillo y distribución en el selector de vistas.
 
-## Medios (pendiente de vincular)
-- Galería: render F1+F2 (portada), F1, F4+F3, distribución amueblada, plano de planta baja, plano del altillo.
-- `sip_plan_image`, `sip_loft_image`, `sip_layout_image`, `sip_datasheet`.
+## Medios (vinculados)
+- Galería en orden: render F1+F2 (portada), F1, F4+F3, distribución amueblada (planta baja y altillo), plano de planta baja, plano del altillo; todas con texto alternativo.
+- `sip_plan_image` → planta baja · `sip_loft_image` → altillo · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_NORA.pdf`.
+- Archivos referenciados sin copia (`fileUpdate`); dimensiones verificadas frente a los originales.
