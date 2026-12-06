@@ -1,0 +1,217 @@
+{
+  "input": {
+    "title": "BEGUR 42,22 m²",
+    "handle": "begur-sip-house-42-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "vendor": "Ideas Exteriores",
+    "productType": "Casa prefabricada · Panel SIP",
+    "tags": [
+      "panel-sip",
+      "casa prefabricada",
+      "2 dormitorios",
+      "terraza",
+      "una planta",
+      "cubierta plana"
+    ],
+    "descriptionHtml": "<p>BEGUR es una casa de madera de una planta, con dos dormitorios y dos terrazas, construida con paneles estructurales aislantes (SIP).</p><p>Reúne dos dormitorios —uno con salida a terraza—, un baño completo y un salón-comedor-cocina en una planta de volúmenes escalonados. 42,22 m² de recintos interiores, terraza principal de 17,90 m² y terraza secundaria de 4,65 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE, con precio según presupuesto. Montaje, descarga, cimentación, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "BEGUR 42,22 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP BEGUR: una planta con 2 dormitorios, baño y dos terrazas de 17,90 y 4,65 m². Niveles BASIC, STANDARD y PASSIVE."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "0.00",
+        "taxable": true,
+        "inventoryPolicy": "CONTINUE"
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con dos dormitorios y dos terrazas."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Dos dormitorios, un baño y un salón-comedor-cocina en una planta de volúmenes escalonados. Una terraza principal prolonga la zona de día y otra, más íntima, se abre a uno de los dormitorios. Madera, blanco y antracita."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "42,22 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Recintos interiores del plano"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "17,90 + 4,65 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Dos terrazas"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "10,36 × 7,95 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Cotas generales"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "Una planta compacta que gana espacio de vida en sus dos terrazas"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "El salón-comedor-cocina reparte el paso a los dormitorios y al baño; dos terrazas completan la planta."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 42,22 m² son la suma de los recintos interiores del plano; las terrazas se indican aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\": \"Planta\", \"layout_label\": \"Distribución amueblada\", \"plan_caption\": \"Planta. Cotas en centímetros, sin escala gráfica. Cotas generales: 10,36 × 7,95 m.\", \"layout_caption\": \"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\": [{\"n\": \"1\", \"name\": \"Salón, comedor y cocina\", \"area\": \"14,58\"}, {\"n\": \"2\", \"name\": \"Dormitorio con terraza\", \"area\": \"12,00\"}, {\"n\": \"3\", \"name\": \"Dormitorio\", \"area\": \"12,00\"}, {\"n\": \"4\", \"name\": \"Baño\", \"area\": \"3,64\"}], \"total\": \"42,22\", \"total_label\": \"Suma de recintos interiores\", \"exterior\": [{\"n\": \"T1\", \"name\": \"Terraza principal (exterior)\", \"area\": \"17,90\"}, {\"n\": \"T2\", \"name\": \"Terraza secundaria (exterior)\", \"area\": \"4,65\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\": \"Sistema constructivo\", \"value\": \"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\", \"detail\": \"Madera estructural clasificada por resistencia, según cálculo.\"}, {\"label\": \"Muro exterior\", \"value\": \"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"}, {\"label\": \"Tabiques\", \"value\": \"Panel SIP de 74 mm.\"}, {\"label\": \"Estructura de cubierta\", \"value\": \"Vigas y correas de madera o panel SIP de cubierta, según cálculo.\"}, {\"label\": \"Dimensiones\", \"value\": \"10,36 × 7,95 m de cotas generales.\"}, {\"label\": \"Superficies\", \"value\": \"42,22 m² de recintos interiores. Terraza principal de 17,90 m² y terraza secundaria de 4,65 m² según plano.\", \"detail\": \"Suma de los recintos interiores del plano; las terrazas se indican aparte.\"}, {\"label\": \"Distribución\", \"value\": \"Salón, comedor y cocina que reparte el paso a dos dormitorios —uno con salida a terraza— y a un baño completo. Sin altillo.\"}, {\"label\": \"Cubierta\", \"value\": \"Plana no transitable, con remate perimetral. Lámina impermeable autoprotegida con remates en antracita.\", \"detail\": \"Pendiente de diseño del 2 % hacia los puntos de evacuación. Se confirma en el proyecto de cada obra.\"}, {\"label\": \"Alturas\", \"value\": \"3,25 m hasta la coronación. Altura libre interior de 2,55 m en zonas habitables.\", \"detail\": \"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"}, {\"label\": \"Fachada\", \"value\": \"Madera tratada oscura sobre rastrelado ventilado y paños en blanco.\"}, {\"label\": \"Ventanas\", \"value\": \"PVC con doble acristalamiento, acabado antracita.\"}, {\"label\": \"Puerta de entrada\", \"value\": \"Puerta de seguridad con cierre multipunto.\"}, {\"label\": \"Aislamiento y acabados\", \"value\": \"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"}, {\"label\": \"Terrazas\", \"value\": \"Terraza principal de 17,90 m² junto a la zona de día y terraza secundaria de 4,65 m² junto a un dormitorio, con porches de madera y pavimento exterior antideslizante.\", \"detail\": \"La ejecución de las terrazas y los porches no forma parte del kit.\"}, {\"label\": \"Alcance del kit\", \"value\": \"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\", \"detail\": \"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la ejecución de las terrazas y los porches.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\": [{\"variant\": \"BASIC\", \"summary\": \"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"}, {\"variant\": \"STANDARD\", \"summary\": \"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"}, {\"variant\": \"PASSIVE\", \"summary\": \"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}], \"note\": \"BEGUR se presupuesta para cada nivel. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
