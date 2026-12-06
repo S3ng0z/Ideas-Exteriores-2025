@@ -1,0 +1,217 @@
+{
+  "input": {
+    "title": "NORA 89 m²",
+    "handle": "nora-sip-house-89-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "productType": "Casa prefabricada · Panel SIP",
+    "vendor": "Ideas Exteriores",
+    "tags": [
+      "2 dormitorios",
+      "altillo",
+      "casa prefabricada",
+      "panel-sip",
+      "terraza en L",
+      "una planta"
+    ],
+    "descriptionHtml": "<p>NORA es una casa de madera de una planta, con altillo y terraza en L, construida con paneles estructurales aislantes (SIP).</p><p>Reúne en planta baja dos dormitorios, un baño completo y un amplio salón-comedor-cocina. Una escalera sube al altillo bajo la cubierta a dos aguas, y una terraza en L acompaña dos fachadas mientras el testero de la zona de día se abre al exterior. 89 m² de superficie comercial y terraza en L de 42,9 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE. Precio de referencia en suministro de kit; transporte, descarga, montaje, base, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "NORA 89 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP NORA: 89 m², 2 dormitorios, baño, altillo de 25,9 m² y terraza en L de 42,9 m². Niveles BASIC, STANDARD y PASSIVE desde 49.537 €."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "49537.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "78320.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "156640.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con altillo y terraza en L."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Dos dormitorios, un baño completo y un amplio salón-comedor-cocina en planta baja. Una escalera sube al altillo bajo la cubierta a dos aguas; la terraza en L acompaña dos fachadas y el testero de la zona de día se abre al exterior."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "89 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Superficie comercial"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño · altillo"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "42,9 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Terraza en L"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "13,05 × 5,55 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Cotas generales"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "La zona de día en un extremo, la de noche en el opuesto"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día ocupa un extremo de la casa y se abre al testero acristalado; los dormitorios y el baño se agrupan en el opuesto. Una escalera sube al altillo bajo la cubierta."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 89 m² son superficie comercial. Las superficies de cada planta proceden del plano; la terraza se indica aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\":\"Planta baja\",\"loft_label\":\"Altillo\",\"layout_label\":\"Distribución amueblada\",\"plan_caption\":\"Planta baja. Cotas en centímetros, sin escala gráfica. Cotas generales de 13,05 × 5,55 m; terraza lateral de 2,00 m.\",\"loft_caption\":\"Altillo: recinto de 19,6 m² y zona de escalera de 6,3 m², 25,9 m² en total según plano. Cotas en centímetros, sin escala gráfica.\",\"layout_caption\":\"Vista ilustrativa amueblada de la planta baja y el altillo. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\":[{\"group\":\"Planta baja\"},{\"n\":\"1\",\"name\":\"Salón, comedor y cocina\",\"area\":\"44,0\"},{\"n\":\"2\",\"name\":\"Dormitorio principal\",\"area\":\"10,4\"},{\"n\":\"3\",\"name\":\"Dormitorio\",\"area\":\"7,3\"},{\"n\":\"4\",\"name\":\"Baño\",\"area\":\"4,5\"},{\"name\":\"Suma de recintos de planta baja\",\"area\":\"66,2\",\"subtotal\":true},{\"group\":\"Altillo\"},{\"name\":\"Altillo\",\"area\":\"19,6\"},{\"name\":\"Zona de escalera\",\"area\":\"6,3\"},{\"name\":\"Suma del altillo\",\"area\":\"25,9\",\"subtotal\":true}],\"exterior\":[{\"n\":\"T1\",\"name\":\"Terraza en L (exterior)\",\"area\":\"42,9\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\":\"Sistema constructivo\",\"value\":\"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\",\"detail\":\"Madera estructural clasificada por resistencia, según cálculo.\"},{\"label\":\"Muro exterior\",\"value\":\"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"},{\"label\":\"Tabiques\",\"value\":\"Panel SIP de 74 mm.\"},{\"label\":\"Dimensiones\",\"value\":\"Cotas generales de 13,05 × 5,55 m.\",\"detail\":\"Terraza lateral de 2,00 m.\"},{\"label\":\"Superficies\",\"value\":\"89 m² de superficie comercial: 66,2 m² de recintos en planta baja y 25,9 m² de altillo según plano. Terraza en L de 42,9 m².\",\"detail\":\"Las superficies de cada planta proceden del plano; la terraza se indica aparte.\"},{\"label\":\"Distribución\",\"value\":\"Planta baja con salón, comedor y cocina, dormitorio principal, un segundo dormitorio y un baño completo. Altillo bajo cubierta con acceso por escalera.\"},{\"label\":\"Altillo\",\"value\":\"Recinto de 19,6 m² y zona de escalera de 6,3 m²: 25,9 m² según plano.\",\"detail\":\"Forjado y escalera según cálculo. La escalera y las barandillas del altillo no forman parte del kit.\"},{\"label\":\"Cubierta\",\"value\":\"A dos aguas, con cumbrera longitudinal entre F2 y F4. Chapa metálica de junta alzada en antracita.\",\"detail\":\"Estructura de vigas y correas de madera. Pendiente de diseño: 70 % (≈ 35°). Se confirma en el proyecto de cada obra.\"},{\"label\":\"Alturas\",\"value\":\"4,00 m al alero y ≈ 5,94 m a la cumbrera. Altura libre interior de 2,55 m en planta baja.\",\"detail\":\"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"},{\"label\":\"Fachada\",\"value\":\"Ventilada, con revestimiento vertical oscuro, carpinterías en antracita y testero acristalado en la zona de día.\"},{\"label\":\"Ventanas\",\"value\":\"PVC con doble acristalamiento, acabado antracita.\"},{\"label\":\"Puerta de entrada\",\"value\":\"Puerta de seguridad con cierre multipunto.\"},{\"label\":\"Aislamiento y acabados\",\"value\":\"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"},{\"label\":\"Terraza\",\"value\":\"Terraza en L de 42,9 m² con tarima exterior antideslizante y tramo lateral protegido.\",\"detail\":\"La ejecución de la terraza no forma parte del kit.\"},{\"label\":\"Alcance del kit\",\"value\":\"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\",\"detail\":\"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ejecución de la terraza; ni escalera y barandillas del altillo.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\":[{\"variant\":\"BASIC\",\"summary\":\"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"},{\"variant\":\"STANDARD\",\"summary\":\"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"},{\"variant\":\"PASSIVE\",\"summary\":\"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}],\"note\":\"Importes orientativos. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
