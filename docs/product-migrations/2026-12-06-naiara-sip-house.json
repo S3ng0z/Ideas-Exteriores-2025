@@ -1,0 +1,216 @@
+{
+  "input": {
+    "title": "NAIARA 56 m²",
+    "handle": "naiara-sip-house-56-m2",
+    "status": "DRAFT",
+    "templateSuffix": "panel-sip-enhance",
+    "productType": "Casa prefabricada · Panel SIP",
+    "vendor": "Ideas Exteriores",
+    "tags": [
+      "2 dormitorios",
+      "casa prefabricada",
+      "panel-sip",
+      "terraza en L",
+      "una planta"
+    ],
+    "descriptionHtml": "<p>NAIARA es una casa de madera de una planta, con dos dormitorios y terraza en L, construida con paneles estructurales aislantes (SIP).</p><p>Reúne un dormitorio doble, un dormitorio individual, un baño completo y un salón-comedor-cocina abierto a la terraza. Su cubierta de aspecto plano, los grandes ventanales y las lamas de madera dibujan una casa compacta y contemporánea. 56 m² de superficie comercial y terraza en L de 35,5 m² según plano.</p><p>Disponible en los niveles de equipamiento BASIC, STANDARD y PASSIVE. Precio de referencia en suministro de kit; transporte, descarga, montaje, base, instalaciones, proyecto técnico y licencias se presupuestan aparte.</p>",
+    "seo": {
+      "title": "NAIARA 56 m² | Casa prefabricada de panel SIP | IDEAS EXTERIORES",
+      "description": "Casa de panel SIP NAIARA: 56 m², 2 dormitorios, baño completo y terraza en L de 35,5 m². Niveles BASIC, STANDARD y PASSIVE desde 31.169 €."
+    },
+    "collections": [
+      "gid://shopify/Collection/662870196568"
+    ],
+    "productOptions": [
+      {
+        "name": "Nivel de equipamiento",
+        "values": [
+          {
+            "name": "BASIC"
+          },
+          {
+            "name": "STANDARD"
+          },
+          {
+            "name": "PASSIVE"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "BASIC"
+          }
+        ],
+        "price": "31169.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "STANDARD"
+          }
+        ],
+        "price": "49280.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      },
+      {
+        "optionValues": [
+          {
+            "optionName": "Nivel de equipamiento",
+            "name": "PASSIVE"
+          }
+        ],
+        "price": "98560.00",
+        "inventoryPolicy": "CONTINUE",
+        "taxable": true
+      }
+    ],
+    "metafields": [
+      {
+        "namespace": "custom",
+        "key": "sip_subtitle",
+        "type": "single_line_text_field",
+        "value": "Casa de madera de una planta, con dos dormitorios y terraza en L."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_short_description",
+        "type": "multi_line_text_field",
+        "value": "Un dormitorio doble, uno individual, un baño completo y un salón-comedor-cocina abierto a la terraza en L. Cubierta de aspecto plano, grandes ventanales y lamas de madera para una casa compacta y contemporánea."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area",
+        "type": "single_line_text_field",
+        "value": "56 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_area_detail",
+        "type": "single_line_text_field",
+        "value": "Superficie comercial"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_layout",
+        "type": "single_line_text_field",
+        "value": "2 dormitorios · 1 baño"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_area",
+        "type": "single_line_text_field",
+        "value": "35,5 m²"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_terrace_label",
+        "type": "single_line_text_field",
+        "value": "Terraza en L"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions",
+        "type": "single_line_text_field",
+        "value": "11,05 × 5,55 m"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_dimensions_label",
+        "type": "single_line_text_field",
+        "value": "Cuerpo de la casa"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_wall",
+        "type": "single_line_text_field",
+        "value": "124 mm · OSB/3 + EPS 100 mm + OSB/3"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_heading",
+        "type": "single_line_text_field",
+        "value": "La zona de día a la terraza, la de noche al otro lado"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_intro",
+        "type": "multi_line_text_field",
+        "value": "La zona de día ocupa el extremo abierto a la terraza; los dormitorios y el baño se agrupan en el lado opuesto."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_note",
+        "type": "multi_line_text_field",
+        "value": "Los 56 m² son superficie comercial. El plano rotula la superficie del baño y de la terraza; la terraza se indica aparte. Si un render y el plano no coinciden, prevalece el plano."
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_plan_views",
+        "type": "json",
+        "value": "{\"plan_label\":\"Planta\",\"layout_label\":\"Distribución amueblada\",\"plan_caption\":\"Planta. Cotas en centímetros, sin escala gráfica. Cuerpo de 11,05 × 5,55 m; terraza de 1,50 m en el lateral y 2,00 m en el frente.\",\"layout_caption\":\"Vista ilustrativa amueblada. Mobiliario y equipamiento no forman parte del suministro.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_rooms",
+        "type": "json",
+        "value": "{\"rooms\":[{\"name\":\"Salón, comedor y cocina\"},{\"name\":\"Dormitorio individual\"},{\"name\":\"Dormitorio doble\"},{\"name\":\"Baño\",\"area\":\"4,50\"}],\"exterior\":[{\"name\":\"Terraza en L (exterior)\",\"area\":\"35,50\"}]}"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_specs",
+        "type": "json",
+        "value": "[{\"label\":\"Sistema constructivo\",\"value\":\"Paneles estructurales aislantes (SIP) fabricados a medida, mecanizados y numerados.\",\"detail\":\"Madera estructural clasificada por resistencia, según cálculo.\"},{\"label\":\"Muro exterior\",\"value\":\"Panel SIP de 124 mm: OSB/3 de 12 mm, núcleo de EPS de 100 mm y OSB/3 de 12 mm.\"},{\"label\":\"Tabiques\",\"value\":\"Panel SIP de 74 mm.\"},{\"label\":\"Dimensiones\",\"value\":\"Cuerpo de 11,05 × 5,55 m.\",\"detail\":\"Terraza de 1,50 m en el lateral y 2,00 m en el frente.\"},{\"label\":\"Superficies\",\"value\":\"56 m² de superficie comercial. Terraza en L de 35,5 m² según plano.\",\"detail\":\"Baño de 4,5 m² según plano.\"},{\"label\":\"Distribución\",\"value\":\"Una planta con salón, comedor y cocina abiertos a la terraza, un dormitorio doble, un dormitorio individual y un baño completo. Sin altillo.\"},{\"label\":\"Cubierta\",\"value\":\"Plana no transitable, con vuelo frontal. Lámina impermeable autoprotegida, con remates metálicos en antracita.\",\"detail\":\"Estructura con panel SIP de cubierta o vigas y correas de madera, según cálculo. Pendiente de diseño: 2 %, hacia la evacuación.\"},{\"label\":\"Alturas\",\"value\":\"3,20 m hasta la coronación. Altura libre interior de 2,60 m en las estancias principales.\",\"detail\":\"Valores de diseño de referencia; se confirman en el proyecto de cada obra.\"},{\"label\":\"Fachada\",\"value\":\"Ventilada, con lamas de madera tratada en vertical, claras y oscuras, y remates en antracita.\"},{\"label\":\"Ventanas\",\"value\":\"PVC con doble acristalamiento, acabado antracita.\"},{\"label\":\"Puerta de entrada\",\"value\":\"Puerta de seguridad con cierre multipunto.\"},{\"label\":\"Aislamiento y acabados\",\"value\":\"Según el nivel elegido: BASIC, STANDARD o PASSIVE.\"},{\"label\":\"Terraza\",\"value\":\"Terraza en L de 35,5 m² con tarima exterior antideslizante y cubierta parcial, a lo largo de las fachadas F1 y F2.\",\"detail\":\"La ejecución de la terraza no forma parte del kit.\"},{\"label\":\"Alcance del kit\",\"value\":\"Paneles SIP, madera estructural y uniones, estructura de cubierta, carpinterías, materiales del nivel elegido y planos de despiece e instrucciones.\",\"detail\":\"No incluye cimentación; proyecto técnico, licencias y tasas; montaje, descarga y medios auxiliares; instalaciones, acometidas y equipamiento; ni la ejecución de la terraza.\"}]"
+      },
+      {
+        "namespace": "custom",
+        "key": "sip_tiers",
+        "type": "json",
+        "value": "{\"tiers\":[{\"variant\":\"BASIC\",\"summary\":\"Panel SIP de 124 mm con madera estructural y carpinterías. Aislamiento de cubierta, control de vapor y revestimiento según modelo. Montaje opcional.\"},{\"variant\":\"STANDARD\",\"summary\":\"Añade lana mineral interior, aislamiento de cubierta con control de vapor y revestimiento de madera tratada. Montaje opcional.\"},{\"variant\":\"PASSIVE\",\"summary\":\"Nuestro nivel de mayor aislamiento: añade lana mineral en fachada ventilada. Montaje, base, instalaciones y acabados según presupuesto.\"}],\"note\":\"Importes orientativos. El presupuesto aceptado fija el alcance del pedido y el IVA aplicable a cada partida.\"}"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1",
+        "type": "single_line_text_field",
+        "value": "PRODUCTOS"
+      },
+      {
+        "namespace": "custom",
+        "key": "n1_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-products"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2",
+        "type": "single_line_text_field",
+        "value": "VIVIENDAS EN MADERA"
+      },
+      {
+        "namespace": "custom",
+        "key": "n2_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/pages/timber-homes"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3",
+        "type": "single_line_text_field",
+        "value": "CASAS PANEL SIP"
+      },
+      {
+        "namespace": "custom",
+        "key": "n3_url",
+        "type": "url",
+        "value": "https://www.ideas-exteriores.com/collections/sip-panel-houses"
+      }
+    ]
+  }
+}
