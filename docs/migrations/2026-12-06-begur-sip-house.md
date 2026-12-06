@@ -18,6 +18,7 @@ Fecha: 2026-12-06 · Estado del producto: **DRAFT**
 ## Validación de arquitectura
 - Sin cambios de código: plantilla y secciones `ie-sip-model-*` dirigidas por metacampos (dos exteriores en la tabla de recintos; métrica de terraza «17,90 + 4,65 m²»).
 
-## Medios
-- Pendiente de subida por el equipo a Contenido › Archivos: 5 imágenes (BEGUR_1…5) y `Ficha_Tecnico_Comercial_BEGUR.pdf`.
-- Orden previsto de galería: render del acceso y los porches (portada), render F1, vista posterior y lateral, distribución amueblada, plano acotado.
+## Medios (vinculados)
+- Galería en orden: render del acceso y los porches (portada), render F1, vista posterior y lateral, distribución amueblada, plano acotado; todas con texto alternativo descriptivo.
+- `sip_plan_image` → plano acotado · `sip_layout_image` → distribución amueblada · `sip_datasheet` → `Ficha_Tecnico_Comercial_BEGUR.pdf`.
+- Archivos subidos por el equipo a Contenido › Archivos y referenciados sin copia (`fileUpdate`).
